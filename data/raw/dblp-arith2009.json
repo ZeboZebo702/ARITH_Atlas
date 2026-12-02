@@ -1,0 +1,546 @@
+{
+ "n": 19,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith2009.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/AdikariDI09",
+   "title": "Hybrid Binary-Ternary Joint Form and Its Application in Elliptic Curve Cryptography.",
+   "pages": "76-83",
+   "doi": "10.1109/ARITH.2009.10",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jithra Adikari",
+     "pid": "10/7693"
+    },
+    {
+     "name": "Vassil S. Dimitrov",
+     "pid": "02/6940"
+    },
+    {
+     "name": "Laurent Imbert",
+     "pid": "57/4865"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ArnoldC09",
+   "title": "A Dual-Purpose Real/Complex Logarithmic Number System ALU.",
+   "pages": "15-24",
+   "doi": "10.1109/ARITH.2009.26",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mark G. Arnold",
+     "pid": "56/1934"
+    },
+    {
+     "name": "Caroline Collange",
+     "pid": "251/2068"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BajardKP09",
+   "title": "Selected RNS Bases for Modular Multiplication.",
+   "pages": "25-32",
+   "doi": "10.1109/ARITH.2009.20",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean-Claude Bajard",
+     "pid": "71/570"
+    },
+    {
+     "name": "Marcelo E. Kaihara",
+     "pid": "21/4726"
+    },
+    {
+     "name": "Thomas Plantard",
+     "pid": "15/5348"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CenkKO09",
+   "title": "Polynomial Multiplication over Finite Fields Using Field Extensions and Interpolation.",
+   "pages": "84-91",
+   "doi": "10.1109/ARITH.2009.11",
+   "url": "",
+   "authors": [
+    {
+     "name": "Murat Cenk",
+     "pid": "71/207"
+    },
+    {
+     "name": "Çetin Kaya Koç",
+     "pid": "01/4208"
+    },
+    {
+     "name": "Ferruh Özbudak",
+     "pid": "22/5030"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ChenZCLK09",
+   "title": "A 32-bit Decimal Floating-Point Logarithmic Converter.",
+   "pages": "195-203",
+   "doi": "10.1109/ARITH.2009.22",
+   "url": "",
+   "authors": [
+    {
+     "name": "Dongdong Chen 0002",
+     "pid": "92/1489-2"
+    },
+    {
+     "name": "Yu Zhang",
+     "pid": "50/671"
+    },
+    {
+     "name": "Younhee Choi",
+     "pid": "01/1118"
+    },
+    {
+     "name": "Moon Ho Lee",
+     "pid": "98/4494"
+    },
+    {
+     "name": "Seok-Bum Ko",
+     "pid": "41/3994"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Cheng09",
+   "title": "Design Space Exploration for Power-Efficient Mixed-Radix Ling Adders.",
+   "pages": "212",
+   "doi": "10.1109/ARITH.2009.37",
+   "url": "",
+   "authors": [
+    {
+     "name": "Chung-Kuan Cheng",
+     "pid": "c/ChungKuanCheng"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ChevillardJL09",
+   "title": "Certified and Fast Computation of Supremum Norms of Approximation Errors.",
+   "pages": "169-176",
+   "doi": "10.1109/ARITH.2009.18",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sylvain Chevillard",
+     "pid": "02/6661"
+    },
+    {
+     "name": "Mioara Joldes",
+     "pid": "33/7693"
+    },
+    {
+     "name": "Christoph Quirin Lauter",
+     "pid": "16/4680"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Cornea09",
+   "title": "IEEE 754-2008 Decimal Floating-Point for Intel.",
+   "pages": "225-228",
+   "doi": "10.1109/ARITH.2009.35",
+   "url": "",
+   "authors": [
+    {
+     "name": "Marius Cornea",
+     "pid": "61/6723"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/EdmonsonM09",
+   "title": "IEEE Interval Standard Working Group - P1788: Current Status.",
+   "pages": "231-234",
+   "doi": "10.1109/ARITH.2009.36",
+   "url": "",
+   "authors": [
+    {
+     "name": "William W. Edmonson",
+     "pid": "52/4752"
+    },
+    {
+     "name": "Guillaume Melquiond",
+     "pid": "20/5309"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/FahmyRASEF09",
+   "title": "Energy and Delay Improvement via Decimal Floating Point Units.",
+   "pages": "221-224",
+   "doi": "10.1109/ARITH.2009.21",
+   "url": "",
+   "authors": [
+    {
+     "name": "Hossam A. H. Fahmy",
+     "pid": "f/HossamAHFahmy"
+    },
+    {
+     "name": "Ramy Raafat",
+     "pid": "66/7693"
+    },
+    {
+     "name": "Amira M. Abdel-Majeed",
+     "pid": "49/7693"
+    },
+    {
+     "name": "Rodina Samy",
+     "pid": "12/7693"
+    },
+    {
+     "name": "Tarek ElDeeb",
+     "pid": "37/7693"
+    },
+    {
+     "name": "Yasmin Farouk",
+     "pid": "35/7693"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GorginJ09",
+   "title": "Fully Redundant Decimal Arithmetic.",
+   "pages": "145-152",
+   "doi": "10.1109/ARITH.2009.23",
+   "url": "",
+   "authors": [
+    {
+     "name": "Saeid Gorgin 0001",
+     "pid": "92/547"
+    },
+    {
+     "name": "Ghassem Jaberipur",
+     "pid": "09/2313"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GuralnikBKK09",
+   "title": "Implementation Specific Verification of Divide and Square Root Instructions.",
+   "pages": "114-121",
+   "doi": "10.1109/ARITH.2009.24",
+   "url": "",
+   "authors": [
+    {
+     "name": "Elena Guralnik",
+     "pid": "32/7693"
+    },
+    {
+     "name": "Ariel J. Birnbaum",
+     "pid": "58/7693"
+    },
+    {
+     "name": "Anatoly Koyfman",
+     "pid": "05/2306"
+    },
+    {
+     "name": "Avi Kaplan",
+     "pid": "44/7693"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Harrison09",
+   "title": "Fast and Accurate Bessel Function Computation.",
+   "pages": "104-113",
+   "doi": "10.1109/ARITH.2009.32",
+   "url": "",
+   "authors": [
+    {
+     "name": "John Harrison 0001",
+     "pid": "72/960-1"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Harrison09a",
+   "title": "Decimal Transcendentals via Binary.",
+   "pages": "187-194",
+   "doi": "10.1109/ARITH.2009.31",
+   "url": "",
+   "authors": [
+    {
+     "name": "John Harrison 0001",
+     "pid": "72/960-1"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HasanN09",
+   "title": "Subquadratic Space Complexity Multiplier for a Class of Binary Fields Using Toeplitz Matrix Approach.",
+   "pages": "67-75",
+   "doi": "10.1109/ARITH.2009.15",
+   "url": "",
+   "authors": [
+    {
+     "name": "M. Anwar Hasan",
+     "pid": "h/MAnwarHasan"
+    },
+    {
+     "name": "Christophe Nègre",
+     "pid": "76/3598"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/JaberipurP09",
+   "title": "Unified Approach to the Design of Modulo-(2n +/- 1) Adders Based on Signed-LSB Representation of Residues.",
+   "pages": "57-64",
+   "doi": "10.1109/ARITH.2009.14",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ghassem Jaberipur",
+     "pid": "09/2313"
+    },
+    {
+     "name": "Behrooz Parhami",
+     "pid": "p/BehroozParhami"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/JeannerodKMRV09",
+   "title": "A New Binary Floating-Point Division Algorithm and Its Software Implementation on the ST231 Processor.",
+   "pages": "95-103",
+   "doi": "10.1109/ARITH.2009.19",
+   "url": "",
+   "authors": [
+    {
+     "name": "Claude-Pierre Jeannerod",
+     "pid": "39/4442"
+    },
+    {
+     "name": "Herve Knochel",
+     "pid": "10/732"
+    },
+    {
+     "name": "Christophe Monat",
+     "pid": "72/4281"
+    },
+    {
+     "name": "Guillaume Revy",
+     "pid": "30/2489"
+    },
+    {
+     "name": "Gilles Villard",
+     "pid": "v/GillesVillard"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KornerupLLM09",
+   "title": "On the Computation of Correctly-Rounded Sums.",
+   "pages": "155-160",
+   "doi": "10.1109/ARITH.2009.16",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter Kornerup",
+     "pid": "03/5202"
+    },
+    {
+     "name": "Vincent Lefèvre",
+     "pid": "47/3864"
+    },
+    {
+     "name": "Nicolas Louvet",
+     "pid": "82/5196"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Matula09",
+   "title": "Higher Radix Squaring Operations Employing Left-to-Right Dual Recoding.",
+   "pages": "39-47",
+   "doi": "10.1109/ARITH.2009.34",
+   "url": "",
+   "authors": [
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Mazor09",
+   "title": "A Historical Perspective on Computer Arithmetic.",
+   "pages": "35",
+   "doi": "10.1109/ARITH.2009.38",
+   "url": "",
+   "authors": [
+    {
+     "name": "Stanley Mazor",
+     "pid": "29/6269"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/PreissBM09",
+   "title": "Advanced Clockgating Schemes for Fused-Multiply-Add-Type Floating-Point Units.",
+   "pages": "48-56",
+   "doi": "10.1109/ARITH.2009.17",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jochen Preiss",
+     "pid": "09/5391"
+    },
+    {
+     "name": "Maarten Boersma",
+     "pid": "28/7693"
+    },
+    {
+     "name": "Silvia Melitta Müller",
+     "pid": "41/6682"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Shaw09",
+   "title": "Anton: A Specialized Machine for Millisecond-Scale Molecular Dynamics Simulations of Proteins.",
+   "pages": "3",
+   "doi": "10.1109/ARITH.2009.33",
+   "url": "",
+   "authors": [
+    {
+     "name": "David E. Shaw",
+     "pid": "70/662"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Tenca09",
+   "title": "Multi-operand Floating-Point Addition.",
+   "pages": "161-168",
+   "doi": "10.1109/ARITH.2009.27",
+   "url": "",
+   "authors": [
+    {
+     "name": "Alexandre F. Tenca",
+     "pid": "t/AlexandreFTenca"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/VazquezA09",
+   "title": "A High-Performance Significand BCD Adder with IEEE 754-2008 Decimal Rounding.",
+   "pages": "135-144",
+   "doi": "10.1109/ARITH.2009.30",
+   "url": "",
+   "authors": [
+    {
+     "name": "Álvaro Vázquez",
+     "pid": "95/827"
+    },
+    {
+     "name": "Elisardo Antelo",
+     "pid": "48/2572"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/VazquezVA09",
+   "title": "Computation of Decimal Transcendental Functions Using the CORDIC Algorithm.",
+   "pages": "179-186",
+   "doi": "10.1109/ARITH.2009.29",
+   "url": "",
+   "authors": [
+    {
+     "name": "Álvaro Vázquez",
+     "pid": "95/827"
+    },
+    {
+     "name": "Julio Villalba",
+     "pid": "31/4679"
+    },
+    {
+     "name": "Elisardo Antelo",
+     "pid": "48/2572"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/VermaBI09",
+   "title": "Challenges in Automatic Optimization of Arithmetic Circuits.",
+   "pages": "213-218",
+   "doi": "10.1109/ARITH.2009.39",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ajay Kumar Verma",
+     "pid": "34/9716"
+    },
+    {
+     "name": "Philip Brisk",
+     "pid": "12/2711"
+    },
+    {
+     "name": "Paolo Ienne",
+     "pid": "i/PIenne"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Vuillemin09",
+   "title": "Efficient Data Structure and Algorithms for Sparse Integers, Sets and Predicates.",
+   "pages": "7-14",
+   "doi": "10.1109/ARITH.2009.25",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean Vuillemin",
+     "pid": "67/335"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/WangS09",
+   "title": "A Decimal Floating-Point Adder with Decoded Operands and a Decimal Leading-Zero Anticipator.",
+   "pages": "125-134",
+   "doi": "10.1109/ARITH.2009.9",
+   "url": "",
+   "authors": [
+    {
+     "name": "Liang-Kai Wang",
+     "pid": "50/6839"
+    },
+    {
+     "name": "Michael J. Schulte",
+     "pid": "s/MichaelJSchulte"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Zimmermann09",
+   "title": "Datapath Synthesis for Standard-Cell Design.",
+   "pages": "207-211",
+   "doi": "10.1109/ARITH.2009.28",
+   "url": "",
+   "authors": [
+    {
+     "name": "Reto Zimmermann",
+     "pid": "34/1882"
+    }
+   ]
+  }
+ ]
+}

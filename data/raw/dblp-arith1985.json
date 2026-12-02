@@ -1,0 +1,776 @@
+{
+ "n": 7,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith1985.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/Avizienis85",
+   "title": "Arithmetic algorithms for operands encoded in two-dimensional low-cost arithmetic error codes.",
+   "pages": "285-292",
+   "doi": "10.1109/ARITH.1985.6158928",
+   "url": "",
+   "authors": [
+    {
+     "name": "Algirdas Avizienis",
+     "pid": "74/5913"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BannurV85",
+   "title": "The VLSI implementation of a square root algorithm.",
+   "pages": "159-165",
+   "doi": "10.1109/ARITH.1985.6158929",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jaisimha Bannur",
+     "pid": "47/11061"
+    },
+    {
+     "name": "A. Varma",
+     "pid": "71/967"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BleherRR85",
+   "title": "ACRITH: High-Accuracy Arithmetic an advanced tool for numerical computation.",
+   "pages": "318-321",
+   "doi": "10.1109/ARITH.1985.6158930",
+   "url": "",
+   "authors": [
+    {
+     "name": "J. Hartmut Bleher",
+     "pid": "67/2023"
+    },
+    {
+     "name": "A. E. Roeder",
+     "pid": "45/11061"
+    },
+    {
+     "name": "Siegfried M. Rump",
+     "pid": "r/SiegfriedMRump"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BrentR85",
+   "title": "A systolic algorithm for integer GCD computation.",
+   "pages": "118-125",
+   "doi": "10.1109/ARITH.1985.6158931",
+   "url": "",
+   "authors": [
+    {
+     "name": "Richard P. Brent",
+     "pid": "b/RichardPBrent"
+    },
+    {
+     "name": "H. T. Rung",
+     "pid": "03/11062"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CantoniFLS85",
+   "title": "PAPIA: Pyramidal architecture for parallel image analysis.",
+   "pages": "237-242",
+   "doi": "10.1109/ARITH.1985.6158932",
+   "url": "",
+   "authors": [
+    {
+     "name": "Virginio Cantoni",
+     "pid": "11/4163"
+    },
+    {
+     "name": "Marco Ferretti",
+     "pid": "99/3209"
+    },
+    {
+     "name": "Stefano Levialdi",
+     "pid": "s/StefanoLevialdi"
+    },
+    {
+     "name": "Renato Stefanelli",
+     "pid": "12/3058"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Chen85",
+   "title": "Maximal redundancy signed-digit systems.",
+   "pages": "296-299",
+   "doi": "10.1109/ARITH.1985.6158933",
+   "url": "",
+   "authors": [
+    {
+     "name": "Tien Chi Chen",
+     "pid": "45/6235"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ChengF85",
+   "title": "Algorithm partition for a fixed-size VLSI architecture using space-time domain expansion.",
+   "pages": "126-132",
+   "doi": "10.1109/ARITH.1985.6158934",
+   "url": "",
+   "authors": [
+    {
+     "name": "Heng-Da Cheng",
+     "pid": "53/6278"
+    },
+    {
+     "name": "King-Sun Fu",
+     "pid": "53/198"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ChiarulliRB85",
+   "title": "DRAFT: A dynamically reconfigurable processor for integer arithmetic.",
+   "pages": "309-317",
+   "doi": "10.1109/ARITH.1985.6158935",
+   "url": "",
+   "authors": [
+    {
+     "name": "Donald M. Chiarulli",
+     "pid": "26/1312"
+    },
+    {
+     "name": "Walter G. Rudd",
+     "pid": "86/56"
+    },
+    {
+     "name": "Duncan A. Buell",
+     "pid": "b/DuncanABuell"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ChowM85",
+   "title": "Prime Factor DFT parallel processor using wafer scale integration.",
+   "pages": "133-140",
+   "doi": "10.1109/ARITH.1985.6158936",
+   "url": "",
+   "authors": [
+    {
+     "name": "Edward T. Chow",
+     "pid": "17/5307"
+    },
+    {
+     "name": "Dan I. Moldovan",
+     "pid": "m/DanIMoldovan"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CiminieraS85",
+   "title": "Efficient serial-parallel arrays for multiplication and addition.",
+   "pages": "28-35",
+   "doi": "10.1109/ARITH.1985.6158937",
+   "url": "",
+   "authors": [
+    {
+     "name": "Luigi Ciminiera",
+     "pid": "40/5391"
+    },
+    {
+     "name": "Angelo Serra",
+     "pid": "24/6426"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Dadda85",
+   "title": "Fast multipliers for two's-complement numbers in serial form.",
+   "pages": "57-63",
+   "doi": "10.1109/ARITH.1985.6158941",
+   "url": "",
+   "authors": [
+    {
+     "name": "Luigi Dadda",
+     "pid": "15/6862"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Dadda85a",
+   "title": "Squarers for binary numbers in serial form.",
+   "pages": "173-179",
+   "doi": "10.1109/ARITH.1985.6158942",
+   "url": "",
+   "authors": [
+    {
+     "name": "Luigi Dadda",
+     "pid": "15/6862"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DongarraS85",
+   "title": "A fast algorithm for the symmetric eigenvalue problem.",
+   "pages": "337-342",
+   "doi": "10.1109/ARITH.1985.6158944",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jack J. Dongarra",
+     "pid": "d/JackDongarra"
+    },
+    {
+     "name": "Danny C. Sorensen",
+     "pid": "14/3966"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Eldon85",
+   "title": "A family of CMOS floating point arithmetic chips.",
+   "pages": "101-107",
+   "doi": "10.1109/ARITH.1985.6158945",
+   "url": "",
+   "authors": [
+    {
+     "name": "John A. Eldon",
+     "pid": "50/3076"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ErcegovacL85",
+   "title": "A division algorithm with prediction of quotient digits.",
+   "pages": "51-56",
+   "doi": "10.1109/ARITH.1985.6158946",
+   "url": "",
+   "authors": [
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    },
+    {
+     "name": "Tomás Lang",
+     "pid": "55/6764"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/FandriantoW85",
+   "title": "VLSI floating-point processors.",
+   "pages": "93-100",
+   "doi": "10.1109/ARITH.1985.6158947",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jan Fandrianto",
+     "pid": "55/5229"
+    },
+    {
+     "name": "B. Y. Woo",
+     "pid": "92/11061"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/FergusonM85",
+   "title": "Rationally biased arithmetic.",
+   "pages": "194-202",
+   "doi": "10.1109/ARITH.1985.6158954",
+   "url": "",
+   "authors": [
+    {
+     "name": "Warren E. Ferguson",
+     "pid": "45/300"
+    },
+    {
+     "name": "David W. Matuja",
+     "pid": "68/11061"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Gannon85",
+   "title": "On the structure of parallelism in a highly concurrent PDE solver.",
+   "pages": "252-259",
+   "doi": "10.1109/ARITH.1985.6158950",
+   "url": "",
+   "authors": [
+    {
+     "name": "Dennis Gannon",
+     "pid": "g/DennisGannon"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Gross85",
+   "title": "Floating-point arithmetic on a reduced-instruction-set processor.",
+   "pages": "86-92",
+   "doi": "10.1109/ARITH.1985.6158951",
+   "url": "",
+   "authors": [
+    {
+     "name": "Thomas R. Gross",
+     "pid": "g/ThomasRGross"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HwangX85",
+   "title": "Multiprocessors for evaluating compound arithmetic functions.",
+   "pages": "266-275",
+   "doi": "10.1109/ARITH.1985.6158953",
+   "url": "",
+   "authors": [
+    {
+     "name": "Kai Hwang 0001",
+     "pid": "85/276-1"
+    },
+    {
+     "name": "Zhiwei Xu",
+     "pid": "262/0620"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KahanL85",
+   "title": "Anomalies in the IBM ACRITH package.",
+   "pages": "322-331",
+   "doi": "10.1109/ARITH.1985.6158956",
+   "url": "",
+   "authors": [
+    {
+     "name": "William Kahan",
+     "pid": "k/WilliamKahan"
+    },
+    {
+     "name": "E. LeBlanc",
+     "pid": "96/11061"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Kaushik85",
+   "title": "Multiple error correction and additive overflow detection with magnitude indices in residue code.",
+   "pages": "278-284",
+   "doi": "10.1109/ARITH.1985.6158957",
+   "url": "",
+   "authors": [
+    {
+     "name": "Saroj Kaushik",
+     "pid": "55/2919"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Kobayashi85",
+   "title": "A multioperand two's complement addition algorithm.",
+   "pages": "16-19",
+   "doi": "10.1109/ARITH.1985.6158958",
+   "url": "",
+   "authors": [
+    {
+     "name": "Hideaki Kobayashi",
+     "pid": "08/5493"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KornerupM85",
+   "title": "Finite precision lexicographic continued fraction number systems.",
+   "pages": "207-213",
+   "doi": "10.1109/ARITH.1985.6158959",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter Kornerup",
+     "pid": "03/5202"
+    },
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KurokawaA85",
+   "title": "Polynomial Transformer.",
+   "pages": "153-158",
+   "doi": "10.1109/ARITH.1985.6158960",
+   "url": "",
+   "authors": [
+    {
+     "name": "Takakazu Kurokawa",
+     "pid": "32/435"
+    },
+    {
+     "name": "Hideo Aiso",
+     "pid": "23/314"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LiN85",
+   "title": "A pipeline architecture for computing cumulative hypergeometric distributions.",
+   "pages": "166-172",
+   "doi": "10.1109/ARITH.1985.6158961",
+   "url": "",
+   "authors": [
+    {
+     "name": "Xiaobo Li 0001",
+     "pid": "l/XiaoboLi-1"
+    },
+    {
+     "name": "Lionel M. Ni",
+     "pid": "n/LionelMNi"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LiuDA85",
+   "title": "The design of a vector-radix 2DFFT chip.",
+   "pages": "231-236",
+   "doi": "10.1109/ARITH.1985.6158962",
+   "url": "",
+   "authors": [
+    {
+     "name": "Wentai Liu",
+     "pid": "97/2476"
+    },
+    {
+     "name": "J. C. Duh",
+     "pid": "21/11061"
+    },
+    {
+     "name": "Daniel E. Atkins",
+     "pid": "29/5357"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LohnerG85",
+   "title": "Complex interval division with maximum accuracy.",
+   "pages": "332-336",
+   "doi": "10.1109/ARITH.1985.6158963",
+   "url": "",
+   "authors": [
+    {
+     "name": "R. Lohner",
+     "pid": "19/11061"
+    },
+    {
+     "name": "Jürgen Wolff von Gudenberg",
+     "pid": "39/1058"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Luk85",
+   "title": "A parallel method for computing the generalized singular value decomposition.",
+   "pages": "260-265",
+   "doi": "10.1109/ARITH.1985.6158964",
+   "url": "",
+   "authors": [
+    {
+     "name": "Franklin T. Luk",
+     "pid": "38/4690"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MoriC85",
+   "title": "Design for a recursive parallel multiplier.",
+   "pages": "44-50",
+   "doi": "10.1109/ARITH.1985.6158965",
+   "url": "",
+   "authors": [
+    {
+     "name": "Renato de Mori",
+     "pid": "86/129"
+    },
+    {
+     "name": "Régis Cardin",
+     "pid": "87/792"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/NaseemF85",
+   "title": "The modified CORDIC algorithm.",
+   "pages": "144-152",
+   "doi": "10.1109/ARITH.1985.6158966",
+   "url": "",
+   "authors": [
+    {
+     "name": "Asif Naseem",
+     "pid": "84/11060"
+    },
+    {
+     "name": "P. David Fisher",
+     "pid": "11/3714"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/NgaiI85",
+   "title": "Regular, area-time efficient carry-lookahead adders.",
+   "pages": "9-15",
+   "doi": "10.1109/ARITH.1985.6158967",
+   "url": "",
+   "authors": [
+    {
+     "name": "Tin-Fook Ngai",
+     "pid": "93/2267"
+    },
+    {
+     "name": "Mary Jane Irwin",
+     "pid": "i/MaryJaneIrwin"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/OhhashiS85",
+   "title": "High-speed computation of unary functions.",
+   "pages": "82-85",
+   "doi": "10.1109/ARITH.1985.6158968",
+   "url": "",
+   "authors": [
+    {
+     "name": "M. Ohhashi",
+     "pid": "42/11061"
+    },
+    {
+     "name": "R. K. Schneider",
+     "pid": "18/11061"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/OklobdzijaB85",
+   "title": "Some optimal schemes for ALU implementation in VLSI technology.",
+   "pages": "2-8",
+   "doi": "10.1109/ARITH.1985.6158969",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vojin G. Oklobdzija",
+     "pid": "22/1080"
+    },
+    {
+     "name": "Earl R. Barnes",
+     "pid": "02/594"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Papachristou85",
+   "title": "Multi - Input residue arithmetic utilizing read - Only associative memory.",
+   "pages": "182-188",
+   "doi": "10.1109/ARITH.1985.6158970",
+   "url": "",
+   "authors": [
+    {
+     "name": "Christos A. Papachristou",
+     "pid": "80/4532"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/RaoV85",
+   "title": "A class of A(N + C) codes and its properties.",
+   "pages": "293-294",
+   "doi": "10.1109/ARITH.1985.6158971",
+   "url": "",
+   "authors": [
+    {
+     "name": "T. R. N. Rao",
+     "pid": "r/TRNRao"
+    },
+    {
+     "name": "Kasem Vathanvit",
+     "pid": "51/11061"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ReedTCSH85",
+   "title": "VLSI residue multiplier modulo a Fermat number.",
+   "pages": "203-206",
+   "doi": "10.1109/ARITH.1985.6158948",
+   "url": "",
+   "authors": [
+    {
+     "name": "Irving S. Reed",
+     "pid": "81/2012"
+    },
+    {
+     "name": "Trieu-Kien Truong",
+     "pid": "79/677"
+    },
+    {
+     "name": "Jaw John Chang",
+     "pid": "199/1315"
+    },
+    {
+     "name": "Howard M. Shao",
+     "pid": "10/6784"
+    },
+    {
+     "name": "In-Shek Hsu",
+     "pid": "70/3232"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Rump85",
+   "title": "Higher Order Computer Arithmetic.",
+   "pages": "302-308",
+   "doi": "10.1109/ARITH.1985.6158972",
+   "url": "",
+   "authors": [
+    {
+     "name": "Siegfried M. Rump",
+     "pid": "r/SiegfriedMRump"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SchaefferM85",
+   "title": "Systolic polynomial evaluation and matrix multiplication with multiple precision.",
+   "pages": "110-117",
+   "doi": "10.1109/ARITH.1985.6158973",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jonathan Schaeffer 0001",
+     "pid": "s/JonathanSchaeffer"
+    },
+    {
+     "name": "Darrell Makarenko",
+     "pid": "02/242"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SmithT85",
+   "title": "Design of a fast inner product processor.",
+   "pages": "38-43",
+   "doi": "10.1109/ARITH.1985.6158974",
+   "url": "",
+   "authors": [
+    {
+     "name": "Scobie Philip Smith",
+     "pid": "62/11061"
+    },
+    {
+     "name": "Hwa C. Torng",
+     "pid": "91/632"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SwartzlanderE85",
+   "title": "Arithmetic for high speed FFT implementation.",
+   "pages": "223-230",
+   "doi": "10.1109/ARITH.1985.6158955",
+   "url": "",
+   "authors": [
+    {
+     "name": "Earl E. Swartzlander Jr.",
+     "pid": "35/4911"
+    },
+    {
+     "name": "John A. Eldon",
+     "pid": "50/3076"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Taniguchi85",
+   "title": "Three dimensional IC's and an application to high speed image processor.",
+   "pages": "216-222",
+   "doi": "10.1109/ARITH.1985.6158975",
+   "url": "",
+   "authors": [
+    {
+     "name": "Kenji Taniguchi 0001",
+     "pid": "17/1395-1"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Taylor85",
+   "title": "Radix 16 SRT dividers with overlapped quotient selection stages: A 225 nanosecond double precision divider for the S-1 Mark IIB.",
+   "pages": "64-71",
+   "doi": "10.1109/ARITH.1985.6158976",
+   "url": "",
+   "authors": [
+    {
+     "name": "George S. Taylor",
+     "pid": "28/1545"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Taylor85a",
+   "title": "A more efficient residue arithmetic implementation of the FFT.",
+   "pages": "243-249",
+   "doi": "10.1109/ARITH.1985.6158977",
+   "url": "",
+   "authors": [
+    {
+     "name": "Fred J. Taylor",
+     "pid": "59/2569"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/YunZ85",
+   "title": "Binary paradigm and systolic array implementation for residue arithmetic.",
+   "pages": "189-193",
+   "doi": "10.1109/ARITH.1985.6158978",
+   "url": "",
+   "authors": [
+    {
+     "name": "David Y. Y. Yun",
+     "pid": "23/2127"
+    },
+    {
+     "name": "Chang N. Zhang",
+     "pid": "z/ChangNianZhang"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ZacconeB85",
+   "title": "Improved normalization results for digit on-line arithmetic.",
+   "pages": "20-27",
+   "doi": "10.1109/ARITH.1985.6158979",
+   "url": "",
+   "authors": [
+    {
+     "name": "Richard J. Zaccone",
+     "pid": "62/532"
+    },
+    {
+     "name": "Jesse L. Barlow",
+     "pid": "72/5768"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Zadrozny85",
+   "title": "Axiomatizations of floating point arithmetics.",
+   "pages": "74-81",
+   "doi": "10.1109/ARITH.1985.6158980",
+   "url": "",
+   "authors": [
+    {
+     "name": "Wlodzimierz Zadrozny",
+     "pid": "45/4565"
+    }
+   ]
+  }
+ ]
+}

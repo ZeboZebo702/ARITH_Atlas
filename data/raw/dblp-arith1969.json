@@ -1,0 +1,165 @@
+{
+ "n": 1,
+ "source": "dblp",
+ "url": "https://www.acsel-lab.com/arithmetic/arith1/arith1.html",
+ "note": "ARITH 1 papers were printed in IEEE Transactions on Computers, vol. C-19, no. 8, Aug. 1970. The list of papers comes from acsel-lab; each record (authors, dblp ids, DOI) comes from dblp.",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "journals/tc/Matula70",
+   "title": "A Formalization of Floating-Point Numeric Base Conversion.",
+   "pages": "681-692",
+   "doi": "10.1109/T-C.1970.223017",
+   "url": "",
+   "authors": [
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "journals/tc/Robertson70",
+   "title": "The Correspondence Between Methods of Digital Division and Multiplier Recoding Procedures.",
+   "pages": "692-701",
+   "doi": "10.1109/T-C.1970.223018",
+   "url": "",
+   "authors": [
+    {
+     "name": "James E. Robertson",
+     "pid": "62/5304"
+    }
+   ]
+  },
+  {
+   "key": "journals/tc/Flynn70",
+   "title": "On Division by Functional Iteration.",
+   "pages": "702-706",
+   "doi": "10.1109/T-C.1970.223019",
+   "url": "",
+   "authors": [
+    {
+     "name": "Michael J. Flynn",
+     "pid": "f/MichaelJFlynn"
+    }
+   ]
+  },
+  {
+   "key": "journals/tc/Ling70",
+   "title": "High-Speed Computer Multiplication Using a Multiple-Bit Decoding Algorithm.",
+   "pages": "706-709",
+   "doi": "10.1109/T-C.1970.223020",
+   "url": "",
+   "authors": [
+    {
+     "name": "Huey Ling",
+     "pid": "20/1281"
+    }
+   ]
+  },
+  {
+   "key": "journals/tc/HornbuckleA70",
+   "title": "The LX-1 Microprocessor and Its Application to Real-Time Signal Processing.",
+   "pages": "710-720",
+   "doi": "10.1109/T-C.1970.223021",
+   "url": "",
+   "authors": [
+    {
+     "name": "Gary D. Hornbuckle",
+     "pid": "82/3953"
+    },
+    {
+     "name": "Enrico I. Ancona",
+     "pid": "178/6074"
+    }
+   ]
+  },
+  {
+   "key": "journals/tc/Atkins70",
+   "title": "Design of the Arithmetic Units of ILLIAC III: Use of Redundancy and Higher Radix Methods.",
+   "pages": "720-733",
+   "doi": "10.1109/T-C.1970.223022",
+   "url": "",
+   "authors": [
+    {
+     "name": "Daniel E. Atkins",
+     "pid": "29/5357"
+    }
+   ]
+  },
+  {
+   "key": "journals/tc/AvizienisT70",
+   "title": "A Universal Arithmetic Building Element (ABE) and Design Methods for Arithmetic Processors.",
+   "pages": "733-745",
+   "doi": "10.1109/T-C.1970.223023",
+   "url": "",
+   "authors": [
+    {
+     "name": "Algirdas Avizienis",
+     "pid": "74/5913"
+    },
+    {
+     "name": "Chin Tung",
+     "pid": "94/6935"
+    }
+   ]
+  },
+  {
+   "key": "journals/tc/Tung70",
+   "title": "Signed-Digit Division Using Combinational Arithmetic Nets.",
+   "pages": "746-748",
+   "doi": "10.1109/T-C.1970.223024",
+   "url": "",
+   "authors": [
+    {
+     "name": "Chin Tung",
+     "pid": "94/6935"
+    }
+   ]
+  },
+  {
+   "key": "journals/tc/Svoboda70",
+   "title": "Adder With Distributed Control.",
+   "pages": "749-751",
+   "doi": "10.1109/T-C.1970.223025",
+   "url": "",
+   "authors": [
+    {
+     "name": "Antonín Svoboda",
+     "pid": "36/284"
+    }
+   ]
+  },
+  {
+   "key": "journals/tc/RaoT70",
+   "title": "Binary Logic for Residue Arithmetic Using Magnitude Index.",
+   "pages": "752-757",
+   "doi": "10.1109/T-C.1970.223026",
+   "url": "",
+   "authors": [
+    {
+     "name": "Thammavarapu R. N. Rao",
+     "pid": "r/TRNRao"
+    },
+    {
+     "name": "Avtar K. Trehan",
+     "pid": "134/4337"
+    }
+   ]
+  },
+  {
+   "key": "journals/tc/Brent70",
+   "title": "On the Addition of Binary Numbers.",
+   "pages": "758-759",
+   "doi": "10.1109/T-C.1970.223027",
+   "url": "",
+   "authors": [
+    {
+     "name": "Richard Brent",
+     "pid": "177/1264"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,674 @@
+{
+ "n": 16,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith2003.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/ArnoldGS03",
+   "title": "The Interval Logarithmic Number System.",
+   "pages": "253-261",
+   "doi": "10.1109/ARITH.2003.1207686",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mark G. Arnold",
+     "pid": "56/1934"
+    },
+    {
+     "name": "Jesus Garcia",
+     "pid": "16/4319"
+    },
+    {
+     "name": "Michael J. Schulte",
+     "pid": "s/MichaelJSchulte"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BajardINP03",
+   "title": "Efficient Multiplication in GF(pk) for Elliptic Curve Cryptography.",
+   "pages": "181-187",
+   "doi": "10.1109/ARITH.2003.1207677",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean-Claude Bajard",
+     "pid": "71/570"
+    },
+    {
+     "name": "Laurent Imbert",
+     "pid": "57/4865"
+    },
+    {
+     "name": "Christophe Nègre",
+     "pid": "76/3598"
+    },
+    {
+     "name": "Thomas Plantard",
+     "pid": "15/5348"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BoldoD03",
+   "title": "Representable Correcting Terms for Possibly Underflowing Floating Point Operations.",
+   "pages": "79-86",
+   "doi": "10.1109/ARITH.2003.1207663",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sylvie Boldo",
+     "pid": "91/6208"
+    },
+    {
+     "name": "Marc Daumas",
+     "pid": "62/4618"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BoullisT03",
+   "title": "Some Optimizations of Hardware Multiplication by Constant Matrices.",
+   "pages": "20-27",
+   "doi": "10.1109/ARITH.2003.1207656",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nicolas Boullis",
+     "pid": "38/1437"
+    },
+    {
+     "name": "Arnaud Tisserand",
+     "pid": "22/3864"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Burgess03",
+   "title": "Scaling an RNS Number Using the Core Function.",
+   "pages": "262-",
+   "doi": "10.1109/ARITH.2003.1207687",
+   "url": "",
+   "authors": [
+    {
+     "name": "Neil Burgess",
+     "pid": "54/4203"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CotofanaLV03",
+   "title": "On Computing Addition Related Arithmetic Operations via Controlled Transport of Charge.",
+   "pages": "245-252",
+   "doi": "10.1109/ARITH.2003.1207685",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sorin Cotofana",
+     "pid": "c/SorinCotofana"
+    },
+    {
+     "name": "Casper Lageweg",
+     "pid": "90/3091"
+    },
+    {
+     "name": "Stamatis Vassiliadis",
+     "pid": "v/SVassiliadis"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Cowlishaw03",
+   "title": "Decimal Floating-Point: Algorism for Computers.",
+   "pages": "104-111",
+   "doi": "10.1109/ARITH.2003.1207666",
+   "url": "",
+   "authors": [
+    {
+     "name": "Michael F. Cowlishaw",
+     "pid": "07/3262"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DaneshbehH03",
+   "title": "A Unidirectional Bit Serial Systolic Architecture for Double-Basis Division over GF(2m).",
+   "pages": "174-180",
+   "doi": "10.1109/ARITH.2003.1207676",
+   "url": "",
+   "authors": [
+    {
+     "name": "Amir K. Daneshbeh",
+     "pid": "34/4455"
+    },
+    {
+     "name": "M. Anwarul Hasan",
+     "pid": "h/MAnwarHasan"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ErdemK03",
+   "title": "A Less Recursive Variant of Karatsuba-Ofman Algorithm for Multiplying Operands of Size a Power of Two.",
+   "pages": "28-",
+   "doi": "10.1109/ARITH.2003.1207657",
+   "url": "",
+   "authors": [
+    {
+     "name": "Serdar Süer Erdem",
+     "pid": "60/9049"
+    },
+    {
+     "name": "Çetin Kaya Koç",
+     "pid": "01/4208"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/EvenSF03",
+   "title": "A Parametric Error Analysis of Goldschmidt?s Division Algorithm.",
+   "pages": "165-",
+   "doi": "10.1109/ARITH.2003.1207675",
+   "url": "",
+   "authors": [
+    {
+     "name": "Guy Even",
+     "pid": "45/1790"
+    },
+    {
+     "name": "Peter-Michael Seidel",
+     "pid": "s/PMSeidel"
+    },
+    {
+     "name": "Warren E. Ferguson",
+     "pid": "45/300"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/FahmyF03",
+   "title": "The Case for a Redundant Format in Floating Point Arithmetic.",
+   "pages": "95-",
+   "doi": "10.1109/ARITH.2003.1207665",
+   "url": "",
+   "authors": [
+    {
+     "name": "Hossam A. H. Fahmy",
+     "pid": "f/HossamAHFahmy"
+    },
+    {
+     "name": "Michael J. Flynn",
+     "pid": "f/MichaelJFlynn"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/FrougnyS03",
+   "title": "On-Line Multiplication in Real and Complex Base.",
+   "pages": "212-219",
+   "doi": "10.1109/ARITH.2003.1207681",
+   "url": "",
+   "authors": [
+    {
+     "name": "Christiane Frougny",
+     "pid": "27/7026"
+    },
+    {
+     "name": "Athasit Surarerks",
+     "pid": "48/5709"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GerwigWSH03",
+   "title": "High Performance Floating-Point Unit with 116 Bit Wide Divider.",
+   "pages": "87-94",
+   "doi": "10.1109/ARITH.2003.1207664",
+   "url": "",
+   "authors": [
+    {
+     "name": "Guenter Gerwig",
+     "pid": "11/2293"
+    },
+    {
+     "name": "Holger Wetter",
+     "pid": "21/2667"
+    },
+    {
+     "name": "Eric M. Schwarz",
+     "pid": "34/1836"
+    },
+    {
+     "name": "Juergen Haess",
+     "pid": "96/5286"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Harrison03",
+   "title": "Isolating Critical Cases for Reciprocals Using Integer Factorization.",
+   "pages": "148-157",
+   "doi": "10.1109/ARITH.2003.1207673",
+   "url": "",
+   "authors": [
+    {
+     "name": "John Harrison 0001",
+     "pid": "72/960-1"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HuangE03",
+   "title": "High-Performance Left-to-Right Array Multiplier Design.",
+   "pages": "4-11",
+   "doi": "10.1109/ARITH.2003.1207654",
+   "url": "",
+   "authors": [
+    {
+     "name": "Zhijun Huang",
+     "pid": "83/6766"
+    },
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/IordacheT03",
+   "title": "An Overview of Floating-Point Support and Math Library on the Intel XScaleTM Architecture.",
+   "pages": "122-128",
+   "doi": "10.1109/ARITH.2003.1207669",
+   "url": "",
+   "authors": [
+    {
+     "name": "Cristina Iordache",
+     "pid": "48/5126"
+    },
+    {
+     "name": "Ping Tak Peter Tang",
+     "pid": "02/917"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KaiharaT03",
+   "title": "A VLSI Algorithm for Modular Multiplication/Division.",
+   "pages": "220-227",
+   "doi": "10.1109/ARITH.2003.1207682",
+   "url": "",
+   "authors": [
+    {
+     "name": "Marcelo E. Kaihara",
+     "pid": "21/4726"
+    },
+    {
+     "name": "Naofumi Takagi",
+     "pid": "47/3300"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KorenKO03",
+   "title": "Saturating Counters: Application and Design Alternatives.",
+   "pages": "228-",
+   "doi": "10.1109/ARITH.2003.1207683",
+   "url": "",
+   "authors": [
+    {
+     "name": "Israel Koren",
+     "pid": "26/6860"
+    },
+    {
+     "name": "Yaron Koren",
+     "pid": "93/2012"
+    },
+    {
+     "name": "Bejoy G. Oomman",
+     "pid": "24/3676"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Kornerup03",
+   "title": "Revisiting SRT Quotient Digit Selection.",
+   "pages": "38-45",
+   "doi": "10.1109/ARITH.2003.1207658",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter Kornerup",
+     "pid": "03/5202"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Kwon03",
+   "title": "A Low Complexity and a Low Latency Bit Parallel Systolic Multiplier over GF(2m) Using an Optimal Normal Basis of Type II.",
+   "pages": "196-",
+   "doi": "10.1109/ARITH.2003.1207679",
+   "url": "",
+   "authors": [
+    {
+     "name": "Soonhak Kwon",
+     "pid": "08/3181"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LiBD03",
+   "title": "Theorems on Efficient Argument Reductions.",
+   "pages": "129-136",
+   "doi": "10.1109/ARITH.2003.1207670",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ren-Cang Li",
+     "pid": "53/6258"
+    },
+    {
+     "name": "Sylvie Boldo",
+     "pid": "91/6208"
+    },
+    {
+     "name": "Marc Daumas",
+     "pid": "62/4618"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Markstein03",
+   "title": "Accelerating Sine and Cosine Evaluation with Compiler Assistance.",
+   "pages": "137-",
+   "doi": "10.1109/ARITH.2003.1207671",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter W. Markstein",
+     "pid": "91/1465"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Matula03",
+   "title": "Computer Arithmetic - An Algorithm Engineer's Perspective.",
+   "pages": "2-",
+   "doi": "10.1109/ARITH.2003.1207653",
+   "url": "",
+   "authors": [
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MatulaF03",
+   "title": "Prescaled Integer Division.",
+   "pages": "63-",
+   "doi": "10.1109/ARITH.2003.1207661",
+   "url": "",
+   "authors": [
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    },
+    {
+     "name": "Alex Fit-Florea",
+     "pid": "20/1030"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/McCannP03",
+   "title": "SRT Division Algorithms as Dynamical Systems.",
+   "pages": "46-53",
+   "doi": "10.1109/ARITH.2003.1207659",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mark McCann",
+     "pid": "76/5771"
+    },
+    {
+     "name": "Nicholas Pippenger",
+     "pid": "p/NicholasPippenger"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Muller03",
+   "title": "\"Partially Rounded\" Small-Order Approximations for Accurate, Hardware-Oriented, Table-Based Methods.",
+   "pages": "114-121",
+   "doi": "10.1109/ARITH.2003.1207668",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/OklobdzijaK03",
+   "title": "Tutorial: Design of Power Efficient VLSI Arithmetic: Speed and Power Trade-Offs.",
+   "pages": "280",
+   "doi": "10.1109/ARITH.2003.1207689",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vojin G. Oklobdzija",
+     "pid": "22/1080"
+    },
+    {
+     "name": "Ram Krishnamurthy 0001",
+     "pid": "19/6426-1"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/OklobdzijaZDMK03",
+   "title": "Energy-Delay Estimation Technique for High-Performance Microprocessor VLSI Adders.",
+   "pages": "272-279",
+   "doi": "10.1109/ARITH.2003.1207688",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vojin G. Oklobdzija",
+     "pid": "22/1080"
+    },
+    {
+     "name": "Bart R. Zeydel",
+     "pid": "95/5008"
+    },
+    {
+     "name": "Hoang Q. Dao",
+     "pid": "26/2961"
+    },
+    {
+     "name": "Sanu Mathew",
+     "pid": "15/5597"
+    },
+    {
+     "name": "Ram Krishnamurthy 0001",
+     "pid": "19/6426-1"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/PineiroEB03",
+   "title": "High-Radix Iterative Algorithm for Powering Computation.",
+   "pages": "204-211",
+   "doi": "10.1109/ARITH.2003.1207680",
+   "url": "",
+   "authors": [
+    {
+     "name": "José-Alejandro Piñeiro",
+     "pid": "98/972"
+    },
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    },
+    {
+     "name": "Javier D. Bruguera",
+     "pid": "89/806"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Reyhani-MasolehH03",
+   "title": "Low Complexity Sequential Normal Basis Multipliers over GF(2m).",
+   "pages": "188-195",
+   "doi": "10.1109/ARITH.2003.1207678",
+   "url": "",
+   "authors": [
+    {
+     "name": "Arash Reyhani-Masoleh",
+     "pid": "22/2829"
+    },
+    {
+     "name": "M. Anwarul Hasan",
+     "pid": "h/MAnwarHasan"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/RiceH03",
+   "title": "A New Iterative Structure for Hardware Division: The Parallel Paths Algorithm.",
+   "pages": "54-62",
+   "doi": "10.1109/ARITH.2003.1207660",
+   "url": "",
+   "authors": [
+    {
+     "name": "Eric Rice",
+     "pid": "32/3768"
+    },
+    {
+     "name": "Richard Hughey",
+     "pid": "44/6970"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Schwarz03",
+   "title": "Panel: Revisions to the IEEE 754 Standard for Floating-Point Arithmetic.",
+   "pages": "112-",
+   "doi": "10.1109/ARITH.2003.1207667",
+   "url": "",
+   "authors": [
+    {
+     "name": "Eric M. Schwarz",
+     "pid": "34/1836"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SchwarzST03",
+   "title": "Hardware Implementations of Denormalized Numbers.",
+   "pages": "70-78",
+   "doi": "10.1109/ARITH.2003.1207662",
+   "url": "",
+   "authors": [
+    {
+     "name": "Eric M. Schwarz",
+     "pid": "34/1836"
+    },
+    {
+     "name": "Martin S. Schmookler",
+     "pid": "02/4072"
+    },
+    {
+     "name": "Son Dao Trong",
+     "pid": "29/6737"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/StehleLZ03",
+   "title": "Worst Cases and Lattice Reduction.",
+   "pages": "142-147",
+   "doi": "10.1109/ARITH.2003.1207672",
+   "url": "",
+   "authors": [
+    {
+     "name": "Damien Stehlé",
+     "pid": "03/2822"
+    },
+    {
+     "name": "Vincent Lefèvre",
+     "pid": "47/3864"
+    },
+    {
+     "name": "Paul Zimmermann 0001",
+     "pid": "z/PZimmermann"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/TanDL03",
+   "title": "Multiple-Precision Fixed-Point Vector Multiply-Accumulator Using Shared Segmentation.",
+   "pages": "12-19",
+   "doi": "10.1109/ARITH.2003.1207655",
+   "url": "",
+   "authors": [
+    {
+     "name": "Dimitri Tan",
+     "pid": "77/705"
+    },
+    {
+     "name": "Albert Danysh",
+     "pid": "42/3649"
+    },
+    {
+     "name": "Michael J. Liebelt",
+     "pid": "37/4168"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/WahidDJ03",
+   "title": "Error-Free Arithmetic for Discrete Wavelet Transforms Using Algebraic Integers.",
+   "pages": "238-244",
+   "doi": "10.1109/ARITH.2003.1207684",
+   "url": "",
+   "authors": [
+    {
+     "name": "Khan A. Wahid",
+     "pid": "25/8627"
+    },
+    {
+     "name": "Vassil S. Dimitrov",
+     "pid": "02/6940"
+    },
+    {
+     "name": "Graham A. Jullien",
+     "pid": "33/6775"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ZivAA03",
+   "title": "Solving Range Constraints for Binary Floating-Point Instructions.",
+   "pages": "158-164",
+   "doi": "10.1109/ARITH.2003.1207674",
+   "url": "",
+   "authors": [
+    {
+     "name": "Avi Ziv",
+     "pid": "18/4730"
+    },
+    {
+     "name": "Merav Aharoni",
+     "pid": "42/3991"
+    },
+    {
+     "name": "Sigal Asaf",
+     "pid": "47/1652"
+    }
+   ]
+  }
+ ]
+}

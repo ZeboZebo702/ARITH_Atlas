@@ -1,0 +1,429 @@
+{
+ "n": 2,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith1972.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/Atkins72",
+   "title": "The analysis and design of a class of quotient digit selectors.",
+   "pages": "1-2",
+   "doi": "10.1109/ARITH.1972.6153911",
+   "url": "",
+   "authors": [
+    {
+     "name": "Daniel E. Atkins",
+     "pid": "29/5357"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Banerji72",
+   "title": "\"A novel implementation method for addition and subtraction in residue number systems\".",
+   "pages": "1-15",
+   "doi": "10.1109/ARITH.1972.6153891",
+   "url": "",
+   "authors": [
+    {
+     "name": "Dilip K. Banerji",
+     "pid": "99/4554"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Bracha72",
+   "title": "Application of continued fractions for fast evaluation of certain functions on a digital computer.",
+   "pages": "1-13",
+   "doi": "10.1109/ARITH.1972.6153908",
+   "url": "",
+   "authors": [
+    {
+     "name": "Amnon Bracha",
+     "pid": "84/10960"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Brent72",
+   "title": "On the precision attainable with various floating-point number systems.",
+   "pages": "1-29",
+   "doi": "10.1109/ARITH.1972.6153914",
+   "url": "",
+   "authors": [
+    {
+     "name": "Richard P. Brent",
+     "pid": "b/RichardPBrent"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CauthenR72",
+   "title": "Analog techniques for residue operations.",
+   "pages": "1-23",
+   "doi": "10.1109/ARITH.1972.6153892",
+   "url": "",
+   "authors": [
+    {
+     "name": "T. L. Cauthen",
+     "pid": "86/10965"
+    },
+    {
+     "name": "T. R. Rao",
+     "pid": "25/10963"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Cody72",
+   "title": "Static and dynamic numerical characteristic of floating point arithmetic.",
+   "pages": "1-15",
+   "doi": "10.1109/ARITH.1972.6153913",
+   "url": "",
+   "authors": [
+    {
+     "name": "William J. Cody",
+     "pid": "88/6450"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Ercegovac72",
+   "title": "Eadix l6 evaluation of some elementary functions.",
+   "pages": "1-25",
+   "doi": "10.1109/ARITH.1972.6153907",
+   "url": "",
+   "authors": [
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GarciaR72",
+   "title": "Arithmetic codes in a module: A majority decoding approach.",
+   "pages": "1-15",
+   "doi": "10.1109/ARITH.1972.6153893",
+   "url": "",
+   "authors": [
+    {
+     "name": "Oscar N. Garcia",
+     "pid": "77/6007"
+    },
+    {
+     "name": "Jorge R. Rodriguez",
+     "pid": "01/10965"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GarnerFH72",
+   "title": "Groupoids and computer arithmetic.",
+   "pages": "1-14",
+   "doi": "10.1109/ARITH.1972.6153886",
+   "url": "",
+   "authors": [
+    {
+     "name": "Harvey L. Garner",
+     "pid": "93/1524"
+    },
+    {
+     "name": "Norman Foo",
+     "pid": "17/6929"
+    },
+    {
+     "name": "Lo Hsieh",
+     "pid": "98/10960"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Glass72",
+   "title": "Programming a vector computer.",
+   "pages": "1-28",
+   "doi": "10.1109/ARITH.1972.6153901",
+   "url": "",
+   "authors": [
+    {
+     "name": "W. E. Glass",
+     "pid": "39/10962"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HallinF72",
+   "title": "Pipelining of arithmetic functions.",
+   "pages": "1-28",
+   "doi": "10.1109/ARITH.1972.6153897",
+   "url": "",
+   "authors": [
+    {
+     "name": "Thomas G. Hallin",
+     "pid": "13/10967"
+    },
+    {
+     "name": "Michael J. Flynn",
+     "pid": "f/MichaelJFlynn"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Jacobsohn72",
+   "title": "A combinatoric division algorithm for fixed integer divisors.",
+   "pages": "1-11",
+   "doi": "10.1109/ARITH.1972.6153898",
+   "url": "",
+   "authors": [
+    {
+     "name": "David H. Jacobsohn",
+     "pid": "41/10964"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MarasaM72",
+   "title": "A simulative study of correlated error propagation in various finite arithmetics.",
+   "pages": "1-44",
+   "doi": "10.1109/ARITH.1972.6153915",
+   "url": "",
+   "authors": [
+    {
+     "name": "John D. Marasa",
+     "pid": "06/10965"
+    },
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Marcovitz72",
+   "title": "Standards for computer arithmetic.",
+   "pages": "1-5",
+   "doi": "10.1109/ARITH.1972.6153918",
+   "url": "",
+   "authors": [
+    {
+     "name": "Alan B. Marcovitz",
+     "pid": "28/10961"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Matula72",
+   "title": "Foundations of finite precision arithmetic.",
+   "pages": "1-35",
+   "doi": "10.1109/ARITH.1972.6153887",
+   "url": "",
+   "authors": [
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Metropolis72",
+   "title": "Analyzed binary computing.",
+   "pages": "1-14",
+   "doi": "10.1109/ARITH.1972.6153912",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nicholas C. Metropolis",
+     "pid": "64/1482"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MonteiroR72",
+   "title": "Multiresidue codes for double error correction.",
+   "pages": "1-13",
+   "doi": "10.1109/ARITH.1972.6153889",
+   "url": "",
+   "authors": [
+    {
+     "name": "P. Monteiro",
+     "pid": "81/10963"
+    },
+    {
+     "name": "T. R. N. Rao",
+     "pid": "r/TRNRao"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/RamamoorthyK72",
+   "title": "Two optimal square-rooting algorithms ussing iterative multiplication.",
+   "pages": "1-37",
+   "doi": "10.1109/ARITH.1972.6153896",
+   "url": "",
+   "authors": [
+    {
+     "name": "C. V. Ramamoorthy",
+     "pid": "81/5177"
+    },
+    {
+     "name": "K. H. Kim",
+     "pid": "k/KHKim"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/RaoKR72",
+   "title": "A negative-binary adder-subtracter.",
+   "pages": "1-9",
+   "doi": "10.1109/ARITH.1972.6153899",
+   "url": "",
+   "authors": [
+    {
+     "name": "Gururaj S. Rao",
+     "pid": "37/7039"
+    },
+    {
+     "name": "A. V. Krishnamurthy",
+     "pid": "10/10963"
+    },
+    {
+     "name": "M. Nagesh Rao",
+     "pid": "23/10964"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/RaoKR72a",
+   "title": "A polarizer for negative binary numbers.",
+   "pages": "1-4",
+   "doi": "10.1109/ARITH.1972.6153900",
+   "url": "",
+   "authors": [
+    {
+     "name": "Gururaj S. Rao",
+     "pid": "37/7039"
+    },
+    {
+     "name": "E. V. Krishnamurthy",
+     "pid": "k/EVKrishnamurthy"
+    },
+    {
+     "name": "M. Negesh Rao",
+     "pid": "08/10962"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/RobertsonT72",
+   "title": "The status of investigations into the use of continued fractions for computer hardware.",
+   "pages": "1-30",
+   "doi": "10.1109/ARITH.1972.6153902",
+   "url": "",
+   "authors": [
+    {
+     "name": "James E. Robertson",
+     "pid": "62/5304"
+    },
+    {
+     "name": "Kishor S. Trivedi",
+     "pid": "t/KishorSTrivedi"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Schmookler72",
+   "title": "Considerations in the design of a high speed decimal unit.",
+   "pages": "1-10",
+   "doi": "10.1109/ARITH.1972.6153909",
+   "url": "",
+   "authors": [
+    {
+     "name": "M. S. Schmookler",
+     "pid": "16/10963"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Svoboda72",
+   "title": "Parallel processing in Boolean algebra.",
+   "pages": "1-9",
+   "doi": "10.1109/ARITH.1972.6153894",
+   "url": "",
+   "authors": [
+    {
+     "name": "Antonín Svoboda",
+     "pid": "36/284"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Turner72",
+   "title": "Hardware provisions for extended precision floating-point arithmetic.",
+   "pages": "1-5",
+   "doi": "10.1109/ARITH.1972.6153917",
+   "url": "",
+   "authors": [
+    {
+     "name": "L. R. Turner",
+     "pid": "95/10965"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Walther72",
+   "title": "A floating point processor for elementary functions.",
+   "pages": "1-27",
+   "doi": "10.1109/ARITH.1972.6153895",
+   "url": "",
+   "authors": [
+    {
+     "name": "John Stephen Walther",
+     "pid": "43/1912"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Whitaker72",
+   "title": "Changing from the Arabic-decimal system to the \"Assembler Digit-Base-16\" system.",
+   "pages": "1-14",
+   "doi": "10.1109/ARITH.1972.6153888",
+   "url": "",
+   "authors": [
+    {
+     "name": "R. O. Whitaker",
+     "pid": "59/10962"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/YauL72",
+   "title": "Error correction in redundant residue number systems.",
+   "pages": "1-22",
+   "doi": "10.1109/ARITH.1972.6153890",
+   "url": "",
+   "authors": [
+    {
+     "name": "Stephen S. Yau",
+     "pid": "51/247"
+    },
+    {
+     "name": "Yu-Cheng Liu",
+     "pid": "09/5179"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Yohe72",
+   "title": "Roundings in floating point arithmetic.",
+   "pages": "1-36",
+   "doi": "10.1109/ARITH.1972.6153916",
+   "url": "",
+   "authors": [
+    {
+     "name": "J. Michael Yohe",
+     "pid": "46/3151"
+    }
+   ]
+  }
+ ]
+}

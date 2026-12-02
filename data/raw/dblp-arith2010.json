@@ -1,0 +1,632 @@
+{
+ "n": 20,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith2010.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/AndersonBMNRLBSDYM10",
+   "title": "A 1.5 Ghz VLIW DSP CPU with Integrated Floating Point and Fixed Point Instructions in 40 nm CMOS.",
+   "pages": "82-86",
+   "doi": "10.1109/ARITH.2011.20",
+   "url": "",
+   "authors": [
+    {
+     "name": "Timothy Anderson",
+     "pid": "31/9996"
+    },
+    {
+     "name": "Duc Bui",
+     "pid": "90/9994"
+    },
+    {
+     "name": "Shriram Moharil",
+     "pid": "04/9996"
+    },
+    {
+     "name": "Soujanya Narnur",
+     "pid": "24/9996"
+    },
+    {
+     "name": "Mujibur Rahman",
+     "pid": "10/9996"
+    },
+    {
+     "name": "Anthony Lell",
+     "pid": "00/9995"
+    },
+    {
+     "name": "Eric Biscondi",
+     "pid": "35/7436"
+    },
+    {
+     "name": "Ashish Shrivastava",
+     "pid": "09/7436"
+    },
+    {
+     "name": "Peter Dent",
+     "pid": "36/9426"
+    },
+    {
+     "name": "Mingjian Yan",
+     "pid": "06/9995"
+    },
+    {
+     "name": "Hasan Mahmood",
+     "pid": "25/9995"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ArnoldCPK10",
+   "title": "Towards a Quaternion Complex Logarithmic Number System.",
+   "pages": "33-42",
+   "doi": "10.1109/ARITH.2011.14",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mark G. Arnold",
+     "pid": "56/1934"
+    },
+    {
+     "name": "John R. Cowles",
+     "pid": "76/2875"
+    },
+    {
+     "name": "Vassilis Paliouras",
+     "pid": "76/5675"
+    },
+    {
+     "name": "Ioannis Kouretas",
+     "pid": "19/3565"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Bodrato10",
+   "title": "High Degree Toom'n'Half for Balanced and Unbalanced Multiplication.",
+   "pages": "15-22",
+   "doi": "10.1109/ARITH.2011.12",
+   "url": "",
+   "authors": [
+    {
+     "name": "Marco Bodrato",
+     "pid": "73/4035"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BoersmaKLLMS10",
+   "title": "The POWER7 Binary Floating-Point Unit.",
+   "pages": "87-91",
+   "doi": "10.1109/ARITH.2011.21",
+   "url": "",
+   "authors": [
+    {
+     "name": "Maarten Boersma",
+     "pid": "28/7693"
+    },
+    {
+     "name": "Michael Kroener",
+     "pid": "33/6914"
+    },
+    {
+     "name": "Christophe Layer",
+     "pid": "42/3801"
+    },
+    {
+     "name": "Petra Leber",
+     "pid": "41/9995"
+    },
+    {
+     "name": "Silvia M. Müller",
+     "pid": "41/6682"
+    },
+    {
+     "name": "Kerstin Schelm",
+     "pid": "27/9996"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BoldoM10",
+   "title": "Flocq: A Unified Library for Proving Floating-Point Algorithms in Coq.",
+   "pages": "243-252",
+   "doi": "10.1109/ARITH.2011.40",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sylvie Boldo",
+     "pid": "91/6208"
+    },
+    {
+     "name": "Guillaume Melquiond",
+     "pid": "20/5309"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BosKLM10",
+   "title": "Efficient SIMD Arithmetic Modulo a Mersenne Number.",
+   "pages": "213-221",
+   "doi": "10.1109/ARITH.2011.37",
+   "url": "",
+   "authors": [
+    {
+     "name": "Joppe W. Bos",
+     "pid": "02/7441"
+    },
+    {
+     "name": "Thorsten Kleinjung",
+     "pid": "54/5779"
+    },
+    {
+     "name": "Arjen K. Lenstra",
+     "pid": "58/1591"
+    },
+    {
+     "name": "Peter L. Montgomery",
+     "pid": "83/2204"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BrisebarreJKMM10",
+   "title": "Augmented Precision Square Roots and 2-D Norms, and Discussion on Correctly Rounding sqrt(x2+y2).",
+   "pages": "23-30",
+   "doi": "10.1109/ARITH.2011.13",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nicolas Brisebarre",
+     "pid": "71/5350"
+    },
+    {
+     "name": "Mioara Joldes",
+     "pid": "33/7693"
+    },
+    {
+     "name": "Peter Kornerup",
+     "pid": "03/5202"
+    },
+    {
+     "name": "Érik Martin-Dorel",
+     "pid": "73/7568"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BrumleyP10",
+   "title": "Bit-Sliced Binary Normal Basis Multiplication.",
+   "pages": "205-212",
+   "doi": "10.1109/ARITH.2011.36",
+   "url": "",
+   "authors": [
+    {
+     "name": "Billy Bob Brumley",
+     "pid": "25/1876"
+    },
+    {
+     "name": "Dan Page",
+     "pid": "p/DanPage"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Burgess10",
+   "title": "Fast Ripple-Carry Adders in Standard-Cell CMOS VLSI.",
+   "pages": "103-111",
+   "doi": "10.1109/ARITH.2011.23",
+   "url": "",
+   "authors": [
+    {
+     "name": "Neil Burgess",
+     "pid": "54/4203"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ButtsTDS10",
+   "title": "Radix-8 Digit-by-Rounding: Achieving High-Performance Reciprocals, Square Roots, and Reciprocal Square Roots.",
+   "pages": "149-158",
+   "doi": "10.1109/ARITH.2011.28",
+   "url": "",
+   "authors": [
+    {
+     "name": "J. Adam Butts",
+     "pid": "27/2849"
+    },
+    {
+     "name": "Ping Tak Peter Tang",
+     "pid": "02/917"
+    },
+    {
+     "name": "Ron O. Dror",
+     "pid": "23/256"
+    },
+    {
+     "name": "David E. Shaw",
+     "pid": "70/662"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CarloughCMK10",
+   "title": "The IBM zEnterprise-196 Decimal Floating-Point Accelerator.",
+   "pages": "139-146",
+   "doi": "10.1109/ARITH.2011.27",
+   "url": "",
+   "authors": [
+    {
+     "name": "Steven R. Carlough",
+     "pid": "26/446"
+    },
+    {
+     "name": "Adam Collura",
+     "pid": "58/9995"
+    },
+    {
+     "name": "Silvia M. Müller",
+     "pid": "41/6682"
+    },
+    {
+     "name": "Michael Kroener",
+     "pid": "33/6914"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Chevillard10",
+   "title": "Automatic Generation of Code for the Evaluation of Constant Expressions at Any Precision with a Guaranteed Error Bound.",
+   "pages": "225-232",
+   "doi": "10.1109/ARITH.2011.38",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sylvain Chevillard",
+     "pid": "02/6661"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DimondRP10",
+   "title": "Accelerating Large-Scale HPC Applications Using FPGAs.",
+   "pages": "191-192",
+   "doi": "10.1109/ARITH.2011.34",
+   "url": "",
+   "authors": [
+    {
+     "name": "Robert G. Dimond",
+     "pid": "44/3298"
+    },
+    {
+     "name": "Sébastien Racanière",
+     "pid": "02/9996"
+    },
+    {
+     "name": "Oliver Pell",
+     "pid": "35/4159"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Dinechin10",
+   "title": "The Arithmetic Operators You Will Never See in a Microprocessor.",
+   "pages": "189-190",
+   "doi": "10.1109/ARITH.2011.33",
+   "url": "",
+   "authors": [
+    {
+     "name": "Florent de Dinechin",
+     "pid": "74/1204"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Fischer10",
+   "title": "High Intelligence Computing: The New Era of High Performance Computing.",
+   "pages": "3",
+   "doi": "10.1109/ARITH.2011.42",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ralf Fischer",
+     "pid": "32/9996"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GalalH10",
+   "title": "Latency Sensitive FMA Design.",
+   "pages": "129-138",
+   "doi": "10.1109/ARITH.2011.26",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sameh Galal",
+     "pid": "93/5975"
+    },
+    {
+     "name": "Mark Horowitz",
+     "pid": "h/MarkHorowitz"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GandinoLMB10",
+   "title": "A General Approach for Improving RNS Montgomery Exponentiation Using Pre-processing.",
+   "pages": "195-204",
+   "doi": "10.1109/ARITH.2011.35",
+   "url": "",
+   "authors": [
+    {
+     "name": "Filippo Gandino",
+     "pid": "74/374"
+    },
+    {
+     "name": "Fabrizio Lamberti",
+     "pid": "39/393"
+    },
+    {
+     "name": "Paolo Montuschi",
+     "pid": "68/2893"
+    },
+    {
+     "name": "Jean-Claude Bajard",
+     "pid": "71/570"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GorginJ10",
+   "title": "A Family of High Radix Signed Digit Adders.",
+   "pages": "112-120",
+   "doi": "10.1109/ARITH.2011.24",
+   "url": "",
+   "authors": [
+    {
+     "name": "Saeid Gorgin 0001",
+     "pid": "92/547"
+    },
+    {
+     "name": "Ghassem Jaberipur",
+     "pid": "09/2313"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HarveyZ10",
+   "title": "Short Division of Long Integers.",
+   "pages": "7-14",
+   "doi": "10.1109/ARITH.2011.11",
+   "url": "",
+   "authors": [
+    {
+     "name": "David Harvey",
+     "pid": "40/5991"
+    },
+    {
+     "name": "Paul Zimmermann 0001",
+     "pid": "z/PZimmermann"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/IsmailC10",
+   "title": "ROM-less LNS.",
+   "pages": "43-51",
+   "doi": "10.1109/ARITH.2011.15",
+   "url": "",
+   "authors": [
+    {
+     "name": "Rizalafande Che Ismail",
+     "pid": "130/8541"
+    },
+    {
+     "name": "J. Nicholas Coleman",
+     "pid": "248/1856"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/JeannerodJMR10",
+   "title": "How to Square Floats Accurately and Efficiently on the ST231 Integer Processor.",
+   "pages": "77-81",
+   "doi": "10.1109/ARITH.2011.19",
+   "url": "",
+   "authors": [
+    {
+     "name": "Claude-Pierre Jeannerod",
+     "pid": "39/4442"
+    },
+    {
+     "name": "Jingyan Jourdan-Lu",
+     "pid": "84/9379"
+    },
+    {
+     "name": "Christophe Monat",
+     "pid": "72/4281"
+    },
+    {
+     "name": "Guillaume Revy",
+     "pid": "30/2489"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Langhammer10",
+   "title": "Teraflop FPGA Design.",
+   "pages": "187-188",
+   "doi": "10.1109/ARITH.2011.32",
+   "url": "",
+   "authors": [
+    {
+     "name": "Martin Langhammer",
+     "pid": "86/4036"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LipetzS10",
+   "title": "Self Checking in Current Floating-Point Units.",
+   "pages": "73-76",
+   "doi": "10.1109/ARITH.2011.18",
+   "url": "",
+   "authors": [
+    {
+     "name": "Daniel Lipetz",
+     "pid": "45/9995"
+    },
+    {
+     "name": "Eric Schwarz",
+     "pid": "48/315"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Lutz10",
+   "title": "Fused Multiply-Add Microarchitecture Comprising Separate Early-Normalizing Multiply and Add Pipelines.",
+   "pages": "123-128",
+   "doi": "10.1109/ARITH.2011.25",
+   "url": "",
+   "authors": [
+    {
+     "name": "David Raymond Lutz",
+     "pid": "63/5918"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MatulaP10",
+   "title": "A Prescale-Lookup-Postscale Additive Procedure for Obtaining a Single Precision Ulp Accurate Reciprocal.",
+   "pages": "177-183",
+   "doi": "10.1109/ARITH.2011.31",
+   "url": "",
+   "authors": [
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    },
+    {
+     "name": "Mihai T. Panu",
+     "pid": "96/9994"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MouilleronR10",
+   "title": "Automatic Generation of Fast and Certified Code for Polynomial Evaluation.",
+   "pages": "233-242",
+   "doi": "10.1109/ARITH.2011.39",
+   "url": "",
+   "authors": [
+    {
+     "name": "Christophe Mouilleron",
+     "pid": "51/9379"
+    },
+    {
+     "name": "Guillaume Revy",
+     "pid": "30/2489"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Nannarelli10",
+   "title": "Radix-16 Combined Division and Square Root Unit.",
+   "pages": "169-176",
+   "doi": "10.1109/ARITH.2011.30",
+   "url": "",
+   "authors": [
+    {
+     "name": "Alberto Nannarelli",
+     "pid": "34/1571"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/PreusserZS10",
+   "title": "Accelerating Computations on FPGA Carry Chains by Operand Compaction.",
+   "pages": "95-102",
+   "doi": "10.1109/ARITH.2011.22",
+   "url": "",
+   "authors": [
+    {
+     "name": "Thomas B. Preußer",
+     "pid": "86/4269"
+    },
+    {
+     "name": "Martin Zabel",
+     "pid": "29/6004"
+    },
+    {
+     "name": "Rainer G. Spallek",
+     "pid": "64/6735"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SarbisheiR10",
+   "title": "On the Fixed-Point Accuracy Analysis and Optimization of FFT Units with CORDIC Multipliers.",
+   "pages": "62-69",
+   "doi": "10.1109/ARITH.2011.17",
+   "url": "",
+   "authors": [
+    {
+     "name": "Omid Sarbishei",
+     "pid": "18/5879"
+    },
+    {
+     "name": "Katarzyna Radecka",
+     "pid": "79/5582"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/TangBDS10",
+   "title": "Tight Certification Techniques for Digit-by-Rounding Algorithms with Application to a New 1/sqrt(x) Design.",
+   "pages": "159-168",
+   "doi": "10.1109/ARITH.2011.29",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ping Tak Peter Tang",
+     "pid": "02/917"
+    },
+    {
+     "name": "J. Adam Butts",
+     "pid": "27/2849"
+    },
+    {
+     "name": "Ron O. Dror",
+     "pid": "23/256"
+    },
+    {
+     "name": "David E. Shaw",
+     "pid": "70/662"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/VzquezB10",
+   "title": "Composite Iterative Algorithm and Architecture for q-th Root Calculation.",
+   "pages": "52-61",
+   "doi": "10.1109/ARITH.2011.16",
+   "url": "",
+   "authors": [
+    {
+     "name": "Álvaro Vázquez",
+     "pid": "95/827"
+    },
+    {
+     "name": "Javier D. Bruguera",
+     "pid": "89/806"
+    }
+   ]
+  }
+ ]
+}

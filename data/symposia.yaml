@@ -1,0 +1,46 @@
+# All IEEE Symposia on Computer Arithmetic (ARITH), from the first one.
+#
+# n       number of the symposium (ARITH 1 = 1969)
+# year    year it took place
+# dates   dates as the official archive gives them (empty = not checked yet)
+# place   city and country
+# dblp    key of its table of contents on dblp (https://dblp.org/db/conf/arith/<key>.html)
+# web     own web site of that symposium, if one is still online
+# checked true when dates and place were confirmed from an official source
+#         (ARITH archive page https://www.arith2026.org/archive.html or the
+#         proceedings title on IEEE Xplore / dblp). false = from memory, verify.
+#         Dates of ARITH 2-23 come from the proceedings titles on dblp (2026-11-26).
+
+- {n: 1,  year: 1969, dates: "June 16, 1969", place: "Minneapolis, Minnesota, USA", dblp: "", web: "", checked: true}   # not a dblp proceedings: papers printed in IEEE Trans. Computers C-19(8), Aug. 1970 (list: acsel-lab arith1.html)
+- {n: 2,  year: 1972, dates: "May 15-16, 1972", place: "College Park, Maryland, USA", dblp: arith1972, web: "", checked: true}
+- {n: 3,  year: 1975, dates: "Nov. 19-20, 1975", place: "Dallas, Texas, USA", dblp: arith1975, web: "", checked: true}
+- {n: 4,  year: 1978, dates: "Oct. 25-27, 1978", place: "Santa Monica, California, USA", dblp: arith1978, web: "", checked: true}
+- {n: 5,  year: 1981, dates: "May 16-19, 1981", place: "Ann Arbor, Michigan, USA", dblp: arith1981, web: "", checked: true}
+- {n: 6,  year: 1983, dates: "June 20-22, 1983", place: "Aarhus, Denmark", dblp: arith1983, web: "", checked: true}
+- {n: 7,  year: 1985, dates: "June 4-6, 1985", place: "Urbana, Illinois, USA", dblp: arith1985, web: "", checked: true}
+- {n: 8,  year: 1987, dates: "May 18-21, 1987", place: "Como, Italy", dblp: arith1987, web: "", checked: true}
+- {n: 9,  year: 1989, dates: "Sept. 6-8, 1989", place: "Santa Monica, California, USA", dblp: arith1989, web: "", checked: true}
+- {n: 10, year: 1991, dates: "June 26-28, 1991", place: "Grenoble, France", dblp: arith1991, web: "", checked: true}
+- {n: 11, year: 1993, dates: "June 29 - July 2, 1993", place: "Windsor, Ontario, Canada", dblp: arith1993, web: "", checked: true}
+- {n: 12, year: 1995, dates: "July 19-21, 1995", place: "Bath, UK", dblp: arith1995, web: "", checked: true}
+- {n: 13, year: 1997, dates: "July 6-9, 1997", place: "Asilomar, California, USA", dblp: arith1997, web: "", checked: true}
+- {n: 14, year: 1999, dates: "April 14-16, 1999", place: "Adelaide, Australia", dblp: arith1999, web: "", checked: true}
+- {n: 15, year: 2001, dates: "June 11-17, 2001", place: "Vail, Colorado, USA", dblp: arith2001, web: "", checked: true}
+- {n: 16, year: 2003, dates: "June 15-18, 2003", place: "Santiago de Compostela, Spain", dblp: arith2003, web: "", checked: true}
+- {n: 17, year: 2005, dates: "June 27-29, 2005", place: "Cape Cod, Massachusetts, USA", dblp: arith2005, web: "", checked: true}
+- {n: 18, year: 2007, dates: "June 25-27, 2007", place: "Montpellier, France", dblp: arith2007, web: "", checked: true}
+- {n: 19, year: 2009, dates: "June 9-10, 2009", place: "Portland, Oregon, USA", dblp: arith2009, web: "", checked: true}
+- {n: 20, year: 2011, dates: "July 25-27, 2011", place: "Tübingen, Germany", dblp: arith2010, web: "", checked: true}   # dblp files the 2011 proceedings under the key arith2010
+- {n: 21, year: 2013, dates: "Apr. 7-10, 2013", place: "Austin, Texas, USA", dblp: arith2013, web: "", checked: true}
+- {n: 22, year: 2015, dates: "June 22-24, 2015", place: "Lyon, France", dblp: arith2015, web: "", checked: true}
+- {n: 23, year: 2016, dates: "July 10-13, 2016", place: "Silicon Valley, California, USA", dblp: arith2016, web: "", checked: true}
+- {n: 24, year: 2017, dates: "July 24-26, 2017", place: "London, UK", dblp: arith2017, web: "", checked: true}
+- {n: 25, year: 2018, dates: "June 25-27, 2018", place: "Amherst, USA", dblp: arith2018, web: "", checked: true}
+- {n: 26, year: 2019, dates: "June 10-12, 2019", place: "Kyoto, Japan", dblp: arith2019, web: "", checked: true}
+- {n: 27, year: 2020, dates: "June 7-10, 2020", place: "Portland, USA (virtual)", dblp: arith2020, web: "", checked: true}
+- {n: 28, year: 2021, dates: "June 13-16, 2021", place: "Torino, Italy (virtual)", dblp: arith2021, web: "", checked: true}   # dblp title says Lyngby, Denmark, June 14-16; the official archive says Torino (virtual) - we keep the archive
+- {n: 29, year: 2022, dates: "Sept. 12-14, 2022", place: "Lyon, France (virtual)", dblp: arith2022, web: "", checked: true}
+- {n: 30, year: 2023, dates: "Sept. 4-6, 2023", place: "Portland, USA", dblp: arith2023, web: "", checked: true}
+- {n: 31, year: 2024, dates: "June 10-12, 2024", place: "Málaga, Spain", dblp: arith2024, web: "", checked: true}
+- {n: 32, year: 2025, dates: "May 4-7, 2025", place: "El Paso, USA", dblp: arith2025, web: "", checked: true}
+- {n: 33, year: 2026, dates: "June 28 - July 1, 2026", place: "Fulda, Germany", dblp: arith2026, web: "https://www.arith2026.org/", checked: true}

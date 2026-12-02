@@ -1,0 +1,143 @@
+{
+ "n": 31,
+ "source": "programme",
+ "url": "https://www.ac.uma.es/arith2024/program.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "note": "Talks of the printed programme that are not papers of the proceedings, and the chairs of its sessions.",
+ "papers": [
+  {
+   "title": "Report from IEEE WG P3109: Arithmetic Formats for Machine Learning",
+   "kind": "keynote",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.ac.uma.es/arith2024/program.html",
+   "authors": [
+    {
+     "name": "Andrew Fitzgibbon",
+     "pid": "f/AndrewWFitzgibbon",
+     "matched": "same full name"
+    }
+   ]
+  },
+  {
+   "title": "Immense-scale Machine Learning: The Big, the Small, and the Not Right At All",
+   "kind": "keynote",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.ac.uma.es/arith2024/program.html",
+   "authors": [
+    {
+     "name": "Norman P. Jouppi",
+     "pid": "",
+     "matched": "new person (name only)"
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Arithmetic for Cryptography",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.ac.uma.es/arith2024/program.html",
+   "authors": [
+    {
+     "name": "Leonel Sousa",
+     "pid": "s/LeonelSousa",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Datapath Design I",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.ac.uma.es/arith2024/program.html",
+   "authors": [
+    {
+     "name": "Mioara Joldes",
+     "pid": "33/7693",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Datapath Design II",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.ac.uma.es/arith2024/program.html",
+   "authors": [
+    {
+     "name": "Bogdan Pasca",
+     "pid": "31/8122",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Math Tools, Libraries and Software Evaluation",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.ac.uma.es/arith2024/program.html",
+   "authors": [
+    {
+     "name": "Theo Drane",
+     "pid": "23/10954",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Transcendental functions and error analysis",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.ac.uma.es/arith2024/program.html",
+   "authors": [
+    {
+     "name": "Mantas Mikaitis",
+     "pid": "202/6177",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Arithmetic Operators",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.ac.uma.es/arith2024/program.html",
+   "authors": [
+    {
+     "name": "Christoph Lauter",
+     "pid": "16/4680",
+     "matched": "same surname, compatible first name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Alternative formats",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.ac.uma.es/arith2024/program.html",
+   "authors": [
+    {
+     "name": "Florent de Dinechin",
+     "pid": "74/1204",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  }
+ ]
+}

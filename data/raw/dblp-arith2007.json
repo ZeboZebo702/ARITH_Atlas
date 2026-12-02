@@ -1,0 +1,574 @@
+{
+ "n": 18,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith2007.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/AharoniMZ07",
+   "title": "Solving Constraints on the Intermediate Result of Decimal Floating-Point Operations.",
+   "pages": "38-45",
+   "doi": "10.1109/ARITH.2007.33",
+   "url": "",
+   "authors": [
+    {
+     "name": "Merav Aharoni",
+     "pid": "42/3991"
+    },
+    {
+     "name": "Ron Maharik",
+     "pid": "75/889"
+    },
+    {
+     "name": "Abraham Ziv",
+     "pid": "53/3586"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BeuchatSTO07",
+   "title": "An Algorithm for the nt Pairing Calculation in Characteristic Three and its Hardware Implementation.",
+   "pages": "97-104",
+   "doi": "10.1109/ARITH.2007.10",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean-Luc Beuchat",
+     "pid": "82/3494"
+    },
+    {
+     "name": "Masaaki Shirase",
+     "pid": "00/823"
+    },
+    {
+     "name": "Tsuyoshi Takagi",
+     "pid": "t/TsuyoshiTakagi"
+    },
+    {
+     "name": "Eiji Okamoto",
+     "pid": "74/2114"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BoldoF07",
+   "title": "Formal Verification of Floating-Point Programs.",
+   "pages": "187-194",
+   "doi": "10.1109/ARITH.2007.20",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sylvie Boldo",
+     "pid": "91/6208"
+    },
+    {
+     "name": "Jean-Christophe Filliâtre",
+     "pid": "06/423"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BrisebarreC07",
+   "title": "Efficient polynomial L-approximations.",
+   "pages": "169-176",
+   "doi": "10.1109/ARITH.2007.17",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nicolas Brisebarre",
+     "pid": "71/5350"
+    },
+    {
+     "name": "Sylvain Chevillard",
+     "pid": "02/6661"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BrisebarreH07",
+   "title": "Floating-point L2-approximations to functions.",
+   "pages": "177-186",
+   "doi": "10.1109/ARITH.2007.38",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nicolas Brisebarre",
+     "pid": "71/5350"
+    },
+    {
+     "name": "Guillaume Hanrot",
+     "pid": "67/2420"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BurgessH07",
+   "title": "Design of the ARM VFP11 Divide and Square Root Synthesisable Macrocell.",
+   "pages": "87-96",
+   "doi": "10.1109/ARITH.2007.15",
+   "url": "",
+   "authors": [
+    {
+     "name": "Neil Burgess",
+     "pid": "54/4203"
+    },
+    {
+     "name": "Chris N. Hinds",
+     "pid": "205/4231"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ChoS07",
+   "title": "Serial Parallel Multiplier Design in Quantum-dot Cellular Automata.",
+   "pages": "7-15",
+   "doi": "10.1109/ARITH.2007.32",
+   "url": "",
+   "authors": [
+    {
+     "name": "Heumpil Cho",
+     "pid": "55/4584"
+    },
+    {
+     "name": "Earl E. Swartzlander Jr.",
+     "pid": "35/4911"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ChungH07",
+   "title": "Asymmetric Squaring Formulae.",
+   "pages": "113-122",
+   "doi": "10.1109/ARITH.2007.11",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jaewook Chung",
+     "pid": "61/2162"
+    },
+    {
+     "name": "M. Anwar Hasan",
+     "pid": "h/MAnwarHasan"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ChungH07a",
+   "title": "Montgomery Reduction Algorithm for Modular Multiplication Using Low-Weight Polynomial Form Integers.",
+   "pages": "230-239",
+   "doi": "10.1109/ARITH.2007.23",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jaewook Chung",
+     "pid": "61/2162"
+    },
+    {
+     "name": "M. Anwar Hasan",
+     "pid": "h/MAnwarHasan"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CorneaAHTST07",
+   "title": "A Software Implementation of the IEEE 754R Decimal Floating-Point Arithmetic Using the Binary Encoding Format.",
+   "pages": "29-37",
+   "doi": "10.1109/ARITH.2007.7",
+   "url": "",
+   "authors": [
+    {
+     "name": "Marius Cornea",
+     "pid": "61/6723"
+    },
+    {
+     "name": "Cristina Anderson",
+     "pid": "74/2639"
+    },
+    {
+     "name": "John Harrison 0001",
+     "pid": "72/960-1"
+    },
+    {
+     "name": "Ping Tak Peter Tang",
+     "pid": "02/917"
+    },
+    {
+     "name": "Eric Schneider",
+     "pid": "11/4696"
+    },
+    {
+     "name": "Charles Tsen",
+     "pid": "38/5628"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DetreyDP07",
+   "title": "Return of the hardware floating-point elementary function.",
+   "pages": "161-168",
+   "doi": "10.1109/ARITH.2007.29",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jérémie Detrey",
+     "pid": "73/2340"
+    },
+    {
+     "name": "Florent de Dinechin",
+     "pid": "74/1204"
+    },
+    {
+     "name": "Xavier Pujol",
+     "pid": "36/6544"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DimitrovIZ07",
+   "title": "Multiplication by a Constant is Sublinear.",
+   "pages": "261-268",
+   "doi": "10.1109/ARITH.2007.24",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vassil S. Dimitrov",
+     "pid": "02/6940"
+    },
+    {
+     "name": "Laurent Imbert",
+     "pid": "57/4865"
+    },
+    {
+     "name": "Andrew Zakaluzny",
+     "pid": "68/6279"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ErleSH07",
+   "title": "Decimal Floating-Point Multiplication Via Carry-Save Addition.",
+   "pages": "46-55",
+   "doi": "10.1109/ARITH.2007.14",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mark A. Erle",
+     "pid": "01/5737"
+    },
+    {
+     "name": "Michael J. Schulte",
+     "pid": "s/MichaelJSchulte"
+    },
+    {
+     "name": "Brian J. Hickmann",
+     "pid": "47/2899"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Fousse07",
+   "title": "Accurate Multiple-Precision Gauss-Legendre Quadrature.",
+   "pages": "150-160",
+   "doi": "10.1109/ARITH.2007.8",
+   "url": "",
+   "authors": [
+    {
+     "name": "Laurent Fousse",
+     "pid": "50/2819"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HanrotLSZ07",
+   "title": "Worst Cases of a Periodic Function for Large Arguments.",
+   "pages": "133-140",
+   "doi": "10.1109/ARITH.2007.37",
+   "url": "",
+   "authors": [
+    {
+     "name": "Guillaume Hanrot",
+     "pid": "67/2420"
+    },
+    {
+     "name": "Vincent Lefèvre",
+     "pid": "47/3864"
+    },
+    {
+     "name": "Damien Stehlé",
+     "pid": "03/2822"
+    },
+    {
+     "name": "Paul Zimmermann 0001",
+     "pid": "z/PZimmermann"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HasenplaughGG07",
+   "title": "Fast Modular Reduction.",
+   "pages": "225-229",
+   "doi": "10.1109/ARITH.2007.18",
+   "url": "",
+   "authors": [
+    {
+     "name": "William Hasenplaugh",
+     "pid": "68/3582"
+    },
+    {
+     "name": "Gunnar Gaubatz",
+     "pid": "25/3460"
+    },
+    {
+     "name": "Vinodh Gopal",
+     "pid": "83/3541"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HilewitzL07",
+   "title": "Performing Advanced Bit Manipulations Efficiently in General-Purpose Processors.",
+   "pages": "251-260",
+   "doi": "10.1109/ARITH.2007.27",
+   "url": "",
+   "authors": [
+    {
+     "name": "Yedidya Hilewitz",
+     "pid": "06/4536"
+    },
+    {
+     "name": "Ruby B. Lee",
+     "pid": "87/4706"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HuangSDW07",
+   "title": "A New Architecture For Multiple-Precision Floating-Point Multiply-Add Fused Unit Design.",
+   "pages": "69-76",
+   "doi": "10.1109/ARITH.2007.5",
+   "url": "",
+   "authors": [
+    {
+     "name": "Libo Huang 0002",
+     "pid": "48/4863-2"
+    },
+    {
+     "name": "Li Shen 0007",
+     "pid": "91/3680-7"
+    },
+    {
+     "name": "Kui Dai",
+     "pid": "s/KuiDai"
+    },
+    {
+     "name": "Zhiying Wang 0003",
+     "pid": "w/ZhiyingWang-3"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KapreD07",
+   "title": "Optimistic Parallelization of Floating-Point Accumulation.",
+   "pages": "205-216",
+   "doi": "10.1109/ARITH.2007.25",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nachiket Kapre",
+     "pid": "47/5106"
+    },
+    {
+     "name": "André DeHon",
+     "pid": "d/ADeHon"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Knowles07",
+   "title": "The Return of Silicon Efficiency.",
+   "pages": "3",
+   "doi": "10.1109/ARITH.2007.36",
+   "url": "",
+   "authors": [
+    {
+     "name": "Simon Knowles",
+     "pid": "57/6859"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KobayashiTT07",
+   "title": "An Algorithm for Inversion in GF(2m) Suitable for Implementation Using a Polynomial Multiply Instruction on GF(2).",
+   "pages": "105-112",
+   "doi": "10.1109/ARITH.2007.9",
+   "url": "",
+   "authors": [
+    {
+     "name": "Katsuki Kobayashi",
+     "pid": "04/5325"
+    },
+    {
+     "name": "Naofumi Takagi",
+     "pid": "47/3300"
+    },
+    {
+     "name": "Kazuyoshi Takagi",
+     "pid": "25/599"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LangloisL07",
+   "title": "How to Ensure a Faithful Polynomial Evaluation with the Compensated Horner Algorithm.",
+   "pages": "141-149",
+   "doi": "10.1109/ARITH.2007.21",
+   "url": "",
+   "authors": [
+    {
+     "name": "Philippe Langlois",
+     "pid": "46/4703"
+    },
+    {
+     "name": "Nicolas Louvet",
+     "pid": "82/5196"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/PatilAHHA07",
+   "title": "Robust Energy-Efficient Adder Topologies.",
+   "pages": "16-28",
+   "doi": "10.1109/ARITH.2007.31",
+   "url": "",
+   "authors": [
+    {
+     "name": "Dinesh Patil",
+     "pid": "49/4093"
+    },
+    {
+     "name": "Omid Azizi",
+     "pid": "27/5206"
+    },
+    {
+     "name": "Mark Horowitz",
+     "pid": "h/MarkHorowitz"
+    },
+    {
+     "name": "Ron Ho",
+     "pid": "35/2383"
+    },
+    {
+     "name": "Rajesh Ananthraman",
+     "pid": "69/2100"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SaldamliK07",
+   "title": "Spectral Modular Exponentiation.",
+   "pages": "123-132",
+   "doi": "10.1109/ARITH.2007.34",
+   "url": "",
+   "authors": [
+    {
+     "name": "Gökay Saldamli",
+     "pid": "73/4197"
+    },
+    {
+     "name": "Çetin Kaya Koç",
+     "pid": "01/4208"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Sousa07",
+   "title": "Efficient Method for Magnitude Comparison in RNS Based on Two Pairs of Conjugate Moduli.",
+   "pages": "240-250",
+   "doi": "10.1109/ARITH.2007.16",
+   "url": "",
+   "authors": [
+    {
+     "name": "Leonel Sousa",
+     "pid": "s/LeonelSousa"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Tang07",
+   "title": "Modular Multiplication using Redundant Digit Division.",
+   "pages": "217-224",
+   "doi": "10.1109/ARITH.2007.22",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ping Tak Peter Tang",
+     "pid": "02/917"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/TrongSSK07",
+   "title": "P6 Binary Floating-Point Unit.",
+   "pages": "77-86",
+   "doi": "10.1109/ARITH.2007.26",
+   "url": "",
+   "authors": [
+    {
+     "name": "Son Dao Trong",
+     "pid": "29/6737"
+    },
+    {
+     "name": "Martin S. Schmookler",
+     "pid": "02/4072"
+    },
+    {
+     "name": "Eric M. Schwarz",
+     "pid": "34/1836"
+    },
+    {
+     "name": "Michael Kroener",
+     "pid": "33/6914"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/VazquezAM07",
+   "title": "A New Family of High.Performance Parallel Decimal Multipliers.",
+   "pages": "195-204",
+   "doi": "10.1109/ARITH.2007.6",
+   "url": "",
+   "authors": [
+    {
+     "name": "Álvaro Vázquez",
+     "pid": "95/827"
+    },
+    {
+     "name": "Elisardo Antelo",
+     "pid": "48/2572"
+    },
+    {
+     "name": "Paolo Montuschi",
+     "pid": "68/2893"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/WangS07",
+   "title": "Decimal Floating-Point Adder and Multifunction Unit with Injection-Based Rounding.",
+   "pages": "56-68",
+   "doi": "10.1109/ARITH.2007.13",
+   "url": "",
+   "authors": [
+    {
+     "name": "Liang-Kai Wang",
+     "pid": "50/6839"
+    },
+    {
+     "name": "Michael J. Schulte",
+     "pid": "s/MichaelJSchulte"
+    }
+   ]
+  }
+ ]
+}

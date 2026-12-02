@@ -1,0 +1,28 @@
+{
+ "symposia_total": 33,
+ "symposia_with_data": 33,
+ "symposia_complete": 33,
+ "papers": 970,
+ "talks": 36,
+ "talks_by_kind": {
+  "keynote": 14,
+  "invited": 7,
+  "journal": 2,
+  "panel": 4,
+  "demo": 9
+ },
+ "sessions_with_chairs": 77,
+ "authors": 1270,
+ "speakers_without_paper": 31,
+ "coauthor_links": 2250,
+ "groups": 265,
+ "largest_group": 557,
+ "single_people": 104,
+ "confidence": {
+  "high": 1250,
+  "medium": 51,
+  "low": 0
+ },
+ "look_alike_pairs_open": 0,
+ "maybe_two_people_open": 18
+}

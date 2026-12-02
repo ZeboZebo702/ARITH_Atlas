@@ -1,0 +1,613 @@
+{
+ "n": 10,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith1991.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/Alverson91",
+   "title": "Integer division using reciprocals.",
+   "pages": "186-190",
+   "doi": "10.1109/ARITH.1991.145558",
+   "url": "",
+   "authors": [
+    {
+     "name": "Robert Alverson",
+     "pid": "85/5324"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BohlenderWKM91",
+   "title": "Semantics for exact floating point operations.",
+   "pages": "22-26",
+   "doi": "10.1109/ARITH.1991.145529",
+   "url": "",
+   "authors": [
+    {
+     "name": "Gerd Bohlender",
+     "pid": "05/6323"
+    },
+    {
+     "name": "Wolfgang Walter",
+     "pid": "24/1126"
+    },
+    {
+     "name": "Peter Kornerup",
+     "pid": "03/5202"
+    },
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Chaitin-ChatelinF91",
+   "title": "Analysis of arithmetic algorithms: a statistical study.",
+   "pages": "10-16",
+   "doi": "10.1109/ARITH.1991.145527",
+   "url": "",
+   "authors": [
+    {
+     "name": "Françoise Chaitin-Chatelin",
+     "pid": "46/6585"
+    },
+    {
+     "name": "Valérie Frayssé",
+     "pid": "60/2388"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ChanSTO91",
+   "title": "Delay optimization of carry-skip adders and block carry-lookahead adders.",
+   "pages": "154-164",
+   "doi": "10.1109/ARITH.1991.145552",
+   "url": "",
+   "authors": [
+    {
+     "name": "Pak K. Chan",
+     "pid": "36/2354"
+    },
+    {
+     "name": "Martine D. F. Schlag",
+     "pid": "s/MartineDFSchlag"
+    },
+    {
+     "name": "Clark D. Thomborson",
+     "pid": "t/CDThomborson"
+    },
+    {
+     "name": "Vojin G. Oklobdzija",
+     "pid": "22/1080"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ChiangL91",
+   "title": "A general division algorithm for residue number systems.",
+   "pages": "76-83",
+   "doi": "10.1109/ARITH.1991.145537",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jen-Shiun Chiang",
+     "pid": "c/JenShiunChiang"
+    },
+    {
+     "name": "Mi Lu",
+     "pid": "71/3350"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DupratHK91",
+   "title": "New redundant representations of complex numbers and vectors.",
+   "pages": "2-9",
+   "doi": "10.1109/ARITH.1991.145526",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean Duprat",
+     "pid": "23/6399"
+    },
+    {
+     "name": "Yvan Herreros",
+     "pid": "32/2345"
+    },
+    {
+     "name": "Sylvanus Kla",
+     "pid": "90/4743"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/FergusonB91",
+   "title": "Accurate and monotone approximations of some transcendental functions.",
+   "pages": "237-244",
+   "doi": "10.1109/ARITH.1991.145566",
+   "url": "",
+   "authors": [
+    {
+     "name": "Warren E. Ferguson",
+     "pid": "45/300"
+    },
+    {
+     "name": "Tom Brightman",
+     "pid": "23/11066"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Frougny91",
+   "title": "Representation of numbers in nonclassical numeration systems.",
+   "pages": "17-21",
+   "doi": "10.1109/ARITH.1991.145528",
+   "url": "",
+   "authors": [
+    {
+     "name": "Christiane Frougny",
+     "pid": "27/7026"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Gamberger91",
+   "title": "New approach to integer division in residue number systems.",
+   "pages": "84-91",
+   "doi": "10.1109/ARITH.1991.145538",
+   "url": "",
+   "authors": [
+    {
+     "name": "Dragan Gamberger",
+     "pid": "33/1219"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Guyot91",
+   "title": "OCAPI: architecture of a VLSI coprocessor for the GCD and the extended GCD of large numbers.",
+   "pages": "226-231",
+   "doi": "10.1109/ARITH.1991.145564",
+   "url": "",
+   "authors": [
+    {
+     "name": "Alain Guyot",
+     "pid": "96/4908"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HsiaoD91",
+   "title": "The CORDIC Householder algorithm.",
+   "pages": "256-263",
+   "doi": "10.1109/ARITH.1991.145569",
+   "url": "",
+   "authors": [
+    {
+     "name": "Shen-Fu Hsiao",
+     "pid": "90/1566"
+    },
+    {
+     "name": "Jean-Marc Delosme",
+     "pid": "02/6268"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HullCH91",
+   "title": "Specifications for a variable-precision arithmetic coprocessor.",
+   "pages": "127-131",
+   "doi": "10.1109/ARITH.1991.145548",
+   "url": "",
+   "authors": [
+    {
+     "name": "Thomas E. Hull",
+     "pid": "77/815"
+    },
+    {
+     "name": "Marty S. Cohen",
+     "pid": "99/5977"
+    },
+    {
+     "name": "C. B. Hall",
+     "pid": "94/11065"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Kantabutra91",
+   "title": "Designing optimum carry-skip adders.",
+   "pages": "146-153",
+   "doi": "10.1109/ARITH.1991.145551",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vitit Kantabutra",
+     "pid": "84/4184"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Knofel91",
+   "title": "Fast hardware units for the computation of accurate dot products.",
+   "pages": "70-74",
+   "doi": "10.1109/ARITH.1991.145536",
+   "url": "",
+   "authors": [
+    {
+     "name": "Andreas Knöfel",
+     "pid": "65/11065"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Kuhnel91",
+   "title": "Optimal purely systolic addition.",
+   "pages": "172-179",
+   "doi": "10.1109/ARITH.1991.145555",
+   "url": "",
+   "authors": [
+    {
+     "name": "Lars Kühnel",
+     "pid": "20/9511"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LangeD91",
+   "title": "Design and implementation of a floating-point quasi-systolic general purpose CORDIC rotator for high-rate parallel data and signal processing.",
+   "pages": "272-281",
+   "doi": "10.1109/ARITH.1991.145571",
+   "url": "",
+   "authors": [
+    {
+     "name": "Alfons A. J. de Lange",
+     "pid": "37/1411"
+    },
+    {
+     "name": "Ed F. Deprettere",
+     "pid": "89/6154"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LeeL91",
+   "title": "SVD by constant-factor-redundant-CORDIC.",
+   "pages": "264-271",
+   "doi": "10.1109/ARITH.1991.145570",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jeong-A Lee",
+     "pid": "47/1839"
+    },
+    {
+     "name": "Tomás Lang",
+     "pid": "55/6764"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LynchS91",
+   "title": "The redundant cell adder.",
+   "pages": "165-170",
+   "doi": "10.1109/ARITH.1991.145553",
+   "url": "",
+   "authors": [
+    {
+     "name": "Thomas W. Lynch",
+     "pid": "14/6383"
+    },
+    {
+     "name": "Earl E. Swartzlander Jr.",
+     "pid": "35/4911"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MehtaPS91",
+   "title": "High-speed multiplier design using multi-input counter and compressor circuits.",
+   "pages": "43-50",
+   "doi": "10.1109/ARITH.1991.145532",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mayur Mehta",
+     "pid": "85/6011"
+    },
+    {
+     "name": "Vijay Parmar",
+     "pid": "83/2675"
+    },
+    {
+     "name": "Earl E. Swartzlander Jr.",
+     "pid": "35/4911"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MontuschiC91",
+   "title": "Simple radix 2 division and square root with skipping of some addition steps.",
+   "pages": "202-209",
+   "doi": "10.1109/ARITH.1991.145560",
+   "url": "",
+   "authors": [
+    {
+     "name": "Paolo Montuschi",
+     "pid": "68/2893"
+    },
+    {
+     "name": "Luigi Ciminiera",
+     "pid": "40/5391"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MullerRR91",
+   "title": "Exact accumulation of floating-point numbers.",
+   "pages": "64-69",
+   "doi": "10.1109/ARITH.1991.145535",
+   "url": "",
+   "authors": [
+    {
+     "name": "Michael Müller 0002",
+     "pid": "08/6354-2"
+    },
+    {
+     "name": "Christine Rüb",
+     "pid": "82/130"
+    },
+    {
+     "name": "Wolfgang Rülling",
+     "pid": "97/2872"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/OrupK91",
+   "title": "A high-radix hardware algorithm for calculating the exponential ME modulo N.",
+   "pages": "51-56",
+   "doi": "10.1109/ARITH.1991.145533",
+   "url": "",
+   "authors": [
+    {
+     "name": "Holger Orup",
+     "pid": "15/6500"
+    },
+    {
+     "name": "Peter Kornerup",
+     "pid": "03/5202"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ParikhM91",
+   "title": "A redundant binary Euclidean GCD algorithm.",
+   "pages": "220-225",
+   "doi": "10.1109/ARITH.1991.145563",
+   "url": "",
+   "authors": [
+    {
+     "name": "Shrikant N. Parikh",
+     "pid": "68/11065"
+    },
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/PatersonZ91",
+   "title": "Shallow multiplication circuits.",
+   "pages": "28-34",
+   "doi": "10.1109/ARITH.1991.145530",
+   "url": "",
+   "authors": [
+    {
+     "name": "Michael S. Paterson",
+     "pid": "12/3651"
+    },
+    {
+     "name": "Uri Zwick",
+     "pid": "z/UriZwick"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Piestrak91",
+   "title": "Design of residue generators and multioperand modular adders using carry-save adders.",
+   "pages": "100-107",
+   "doi": "10.1109/ARITH.1991.145540",
+   "url": "",
+   "authors": [
+    {
+     "name": "Stanislaw J. Piestrak",
+     "pid": "69/6102"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Priest91",
+   "title": "Algorithms for arbitrary precision floating point arithmetic.",
+   "pages": "132-143",
+   "doi": "10.1109/ARITH.1991.145549",
+   "url": "",
+   "authors": [
+    {
+     "name": "Douglas M. Priest",
+     "pid": "59/1149"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Takagi91",
+   "title": "A radix-4 modular multiplication hardware algorithm efficient for iterative modular multiplications.",
+   "pages": "35-42",
+   "doi": "10.1109/ARITH.1991.145531",
+   "url": "",
+   "authors": [
+    {
+     "name": "Naofumi Takagi",
+     "pid": "47/3300"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Tang91",
+   "title": "Table-lookup algorithms for elementary functions and their error analysis.",
+   "pages": "232-236",
+   "doi": "10.1109/ARITH.1991.145565",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ping Tak Peter Tang",
+     "pid": "02/917"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/TuE91",
+   "title": "Application of on-line arithmetic algorithms to the SVD computation: preliminary results.",
+   "pages": "246-255",
+   "doi": "10.1109/ARITH.1991.145568",
+   "url": "",
+   "authors": [
+    {
+     "name": "Paul K.-G. Tu",
+     "pid": "13/4731"
+    },
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Turner91",
+   "title": "Implementation and analysis of extended SLI operations.",
+   "pages": "118-126",
+   "doi": "10.1109/ARITH.1991.145547",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter R. Turner",
+     "pid": "45/5361"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Vuillemin91",
+   "title": "Constant time arbitrary length synchronous binary counters.",
+   "pages": "180-183",
+   "doi": "10.1109/ARITH.1991.145556",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean Vuillemin",
+     "pid": "67/335"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/WigleyJRM91",
+   "title": "Small moduli replications in the MRRNS.",
+   "pages": "92-99",
+   "doi": "10.1109/ARITH.1991.145539",
+   "url": "",
+   "authors": [
+    {
+     "name": "Neil M. Wigley",
+     "pid": "05/4461"
+    },
+    {
+     "name": "Graham A. Jullien",
+     "pid": "33/6775"
+    },
+    {
+     "name": "Daniel Reaume",
+     "pid": "91/2926"
+    },
+    {
+     "name": "William C. Miller",
+     "pid": "56/3601"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/WilliamsH91",
+   "title": "A 160 ns 54 bit CMOS division implementation using self-timing and symmetrically overlapped SRT stages.",
+   "pages": "210-217",
+   "doi": "10.1109/ARITH.1991.145561",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ted E. Williams",
+     "pid": "55/5081"
+    },
+    {
+     "name": "Mark A. Horowitz",
+     "pid": "h/MarkHorowitz"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/WongF91",
+   "title": "Fast division using accurate quotient approximations to reduce the number of iterations.",
+   "pages": "191-201",
+   "doi": "10.1109/ARITH.1991.145559",
+   "url": "",
+   "authors": [
+    {
+     "name": "Derek C. Wong",
+     "pid": "50/4981"
+    },
+    {
+     "name": "Michael J. Flynn",
+     "pid": "f/MichaelJFlynn"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Yokoo91",
+   "title": "Overflow/underflow-free floating-point number representations with self-delimiting variable-length exponent field.",
+   "pages": "110-117",
+   "doi": "10.1109/ARITH.1991.145546",
+   "url": "",
+   "authors": [
+    {
+     "name": "Hidetoshi Yokoo",
+     "pid": "93/1922"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ZhangJMS91",
+   "title": "Arithmetic for digital neural networks.",
+   "pages": "58-63",
+   "doi": "10.1109/ARITH.1991.145534",
+   "url": "",
+   "authors": [
+    {
+     "name": "David Zhang 0001",
+     "pid": "z/DavidZhang"
+    },
+    {
+     "name": "Graham A. Jullien",
+     "pid": "33/6775"
+    },
+    {
+     "name": "William C. Miller",
+     "pid": "56/3601"
+    },
+    {
+     "name": "Earl E. Swartzlander Jr.",
+     "pid": "35/4911"
+    }
+   ]
+  }
+ ]
+}

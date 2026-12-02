@@ -1,0 +1,4 @@
+pyyaml>=6
+# only for "python3 tools/build_arith.py --layout" (new positions of all circles)
+networkx>=3
+scipy>=1.10

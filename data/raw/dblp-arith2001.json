@@ -1,0 +1,576 @@
+{
+ "n": 15,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith2001.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/ArnoldW01",
+   "title": "Unrestricted Faithful Rounding is Good Enough for Some LNS Applications.",
+   "pages": "237-246",
+   "doi": "10.1109/ARITH.2001.930125",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mark G. Arnold",
+     "pid": "56/1934"
+    },
+    {
+     "name": "Colin D. Walter",
+     "pid": "39/4541"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BajardDK01",
+   "title": "Modular Multiplication and Base Extensions in Residue Number Systems.",
+   "pages": "59-65",
+   "doi": "10.1109/ARITH.2001.930104",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean-Claude Bajard",
+     "pid": "71/570"
+    },
+    {
+     "name": "Laurent-Stéphane Didier",
+     "pid": "76/6321"
+    },
+    {
+     "name": "Peter Kornerup",
+     "pid": "03/5202"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Beaumont-SmithL01",
+   "title": "Parallel Prefix Adder Design.",
+   "pages": "218-",
+   "doi": "10.1109/ARITH.2001.930122",
+   "url": "",
+   "authors": [
+    {
+     "name": "Andrew Beaumont-Smith",
+     "pid": "26/2327"
+    },
+    {
+     "name": "Cheng-Chew Lim",
+     "pid": "41/5720"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BickerstaffSS01",
+   "title": "Analysis of Column Compression Multipliers.",
+   "pages": "33-39",
+   "doi": "10.1109/ARITH.2001.930101",
+   "url": "",
+   "authors": [
+    {
+     "name": "K'Andrea C. Bickerstaff",
+     "pid": "21/5235"
+    },
+    {
+     "name": "Earl E. Swartzlander Jr.",
+     "pid": "35/4911"
+    },
+    {
+     "name": "Michael J. Schulte",
+     "pid": "s/MichaelJSchulte"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BrugueraL01",
+   "title": "Using the Reverse-Carry Approach for Double Datapath Floating-Point Addition.",
+   "pages": "203-210",
+   "doi": "10.1109/ARITH.2001.930120",
+   "url": "",
+   "authors": [
+    {
+     "name": "Javier D. Bruguera",
+     "pid": "89/806"
+    },
+    {
+     "name": "Tomás Lang",
+     "pid": "55/6764"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CaoWC01",
+   "title": "High-Performance Architectures for Elementary Function Generation.",
+   "pages": "136-",
+   "doi": "10.1109/ARITH.2001.930113",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jun Cao",
+     "pid": "06/3313"
+    },
+    {
+     "name": "Belle W. Y. Wei",
+     "pid": "12/1750"
+    },
+    {
+     "name": "Jie Cheng",
+     "pid": "90/1457"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CowlishawSSW01",
+   "title": "A Decimal Floating-Point Specification.",
+   "pages": "147-154",
+   "doi": "10.1109/ARITH.2001.930114",
+   "url": "",
+   "authors": [
+    {
+     "name": "Michael F. Cowlishaw",
+     "pid": "07/3262"
+    },
+    {
+     "name": "Eric M. Schwarz",
+     "pid": "34/1836"
+    },
+    {
+     "name": "Ronald M. Smith",
+     "pid": "05/3482"
+    },
+    {
+     "name": "Charles F. Webb",
+     "pid": "56/3723"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DimitrovEIJM01",
+   "title": "The Use of the Multi-Dimensional Logarithmic Number System in DSP Applications.",
+   "pages": "247-",
+   "doi": "10.1109/ARITH.2001.930126",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vassil S. Dimitrov",
+     "pid": "02/6940"
+    },
+    {
+     "name": "Jonathan Eskritt",
+     "pid": "23/6945"
+    },
+    {
+     "name": "Laurent Imbert",
+     "pid": "57/4865"
+    },
+    {
+     "name": "Graham A. Jullien",
+     "pid": "33/6775"
+    },
+    {
+     "name": "William C. Miller",
+     "pid": "56/3601"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DinechinT01",
+   "title": "Some Improvements on Multipartite Table Methods .",
+   "pages": "128-135",
+   "doi": "10.1109/ARITH.2001.930112",
+   "url": "",
+   "authors": [
+    {
+     "name": "Florent de Dinechin",
+     "pid": "74/1204"
+    },
+    {
+     "name": "Arnaud Tisserand",
+     "pid": "22/3864"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Hasan01",
+   "title": "Efficient Computation of Multiplicative Inverses for Cryptographic Applications.",
+   "pages": "66-72",
+   "doi": "10.1109/ARITH.2001.930105",
+   "url": "",
+   "authors": [
+    {
+     "name": "M. Anwarul Hasan",
+     "pid": "h/MAnwarHasan"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HidaLB01",
+   "title": "Algorithms for Quad-Double Precision Floating Point Arithmetic.",
+   "pages": "155-162",
+   "doi": "10.1109/ARITH.2001.930115",
+   "url": "",
+   "authors": [
+    {
+     "name": "Yozo Hida",
+     "pid": "73/2452"
+    },
+    {
+     "name": "Xiaoye S. Li",
+     "pid": "25/1074"
+    },
+    {
+     "name": "David H. Bailey",
+     "pid": "74/2925"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/JeongPHLK01",
+   "title": "In-Order Issue Out-of-Order Execution Floating-Point Coprocessor for CalmRISC32.",
+   "pages": "195-",
+   "doi": "10.1109/ARITH.2001.930119",
+   "url": "",
+   "authors": [
+    {
+     "name": "Cheol-Ho Jeong",
+     "pid": "36/2313"
+    },
+    {
+     "name": "Woo-Chan Park",
+     "pid": "05/6890"
+    },
+    {
+     "name": "Tack-Don Han",
+     "pid": "79/2684"
+    },
+    {
+     "name": "Moon-Key Lee",
+     "pid": "139/1971"
+    },
+    {
+     "name": "Sang-Woo Kim",
+     "pid": "88/1794"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Knowles01",
+   "title": "A Family of Adders.",
+   "pages": "277-",
+   "doi": "10.1109/ARITH.2001.930129",
+   "url": "",
+   "authors": [
+    {
+     "name": "Simon Knowles",
+     "pid": "57/6859"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LangA01",
+   "title": "Correctly Rounded Reciprocal Square-Root by Digit Recurrence and Radix-4 Implementation.",
+   "pages": "83-93",
+   "doi": "10.1109/ARITH.2001.930107",
+   "url": "",
+   "authors": [
+    {
+     "name": "Tomás Lang",
+     "pid": "55/6764"
+    },
+    {
+     "name": "Elisardo Antelo",
+     "pid": "48/2572"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LangM01",
+   "title": "Bounds on Runs of Zeros and Ones for Algebraic Functions.",
+   "pages": "13-",
+   "doi": "10.1109/ARITH.2001.930099",
+   "url": "",
+   "authors": [
+    {
+     "name": "Tomás Lang",
+     "pid": "55/6764"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Lee01",
+   "title": "Computer Arithmetic-A Processor Architect's Perspective.",
+   "pages": "3-",
+   "doi": "10.1109/ARITH.2001.10003",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ruby B. Lee",
+     "pid": "87/4706"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LefevreM01",
+   "title": "Worst Cases for Correct Rounding of the Elementary Functions in Double Precision.",
+   "pages": "111-118",
+   "doi": "10.1109/ARITH.2001.930110",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vincent Lefèvre",
+     "pid": "47/3864"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Lester01",
+   "title": "Effective Continued Fractions.",
+   "pages": "163-",
+   "doi": "10.1109/ARITH.2001.930116",
+   "url": "",
+   "authors": [
+    {
+     "name": "David R. Lester",
+     "pid": "65/3491"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Matula01",
+   "title": "Improved Table Lookup Algorithms for Postscaled Division.",
+   "pages": "101-",
+   "doi": "10.1109/ARITH.2001.930109",
+   "url": "",
+   "authors": [
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/McFearinM01",
+   "title": "Generation and Analysis of Hard to Round Cases for Binary Floating Point Division.",
+   "pages": "119-127",
+   "doi": "10.1109/ARITH.2001.930111",
+   "url": "",
+   "authors": [
+    {
+     "name": "Lee D. McFearin",
+     "pid": "00/5049"
+    },
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/NainiDJS01",
+   "title": "1-GHz HAL SPARC64 Dual Floating Point Unit with RAS Features.",
+   "pages": "173-183",
+   "doi": "10.1109/ARITH.2001.930117",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ajay Naini",
+     "pid": "35/5443"
+    },
+    {
+     "name": "Atul Dhablania",
+     "pid": "91/3326"
+    },
+    {
+     "name": "Warren James",
+     "pid": "49/3107"
+    },
+    {
+     "name": "Debjit Das Sarma",
+     "pid": "94/955"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/PaliourasS01",
+   "title": "Low-Power Properties of the Logarithmic Number System.",
+   "pages": "229-236",
+   "doi": "10.1109/ARITH.2001.930124",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vassilis Paliouras",
+     "pid": "76/5675"
+    },
+    {
+     "name": "Thanos Stouraitis",
+     "pid": "44/3113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Phillips01",
+   "title": "Optimised Squaring of Long Integers Using Precomputed Partial Products.",
+   "pages": "73-",
+   "doi": "10.1109/ARITH.2001.930106",
+   "url": "",
+   "authors": [
+    {
+     "name": "Braden Phillips",
+     "pid": "20/6435"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/PineiroBM01",
+   "title": "Faithful Powering Computation Using Table Look-Up and a Fused Accumulation Tree.",
+   "pages": "40-",
+   "doi": "10.1109/ARITH.2001.930102",
+   "url": "",
+   "authors": [
+    {
+     "name": "José-Alejandro Piñeiro",
+     "pid": "98/972"
+    },
+    {
+     "name": "Javier D. Bruguera",
+     "pid": "89/806"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/RajagopalC01",
+   "title": "On-line Arithmetic for Detection in Digital Communication Receivers.",
+   "pages": "257-265",
+   "doi": "10.1109/ARITH.2001.930127",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sridhar Rajagopal",
+     "pid": "98/6069"
+    },
+    {
+     "name": "Joseph R. Cavallaro",
+     "pid": "41/5458"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SchmooklerN01",
+   "title": "Leading Zero Anticipation and Detection-A Comparison of Methods.",
+   "pages": "7-12",
+   "doi": "10.1109/ARITH.2001.930098",
+   "url": "",
+   "authors": [
+    {
+     "name": "Martin S. Schmookler",
+     "pid": "02/4072"
+    },
+    {
+     "name": "Kevin J. Nowka",
+     "pid": "27/1884"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SeidelE01",
+   "title": "On the Design of Fast IEEE Floating-Point Adders.",
+   "pages": "184-194",
+   "doi": "10.1109/ARITH.2001.930118",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter-Michael Seidel",
+     "pid": "s/PMSeidel"
+    },
+    {
+     "name": "Guy Even",
+     "pid": "45/1790"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SeidelMM01",
+   "title": "Binary Multiplication Radix-32 and Radix-256.",
+   "pages": "23-32",
+   "doi": "10.1109/ARITH.2001.930100",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter-Michael Seidel",
+     "pid": "s/PMSeidel"
+    },
+    {
+     "name": "Lee D. McFearin",
+     "pid": "00/5049"
+    },
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Takagi01",
+   "title": "A Hardware Algorithm for Computing Reciprocal Square Root.",
+   "pages": "94-100",
+   "doi": "10.1109/ARITH.2001.930108",
+   "url": "",
+   "authors": [
+    {
+     "name": "Naofumi Takagi",
+     "pid": "47/3300"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/TencaH01",
+   "title": "A Design of Radix-2 On-line Division Using LSA Organization.",
+   "pages": "266-",
+   "doi": "10.1109/ARITH.2001.930128",
+   "url": "",
+   "authors": [
+    {
+     "name": "Alexandre F. Tenca",
+     "pid": "t/AlexandreFTenca"
+    },
+    {
+     "name": "Syed Ubaid Hussaini",
+     "pid": "51/1669"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/VergosNE01",
+   "title": "High Speed Parallel-Prefix Modulo 2n+1 Adders for Diminished-One Operands.",
+   "pages": "211-217",
+   "doi": "10.1109/ARITH.2001.930121",
+   "url": "",
+   "authors": [
+    {
+     "name": "Haridimos T. Vergos",
+     "pid": "40/1531"
+    },
+    {
+     "name": "Dimitris Nikolos",
+     "pid": "04/3321"
+    },
+    {
+     "name": "Costas Efstathiou",
+     "pid": "11/6649"
+    }
+   ]
+  }
+ ]
+}

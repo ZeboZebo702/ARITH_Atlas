@@ -1,0 +1,424 @@
+{
+ "n": 5,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith1981.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/Farmwald81",
+   "title": "High bandwidth evaluation of elementary functions.",
+   "pages": "139-142",
+   "doi": "10.1109/ARITH.1981.6159271",
+   "url": "",
+   "authors": [
+    {
+     "name": "P. Michael Farmwald",
+     "pid": "12/6949"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Gorji-SinakiE81",
+   "title": "Design of a digit-slice on-line arithmetic unit.",
+   "pages": "72-80",
+   "doi": "10.1109/ARITH.1981.6159273",
+   "url": "",
+   "authors": [
+    {
+     "name": "Abdolali Gorji-Sinaki",
+     "pid": "16/11061"
+    },
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GoslingZE81",
+   "title": "A chip-set for a high-speed low-cost floating-point unit.",
+   "pages": "50-55",
+   "doi": "10.1109/ARITH.1981.6159274",
+   "url": "",
+   "authors": [
+    {
+     "name": "J. B. Gosling",
+     "pid": "98/3872"
+    },
+    {
+     "name": "John H. Zurawski",
+     "pid": "72/519"
+    },
+    {
+     "name": "David B. G. Edwards",
+     "pid": "53/2560"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Gregory81",
+   "title": "Residue arithmetic with rational operands.",
+   "pages": "144-145",
+   "doi": "10.1109/ARITH.1981.6159275",
+   "url": "",
+   "authors": [
+    {
+     "name": "Robert T. Gregory",
+     "pid": "55/2896"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HwangC81",
+   "title": "Partitioned algorithms and VLSI structures for large-scale matrix computations.",
+   "pages": "222-232",
+   "doi": "10.1109/ARITH.1981.6159276",
+   "url": "",
+   "authors": [
+    {
+     "name": "Kai Hwang 0001",
+     "pid": "85/276-1"
+    },
+    {
+     "name": "Yeng-Heng Cheng",
+     "pid": "90/1533"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/IrwinS81",
+   "title": "A rational arithmetic processor.",
+   "pages": "241-244",
+   "doi": "10.1109/ARITH.1981.6159277",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mary Jane Irwin",
+     "pid": "i/MaryJaneIrwin"
+    },
+    {
+     "name": "Dwight R. Smith",
+     "pid": "89/11061"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KaushikA81",
+   "title": "Sign detection in the Symmetric Residue Number System.",
+   "pages": "146-151",
+   "doi": "10.1109/ARITH.1981.6159278",
+   "url": "",
+   "authors": [
+    {
+     "name": "Saroj Kaushik",
+     "pid": "55/2919"
+    },
+    {
+     "name": "R. K. Arora",
+     "pid": "85/5589"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Kobayashi81",
+   "title": "A fast multi-operand multiplication scheme.",
+   "pages": "246-250",
+   "doi": "10.1109/ARITH.1981.6159279",
+   "url": "",
+   "authors": [
+    {
+     "name": "Hideaki Kobayashi",
+     "pid": "08/5493"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KornerupM81",
+   "title": "An integrated rational arithmetic unit.",
+   "pages": "233-240",
+   "doi": "10.1109/ARITH.1981.6159280",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter Kornerup",
+     "pid": "03/5202"
+    },
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LigomenidesN81",
+   "title": "Complement representations in the Fibonacci computer.",
+   "pages": "6-9",
+   "doi": "10.1109/ARITH.1981.6159281",
+   "url": "",
+   "authors": [
+    {
+     "name": "Panos A. Ligomenides",
+     "pid": "51/2955"
+    },
+    {
+     "name": "Robert Newcomb 0001",
+     "pid": "n/RobertWNewcomb"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Markov81",
+   "title": "On an interval arithmetic and its applications.",
+   "pages": "274-277",
+   "doi": "10.1109/ARITH.1981.6159282",
+   "url": "",
+   "authors": [
+    {
+     "name": "Svetoslav Markov",
+     "pid": "37/5311"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Nguyen81",
+   "title": "A systematic approach to the design of structures for addition and subtraction - Case of radix r = mk.",
+   "pages": "42-49",
+   "doi": "10.1109/ARITH.1981.6159283",
+   "url": "",
+   "authors": [
+    {
+     "name": "Diem Dinh Nguyen",
+     "pid": "69/11061"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/OngA81",
+   "title": "Towards quantitative comparison of computer number systems.",
+   "pages": "21-33",
+   "doi": "10.1109/ARITH.1981.6159284",
+   "url": "",
+   "authors": [
+    {
+     "name": "Shauchi Ong",
+     "pid": "96/1862"
+    },
+    {
+     "name": "Daniel E. Atkins",
+     "pid": "29/5357"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Owens81",
+   "title": "Compound algorithms for digit online arithmetic.",
+   "pages": "64-71",
+   "doi": "10.1109/ARITH.1981.6159285",
+   "url": "",
+   "authors": [
+    {
+     "name": "Robert Michael Owens",
+     "pid": "56/3346"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Papachristou81",
+   "title": "Algorithms for parallel addition and parallel polynomial evaluation.",
+   "pages": "256-263",
+   "doi": "10.1109/ARITH.1981.6159286",
+   "url": "",
+   "authors": [
+    {
+     "name": "Christos A. Papachristou",
+     "pid": "80/4532"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Peng81",
+   "title": "Algorithms for extracting square roots and cube roots.",
+   "pages": "121-126",
+   "doi": "10.1109/ARITH.1981.6159287",
+   "url": "",
+   "authors": [
+    {
+     "name": "Hong Peng",
+     "pid": "27/1817"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/RaghavendraE81",
+   "title": "A simulator for on-line arithmetic.",
+   "pages": "92-98",
+   "doi": "10.1109/ARITH.1981.6159288",
+   "url": "",
+   "authors": [
+    {
+     "name": "Cauligi S. Raghavendra",
+     "pid": "r/CSRaghavendra"
+    },
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Rao81",
+   "title": "Arithmetic of finite fields.",
+   "pages": "1-5",
+   "doi": "10.1109/ARITH.1981.6159289",
+   "url": "",
+   "authors": [
+    {
+     "name": "T. R. N. Rao",
+     "pid": "r/TRNRao"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/RaoG81",
+   "title": "The conversion of Hensel codes to rational numbers.",
+   "pages": "10-20",
+   "doi": "10.1109/ARITH.1981.6159290",
+   "url": "",
+   "authors": [
+    {
+     "name": "T. Mahadeva Rao",
+     "pid": "88/11061"
+    },
+    {
+     "name": "Robert T. Gregory",
+     "pid": "55/2896"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Robertson81",
+   "title": "A systematic approach to the design of structures for arithmetic.",
+   "pages": "35-41",
+   "doi": "10.1109/ARITH.1981.6159291",
+   "url": "",
+   "authors": [
+    {
+     "name": "James E. Robertson",
+     "pid": "62/5304"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/RutenbarP81",
+   "title": "Case study of a VLSI design project: A simple inner product machine.",
+   "pages": "184-189",
+   "doi": "10.1109/ARITH.1981.6159292",
+   "url": "",
+   "authors": [
+    {
+     "name": "Rob A. Rutenbar",
+     "pid": "r/RobARutenbar"
+    },
+    {
+     "name": "Y. E. Park",
+     "pid": "24/11061"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Taylor81",
+   "title": "Compatible hardware for division and square root.",
+   "pages": "127-134",
+   "doi": "10.1109/ARITH.1981.6159293",
+   "url": "",
+   "authors": [
+    {
+     "name": "George S. Taylor",
+     "pid": "28/1545"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/TaylorP81",
+   "title": "VAX hardware for the proposed IEEE floating-point standard.",
+   "pages": "190-196",
+   "doi": "10.1109/ARITH.1981.6159294",
+   "url": "",
+   "authors": [
+    {
+     "name": "George S. Taylor",
+     "pid": "28/1545"
+    },
+    {
+     "name": "David A. Patterson 0001",
+     "pid": "p/DAPatterson"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Walker81",
+   "title": "Extension of the MC68000 architecture to include Standard Floating-point arithmetic.",
+   "pages": "179-183",
+   "doi": "10.1109/ARITH.1981.6159295",
+   "url": "",
+   "authors": [
+    {
+     "name": "Gregory Walker",
+     "pid": "11/11061"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/WatanukiE81",
+   "title": "Floating-point on-line arithmetic: Algorithms.",
+   "pages": "81-86",
+   "doi": "10.1109/ARITH.1981.6159296",
+   "url": "",
+   "authors": [
+    {
+     "name": "Osaaki Watanuki",
+     "pid": "12/5085"
+    },
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/WatanukiE81a",
+   "title": "Floating-point on-line arithmetic: Error analysis.",
+   "pages": "87-91",
+   "doi": "10.1109/ARITH.1981.6159297",
+   "url": "",
+   "authors": [
+    {
+     "name": "Osaaki Watanuki",
+     "pid": "12/5085"
+    },
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/WillonerC81",
+   "title": "An algorithm for modular exponentiation.",
+   "pages": "135-138",
+   "doi": "10.1109/ARITH.1981.6159298",
+   "url": "",
+   "authors": [
+    {
+     "name": "Robert Willoner",
+     "pid": "42/5005"
+    },
+    {
+     "name": "I-Ngo Chen",
+     "pid": "68/1542"
+    }
+   ]
+  }
+ ]
+}

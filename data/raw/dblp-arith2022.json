@@ -1,0 +1,536 @@
+{
+ "n": 29,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith2022.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/AokiMOT22",
+   "title": "Efficient Word Size Modular Multiplication over Signed Integers.",
+   "pages": "94-101",
+   "doi": "10.1109/ARITH54963.2022.00026",
+   "url": "",
+   "authors": [
+    {
+     "name": "Daichi Aoki",
+     "pid": "131/3964"
+    },
+    {
+     "name": "Kazuhiko Minematsu",
+     "pid": "72/3032"
+    },
+    {
+     "name": "Toshihiko Okamura",
+     "pid": "88/946"
+    },
+    {
+     "name": "Tsuyoshi Takagi",
+     "pid": "t/TsuyoshiTakagi"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ArarSCP22",
+   "title": "The Positive Effects of Stochastic Rounding in Numerical Algorithms.",
+   "pages": "58-65",
+   "doi": "10.1109/ARITH54963.2022.00018",
+   "url": "",
+   "authors": [
+    {
+     "name": "El-Mehdi El Arar",
+     "pid": "324/2381"
+    },
+    {
+     "name": "Devan Sohier",
+     "pid": "s/DevanSohier"
+    },
+    {
+     "name": "Pablo de Oliveira Castro",
+     "pid": "37/8006"
+    },
+    {
+     "name": "Eric Petit 0002",
+     "pid": "85/197-2"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Arnold22",
+   "title": "Towards Quantum Logarithm Number Systems.",
+   "pages": "76-83",
+   "doi": "10.1109/ARITH54963.2022.00022",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mark G. Arnold",
+     "pid": "56/1934"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BajardFPS22",
+   "title": "Generating Very Large RNS Bases.",
+   "pages": "102",
+   "doi": "10.1109/ARITH54963.2022.00027",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean-Claude Bajard",
+     "pid": "71/570"
+    },
+    {
+     "name": "Kazuhide Fukushima",
+     "pid": "45/2182"
+    },
+    {
+     "name": "Thomas Plantard",
+     "pid": "15/5348"
+    },
+    {
+     "name": "Arnaud Sipasseuth",
+     "pid": "243/4440"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BertacciniPFMB22",
+   "title": "MiniFloat-NN and ExSdotp: An ISA Extension and a Modular Open Hardware Unit for Low-Precision Training on RISC-V Cores.",
+   "pages": "1-8",
+   "doi": "10.1109/ARITH54963.2022.00010",
+   "url": "",
+   "authors": [
+    {
+     "name": "Luca Bertaccini",
+     "pid": "296/0733"
+    },
+    {
+     "name": "Gianna Paulin",
+     "pid": "210/1086"
+    },
+    {
+     "name": "Tim Fischer 0001",
+     "pid": "38/2368-1"
+    },
+    {
+     "name": "Stefan Mach",
+     "pid": "203/2498"
+    },
+    {
+     "name": "Luca Benini",
+     "pid": "b/LucaBenini"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BorgesJM22",
+   "title": "High-level algorithms for correctly-rounded reciprocal square roots.",
+   "pages": "18-25",
+   "doi": "10.1109/ARITH54963.2022.00013",
+   "url": "",
+   "authors": [
+    {
+     "name": "Carlos F. Borges",
+     "pid": "42/4090"
+    },
+    {
+     "name": "Claude-Pierre Jeannerod",
+     "pid": "39/4442"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Bruguera22",
+   "title": "Low-Latency and High-Bandwidth Pipelined Radix-64 Division and Square Root Unit.",
+   "pages": "10-17",
+   "doi": "10.1109/ARITH54963.2022.00012",
+   "url": "",
+   "authors": [
+    {
+     "name": "Javier D. Bruguera",
+     "pid": "89/806"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CowardCD22",
+   "title": "Automatic Datapath Optimization using E-Graphs.",
+   "pages": "43-50",
+   "doi": "10.1109/ARITH54963.2022.00016",
+   "url": "",
+   "authors": [
+    {
+     "name": "Samuel Coward",
+     "pid": "273/6026"
+    },
+    {
+     "name": "George A. Constantinides",
+     "pid": "38/1966"
+    },
+    {
+     "name": "Theo Drane",
+     "pid": "23/10954"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DidierRDM22",
+   "title": "A software comparison of RNS and PMNS.",
+   "pages": "86-93",
+   "doi": "10.1109/ARITH54963.2022.00025",
+   "url": "",
+   "authors": [
+    {
+     "name": "Laurent-Stéphane Didier",
+     "pid": "76/6321"
+    },
+    {
+     "name": "Jean-Marc Robert 0003",
+     "pid": "28/5164-3"
+    },
+    {
+     "name": "Fangan-Yssouf Dosso",
+     "pid": "206/2294"
+    },
+    {
+     "name": "Nadia El Mrabet",
+     "pid": "21/7077"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DossoRV22",
+   "title": "PMNS for efficient arithmetic and small memory cost.",
+   "pages": "84",
+   "doi": "10.1109/ARITH54963.2022.00023",
+   "url": "",
+   "authors": [
+    {
+     "name": "Fangan-Yssouf Dosso",
+     "pid": "206/2294"
+    },
+    {
+     "name": "Jean-Marc Robert 0003",
+     "pid": "28/5164-3"
+    },
+    {
+     "name": "Pascal Véron",
+     "pid": "51/4353"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DurandGTFBA22",
+   "title": "Accelerating Variants of the Conjugate Gradient with the Variable Precision Processor.",
+   "pages": "51-57",
+   "doi": "10.1109/ARITH54963.2022.00017",
+   "url": "",
+   "authors": [
+    {
+     "name": "Yves Durand",
+     "pid": "27/5990"
+    },
+    {
+     "name": "Eric Guthmuller",
+     "pid": "119/3710"
+    },
+    {
+     "name": "César Fuguet Tortolero",
+     "pid": "182/3984"
+    },
+    {
+     "name": "Jérôme Fereyre",
+     "pid": "336/1558"
+    },
+    {
+     "name": "Andrea Bocco",
+     "pid": "251/2618"
+    },
+    {
+     "name": "Riccardo Alidori",
+     "pid": "336/1545"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/EneS22",
+   "title": "Point-Targeted Sparseness and Ling Transforms on Parallel Prefix Adder Trees.",
+   "pages": "68-75",
+   "doi": "10.1109/ARITH54963.2022.00021",
+   "url": "",
+   "authors": [
+    {
+     "name": "Teodor-Dumitru Ene",
+     "pid": "309/4658"
+    },
+    {
+     "name": "James E. Stine",
+     "pid": "23/1649"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GreuetMV22",
+   "title": "Quotient Approximation Modular Reduction.",
+   "pages": "103-110",
+   "doi": "10.1109/ARITH54963.2022.00028",
+   "url": "",
+   "authors": [
+    {
+     "name": "Aurélien Greuet",
+     "pid": "19/9708"
+    },
+    {
+     "name": "Simon Montoya",
+     "pid": "256/9134"
+    },
+    {
+     "name": "Clémence Vermeersch",
+     "pid": "318/5095"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MallasenMBBPP22",
+   "title": "PERCIVAL: Open-Source Posit RISC-V Core With Quire Capability.",
+   "pages": "66",
+   "doi": "10.1109/ARITH54963.2022.00019",
+   "url": "",
+   "authors": [
+    {
+     "name": "David Mallasén",
+     "pid": "281/6924"
+    },
+    {
+     "name": "Raul Murillo 0001",
+     "pid": "244/9558"
+    },
+    {
+     "name": "Alberto A. Del Barrio",
+     "pid": "99/695"
+    },
+    {
+     "name": "Guillermo Botella",
+     "pid": "61/7495"
+    },
+    {
+     "name": "Luis Piñuel",
+     "pid": "49/1967"
+    },
+    {
+     "name": "Manuel Prieto-Matías",
+     "pid": "p/ManuelPrietoMatias"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Meloni22",
+   "title": "An Alternative Approach to Polynomial Modular Number System Internal Reduction.",
+   "pages": "85",
+   "doi": "10.1109/ARITH54963.2022.00024",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nicolas Méloni",
+     "pid": "310/0201"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MonniauxP22",
+   "title": "Formally verified 32- and 64-bit integer division using double-precision floating-point arithmetic.",
+   "pages": "128-132",
+   "doi": "10.1109/ARITH54963.2022.00032",
+   "url": "",
+   "authors": [
+    {
+     "name": "David Monniaux",
+     "pid": "m/DavidMonniaux"
+    },
+    {
+     "name": "Alice Pain",
+     "pid": "324/5300"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/RiosAPHC22",
+   "title": "A BF16 FMA is All You Need for DNN Training.",
+   "pages": "9",
+   "doi": "10.1109/ARITH54963.2022.00011",
+   "url": "",
+   "authors": [
+    {
+     "name": "John Osorio Ríos",
+     "pid": "286/7489"
+    },
+    {
+     "name": "Adrià Armejach",
+     "pid": "68/7846"
+    },
+    {
+     "name": "Eric Petit 0002",
+     "pid": "85/197-2"
+    },
+    {
+     "name": "Greg Henry",
+     "pid": "29/5673"
+    },
+    {
+     "name": "Marc Casas",
+     "pid": "68/6352"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/RussinoffBCMPV22",
+   "title": "Formal Verification of a Chained Multiply-Add Design: Combining Theorem Proving and Equivalence Checking.",
+   "pages": "120-126",
+   "doi": "10.1109/ARITH54963.2022.00030",
+   "url": "",
+   "authors": [
+    {
+     "name": "David M. Russinoff",
+     "pid": "53/70"
+    },
+    {
+     "name": "Javier D. Bruguera",
+     "pid": "89/806"
+    },
+    {
+     "name": "Cuong Chau",
+     "pid": "186/9612"
+    },
+    {
+     "name": "Mayank Manjrekar",
+     "pid": "135/6128"
+    },
+    {
+     "name": "Nicholas Pfister",
+     "pid": "336/1563"
+    },
+    {
+     "name": "Harsha Valsaraju",
+     "pid": "336/1542"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SafiehS22",
+   "title": "Efficient Reduction Algorithms for Special Gaussian Integer Moduli.",
+   "pages": "111-119",
+   "doi": "10.1109/ARITH54963.2022.00029",
+   "url": "",
+   "authors": [
+    {
+     "name": "Malek Safieh",
+     "pid": "205/9711"
+    },
+    {
+     "name": "Fabrizio De Santis",
+     "pid": "00/7653"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Salem-KnappBW22",
+   "title": "Bounding the Round-Off Error of the Upwind Scheme for Advection.",
+   "pages": "127",
+   "doi": "10.1109/ARITH54963.2022.00031",
+   "url": "",
+   "authors": [
+    {
+     "name": "Louise Ben Salem-Knapp",
+     "pid": "314/4239"
+    },
+    {
+     "name": "Sylvie Boldo",
+     "pid": "91/6208"
+    },
+    {
+     "name": "William Weens",
+     "pid": "182/5019"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SibidanovZG22",
+   "title": "The CORE-MATH Project.",
+   "pages": "26-34",
+   "doi": "10.1109/ARITH54963.2022.00014",
+   "url": "",
+   "authors": [
+    {
+     "name": "Alexei Sibidanov",
+     "pid": "200/8721"
+    },
+    {
+     "name": "Paul Zimmermann 0001",
+     "pid": "z/PZimmermann"
+    },
+    {
+     "name": "Stéphane Glondu",
+     "pid": "10/422"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SohnDQW22",
+   "title": "Enhanced Floating-Point Adder with Full Denormal Support.",
+   "pages": "1-8",
+   "doi": "10.1109/ARITH54963.2022.00015",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jongwook Sohn",
+     "pid": "119/7150"
+    },
+    {
+     "name": "David K. Dean",
+     "pid": "336/1608"
+    },
+    {
+     "name": "Eric Quintana",
+     "pid": "202/1379"
+    },
+    {
+     "name": "Wing Shek Wong",
+     "pid": "336/1560"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ZacharelosNSSN22",
+   "title": "Approximate Recursive Multipliers Using Low Power Building Blocks.",
+   "pages": "67",
+   "doi": "10.1109/ARITH54963.2022.00020",
+   "url": "",
+   "authors": [
+    {
+     "name": "Efstratios Zacharelos",
+     "pid": "261/3908"
+    },
+    {
+     "name": "Italo Nunziata",
+     "pid": "325/5611"
+    },
+    {
+     "name": "Gerardo Saggese",
+     "pid": "325/6437"
+    },
+    {
+     "name": "Antonio G. M. Strollo",
+     "pid": "23/2957"
+    },
+    {
+     "name": "Ettore Napoli",
+     "pid": "19/9427"
+    }
+   ]
+  }
+ ]
+}

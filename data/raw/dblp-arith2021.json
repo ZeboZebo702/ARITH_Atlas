@@ -1,0 +1,531 @@
+{
+ "n": 28,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith2021.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/AshmawyR21",
+   "title": "A Faster Hardware Implementation of the AES S-box.",
+   "pages": "123-130",
+   "doi": "10.1109/ARITH51176.2021.00034",
+   "url": "",
+   "authors": [
+    {
+     "name": "Doaa Ashmawy",
+     "pid": "66/7548"
+    },
+    {
+     "name": "Arash Reyhani-Masoleh",
+     "pid": "22/2829"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BajardFKPSS21",
+   "title": "Generating Residue Number System Bases.",
+   "pages": "86-93",
+   "doi": "10.1109/ARITH51176.2021.00027",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean-Claude Bajard",
+     "pid": "71/570"
+    },
+    {
+     "name": "Kazuhide Fukushima",
+     "pid": "45/2182"
+    },
+    {
+     "name": "Shinsaku Kiyomoto",
+     "pid": "69/3714"
+    },
+    {
+     "name": "Thomas Plantard",
+     "pid": "15/5348"
+    },
+    {
+     "name": "Arnaud Sipasseuth",
+     "pid": "243/4440"
+    },
+    {
+     "name": "Willy Susilo",
+     "pid": "12/3447"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BigouNFPS21",
+   "title": "External Reviewers ARITH 2021.",
+   "pages": "xiv",
+   "doi": "10.1109/ARITH51176.2021.00009",
+   "url": "",
+   "authors": [
+    {
+     "name": "Karim Bigou",
+     "pid": "132/6973"
+    },
+    {
+     "name": "Mojtaba Bisheh-Niasar",
+     "pid": "270/7335"
+    },
+    {
+     "name": "Luís Fiolhais",
+     "pid": "231/4786"
+    },
+    {
+     "name": "Rogerio Paludo",
+     "pid": "180/6912"
+    },
+    {
+     "name": "Hwajeong Seo",
+     "pid": "121/4554"
+    }
+   ],
+   "kind": "front"
+  },
+  {
+   "key": "conf/arith/BoldoM21",
+   "title": "Some Formal Tools for Computer Arithmetic: Flocq and Gappa.",
+   "pages": "111-114",
+   "doi": "10.1109/ARITH51176.2021.00031",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sylvie Boldo",
+     "pid": "91/6208"
+    },
+    {
+     "name": "Guillaume Melquiond",
+     "pid": "20/5309"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BottcherKD21",
+   "title": "Resource Optimal Truncated Multipliers for FPGAs.",
+   "pages": "102-109",
+   "doi": "10.1109/ARITH51176.2021.00029",
+   "url": "",
+   "authors": [
+    {
+     "name": "Andreas Böttcher",
+     "pid": "191/5512"
+    },
+    {
+     "name": "Martin Kumm",
+     "pid": "47/1055"
+    },
+    {
+     "name": "Florent de Dinechin",
+     "pid": "74/1204"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BrunDCIMPV21",
+   "title": "A Study of the Effects and Benefits of Custom-Precision Mathematical Libraries for HPC Codes.",
+   "pages": "62",
+   "doi": "10.1109/ARITH51176.2021.00022",
+   "url": "",
+   "authors": [
+    {
+     "name": "Emeric Brun",
+     "pid": "182/0286"
+    },
+    {
+     "name": "David Defour",
+     "pid": "08/1837"
+    },
+    {
+     "name": "Pablo de Oliveira Castro",
+     "pid": "37/8006"
+    },
+    {
+     "name": "Matei Istoan",
+     "pid": "136/3879"
+    },
+    {
+     "name": "Davide Mancusi",
+     "pid": "302/3268"
+    },
+    {
+     "name": "Eric Petit 0002",
+     "pid": "85/197-2"
+    },
+    {
+     "name": "Alan Vaquet",
+     "pid": "302/3242"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Brunie21",
+   "title": "Manifest for an Approximation Exchange Format.",
+   "pages": "63-68",
+   "doi": "10.1109/ARITH51176.2021.00023",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nicolas Brunie",
+     "pid": "117/0563"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ColadonEH21",
+   "title": "MPHELL: A fast and robust library with unified and versatile arithmetics for elliptic curves cryptography.",
+   "pages": "78-85",
+   "doi": "10.1109/ARITH51176.2021.00026",
+   "url": "",
+   "authors": [
+    {
+     "name": "Titouan Coladon",
+     "pid": "166/1265"
+    },
+    {
+     "name": "Philippe Elbaz-Vincent",
+     "pid": "16/1920"
+    },
+    {
+     "name": "Cyril Hugounenq",
+     "pid": "210/7704"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DefourCIP21",
+   "title": "Shadow computation with BFloat16 to estimate the numerical accuracy of summations.",
+   "pages": "33-36",
+   "doi": "10.1109/ARITH51176.2021.00017",
+   "url": "",
+   "authors": [
+    {
+     "name": "David Defour",
+     "pid": "08/1837"
+    },
+    {
+     "name": "Pablo de Oliveira Castro",
+     "pid": "37/8006"
+    },
+    {
+     "name": "Matei Istoan",
+     "pid": "136/3879"
+    },
+    {
+     "name": "Eric Petit 0002",
+     "pid": "85/197-2"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DemeureCDD21",
+   "title": "Tagged error: tracing numerical error through computations.",
+   "pages": "9-16",
+   "doi": "10.1109/ARITH51176.2021.00014",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nestor Demeure",
+     "pid": "286/2348"
+    },
+    {
+     "name": "Cédric Chevalier",
+     "pid": "34/1769"
+    },
+    {
+     "name": "Christophe Denis",
+     "pid": "80/423"
+    },
+    {
+     "name": "Pierre Dossantos-Uzarralde",
+     "pid": "306/9320"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Dimitrakopoulos21",
+   "title": "Sum Propagate Adders.",
+   "pages": "110",
+   "doi": "10.1109/ARITH51176.2021.00030",
+   "url": "",
+   "authors": [
+    {
+     "name": "Giorgos Dimitrakopoulos",
+     "pid": "56/3817"
+    },
+    {
+     "name": "Kleanthis Papachatzopoulos",
+     "pid": "184/4208"
+    },
+    {
+     "name": "Vassilis Paliouras",
+     "pid": "76/5675"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DinechinFKV21",
+   "title": "Towards Arithmetic-Centered Filter Design.",
+   "pages": "115-118",
+   "doi": "10.1109/ARITH51176.2021.00032",
+   "url": "",
+   "authors": [
+    {
+     "name": "Florent de Dinechin",
+     "pid": "74/1204"
+    },
+    {
+     "name": "Silviu-Ioan Filip",
+     "pid": "187/7260"
+    },
+    {
+     "name": "Martin Kumm",
+     "pid": "47/1055"
+    },
+    {
+     "name": "Anastasia Volkova 0001",
+     "pid": "167/2469"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ElkhatibAK21",
+   "title": "Accelerated RISC-V for SIKE.",
+   "pages": "131-138",
+   "doi": "10.1109/ARITH51176.2021.00035",
+   "url": "",
+   "authors": [
+    {
+     "name": "Rami Elkhatib",
+     "pid": "244/8940"
+    },
+    {
+     "name": "Reza Azarderakhsh",
+     "pid": "14/7448"
+    },
+    {
+     "name": "Mehran Mozaffari Kermani",
+     "pid": "85/5526"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/FasiM21",
+   "title": "Algorithms for Stochastically Rounded Elementary Arithmetic Operations in IEEE 754 Floating-Point Arithmetic.",
+   "pages": "69",
+   "doi": "10.1109/ARITH51176.2021.00024",
+   "url": "",
+   "authors": [
+    {
+     "name": "Massimiliano Fasi",
+     "pid": "165/2581"
+    },
+    {
+     "name": "Mantas Mikaitis",
+     "pid": "202/6177"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GarofaloTCBR21",
+   "title": "XpulpNN: Enabling Energy Efficient and Flexible Inference of Quantized Neural Networks on RISC-V based IoT End Nodes.",
+   "pages": "53",
+   "doi": "10.1109/ARITH51176.2021.00020",
+   "url": "",
+   "authors": [
+    {
+     "name": "Angelo Garofalo",
+     "pid": "248/2906"
+    },
+    {
+     "name": "Giuseppe Tagliavini",
+     "pid": "08/9927"
+    },
+    {
+     "name": "Francesco Conti 0001",
+     "pid": "50/8932-1"
+    },
+    {
+     "name": "Luca Benini",
+     "pid": "b/LucaBenini"
+    },
+    {
+     "name": "Davide Rossi 0001",
+     "pid": "43/2815-1"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GustafssonH21",
+   "title": "Approximate Floating-Point Operations with Integer Units by Processing in the Logarithmic Domain.",
+   "pages": "45-52",
+   "doi": "10.1109/ARITH51176.2021.00019",
+   "url": "",
+   "authors": [
+    {
+     "name": "Oscar Gustafsson",
+     "pid": "70/3849"
+    },
+    {
+     "name": "Noah Hellman",
+     "pid": "306/8898"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HormigoC21",
+   "title": "FPGA acceleration of bit-true simulations for word-length optimization.",
+   "pages": "119-122",
+   "doi": "10.1109/ARITH51176.2021.00033",
+   "url": "",
+   "authors": [
+    {
+     "name": "Javier Hormigo",
+     "pid": "58/7026"
+    },
+    {
+     "name": "Gabriel Caffarena",
+     "pid": "38/1967"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Kouya21",
+   "title": "Acceleration of LU decomposition supporting double-double, triple-double, and quadruple-double precision floating-point arithmetic with AVX2.",
+   "pages": "54-61",
+   "doi": "10.1109/ARITH51176.2021.00021",
+   "url": "",
+   "authors": [
+    {
+     "name": "Tomonori Kouya",
+     "pid": "153/2103"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Muller21",
+   "title": "$a \\cdot(x\\cdot\\ x)$ or $(a\\cdot x)\\cdot x?$.",
+   "pages": "17-24",
+   "doi": "10.1109/ARITH51176.2021.00015",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/NiasarAK21",
+   "title": "High-Speed NTT-based Polynomial Multiplication Accelerator for Post-Quantum Cryptography.",
+   "pages": "94-101",
+   "doi": "10.1109/ARITH51176.2021.00028",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mojtaba Bisheh-Niasar",
+     "pid": "270/7335"
+    },
+    {
+     "name": "Reza Azarderakhsh",
+     "pid": "14/7448"
+    },
+    {
+     "name": "Mehran Mozaffari Kermani",
+     "pid": "85/5526"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ParrotBR21",
+   "title": "Pipeline Optimization using a Cost Extension of Timed Petri Nets.",
+   "pages": "37-44",
+   "doi": "10.1109/ARITH51176.2021.00018",
+   "url": "",
+   "authors": [
+    {
+     "name": "Rémi Parrot",
+     "pid": "273/0900"
+    },
+    {
+     "name": "Mikaël Briday",
+     "pid": "09/5309"
+    },
+    {
+     "name": "Olivier H. Roux",
+     "pid": "r/OlivierHRoux"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Plantard21",
+   "title": "Efficient Word Size Modular Arithmetic.",
+   "pages": "139",
+   "doi": "10.1109/ARITH51176.2021.00036",
+   "url": "",
+   "authors": [
+    {
+     "name": "Thomas Plantard",
+     "pid": "15/5348"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Revy21",
+   "title": "Analyzing the impact of floating-point precision adaptation in iterative programs.",
+   "pages": "25-32",
+   "doi": "10.1109/ARITH51176.2021.00016",
+   "url": "",
+   "authors": [
+    {
+     "name": "Guillaume Revy",
+     "pid": "30/2489"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SaikiFNPT21",
+   "title": "Combining Precision Tuning and Rewriting.",
+   "pages": "1-8",
+   "doi": "10.1109/ARITH51176.2021.00013",
+   "url": "",
+   "authors": [
+    {
+     "name": "Brett Saiki",
+     "pid": "300/4283"
+    },
+    {
+     "name": "Oliver Flatt",
+     "pid": "262/3988"
+    },
+    {
+     "name": "Chandrakana Nandi",
+     "pid": "157/8240"
+    },
+    {
+     "name": "Pavel Panchekha",
+     "pid": "132/1798"
+    },
+    {
+     "name": "Zachary Tatlock",
+     "pid": "24/2888"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Wu21",
+   "title": "Dither computing: a hybrid deterministic-stochastic computing framework.",
+   "pages": "70-77",
+   "doi": "10.1109/ARITH51176.2021.00025",
+   "url": "",
+   "authors": [
+    {
+     "name": "Chai Wah Wu",
+     "pid": "40/1513"
+    }
+   ]
+  }
+ ]
+}

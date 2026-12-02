@@ -1,0 +1,97 @@
+# Our own decisions about who is who, on top of dblp.
+#
+# dblp (https://dblp.org) gives every author a person id ("pid") and already
+# separates many people with the same name. We trust dblp by default and
+# write here only what we checked ourselves. Every entry has:
+#   confidence: high | medium | low
+#   evidence:   what we looked at (ORCID, affiliation in the paper, dblp page,
+#               co-authors, home page...). Plain words, with links.
+#
+# Kinds of entries:
+#
+# same:      several records are ONE person (for example dblp has two
+#            profiles, or an old paper came from IEEE with a different
+#            spelling). The first id is kept, the others are merged into it.
+#   - ids: ["dblp:26/5113", "name:j-m-muller"]
+#     confidence: high
+#     evidence: "Same affiliation (ENS Lyon) and co-authors in both papers."
+#
+# different: two records look alike but are DIFFERENT people. This entry
+#            only says "checked, keep apart" so the review list stops
+#            asking about them.
+#   - ids: ["dblp:z/PaulZimmermann", "dblp:58/2513"]
+#     confidence: high
+#     evidence: "Paul Zimmermann (INRIA, Nancy) and Reto Zimmermann (ETH Zurich, Synopsys)."
+#
+# split:     one dblp profile holds papers of two different people. List the
+#            papers that belong to the second person and give it a new id.
+#   - id: "dblp:xx/yyyy"
+#     new_id: "split:wei-wang-tsinghua"
+#     papers: ["conf/arith/WangXX19"]
+#     confidence: medium
+#     evidence: "..."
+#
+# info:      extra facts about one person (ORCID, affiliations over time).
+#   - id: "dblp:26/5113"
+#     orcid: "0000-0000-0000-0000"
+#     affiliations: ["CNRS, ENS de Lyon"]
+#     source: "https://dblp.org/pid/26/5113.html"
+
+same:
+  - ids: ["dblp:25/8627", "dblp:20/6872"]
+    confidence: high
+    evidence: "Khan A. Wahid (2003) and Khan Wahid (2005): both papers are by the same trio with Vassil S. Dimitrov and Graham A. Jullien, on the same topic (error-free transforms with algebraic integers). dblp keeps two profiles."
+  - ids: ["dblp:58/1342-1", "dblp:58/1342"]
+    confidence: high
+    evidence: "Both dblp profiles of Fredrik Johansson show the same affiliations (Bordeaux, LFANT team) and ORCID links. All four ARITH papers (2015, 2019, 2024, 2025) are on arbitrary-precision arithmetic, his field."
+  - ids: ["dblp:262/0620", "dblp:92/6887"]
+    confidence: high
+    evidence: "Z. Xu (1987) and Zhiwei Xu (1985) both wrote with Kai Hwang on arithmetic on parallel machines (the group of Kai Hwang). Crossref gives 'Z. Xu' for 1987."
+  - ids: ["dblp:f/AndrewWFitzgibbon", "dblp:439/6860"]
+    confidence: high
+    evidence: "Crossref gives 'Andrew Fitzgibbon, Graphcore' for both the 2025 paper (stochastic rounding) and the 2026 paper (IEEE P3109 formats). The large dblp profile lists Graphcore too."
+  - ids: ["dblp:47/2899", "dblp:273/6049"]
+    confidence: high
+    evidence: "Brian J. Hickmann (Intel; ARITH 2007, 2019) and Brian Hickmann (Intel NNP-T paper, 2020). Crossref spells both 2019 and 2020 as 'Brian Hickmann'; same topic (fused dot products, matrix units)."
+  - ids: ["dblp:57/1113", "dblp:80/6593"]
+    confidence: medium
+    evidence: "The 1999 paper (complex logarithmic number system, CORDIC) is printed as 'D. Lewis'. Logarithmic number systems are the topic of David M. Lewis (University of Toronto) in 1989 and 1993. The dblp profile 80/6593 is a mix of several David Lewises (Dublin, LSE, Oxford...)."
+  - ids: ["dblp:34/1836", "dblp:48/315"]
+    confidence: high
+    evidence: "Eric Schwarz (2011, self checking in floating-point units, with Daniel Lipetz, IBM) is Eric M. Schwarz of IBM, who wrote on IBM floating-point units at ARITH 1993-2007."
+  - ids: ["dblp:70/193", "dblp:248/1856"]
+    confidence: high
+    evidence: "John N. Coleman (1999, 32-bit logarithmic unit) and J. Nicholas Coleman (2011, ROM-less LNS). Crossref spells both as 'J. N. Coleman'; same topic (logarithmic arithmetic, Newcastle University)."
+  - ids: ["dblp:02/4072", "dblp:16/10963"]
+    confidence: high
+    evidence: "M. S. Schmookler (1972, high speed decimal unit) is Martin S. Schmookler of IBM, who worked on IBM arithmetic units until 2007."
+  - ids: ["dblp:r/TRNRao", "dblp:25/10963"]
+    confidence: medium
+    evidence: "T. R. Rao (1972, analog residue operations) and T. R. N. Rao (residue codes, same symposium in College Park, where T. R. N. Rao worked at the University of Maryland). Same topic and place; Crossref keeps the two spellings."
+  - ids: ["dblp:23/10964", "dblp:08/10962"]
+    confidence: high
+    evidence: "'M. Nagesh Rao' and 'M. Negesh Rao' are one letter apart; both 1972 papers are by the same team with Gururaj S. Rao on negative binary numbers."
+  - ids: ["dblp:66/2170", "dblp:68/11061"]
+    confidence: high
+    evidence: "'David W. Matuja' (1985, 'Rationally biased arithmetic', with Warren E. Ferguson) is a misprint of David W. Matula (SMU, Dallas), who wrote on this topic with Ferguson."
+  - ids: ["dblp:k/EVKrishnamurthy", "dblp:64/10966"]
+    confidence: high
+    evidence: "'E. V. Kriphnamurthy' (1978) is a misprint of E. V. Krishnamurthy (Indian Institute of Science), who published at ARITH 1972 and 1975."
+  - ids: ["dblp:e/MDErcegovac", "dblp:226/6921"]
+    confidence: high
+    evidence: "'Milos Ercezovac' (2018, polynomial and rational function evaluator, with Brisebarre and Muller) is a misprint of Milos D. Ercegovac (UCLA), author of the E-method used in that paper."
+  - ids: ["dblp:b/RichardPBrent", "dblp:177/1264"]
+    confidence: high
+    evidence: "'On the Addition of Binary Numbers' (ARITH 1, IEEE Trans. Computers 1970) is the well-known short note of Richard P. Brent; dblp keeps it in a separate small profile."
+  - ids: ["dblp:02/917", "dblp:380/7176", "dblp:93/3198"]
+    confidence: high
+    evidence: "The 2024 paper 'An Open-Source RISC-V Vector Math Library' lists 'Ping Tak' and 'Peter Tang', both at Rivos Inc. (Crossref). This is one author, Ping Tak Peter Tang, whose 2025 paper Crossref shows at the same company. The name was cut in two."
+different:
+  - ids: ["dblp:z/PZimmermann", "dblp:34/1882"]
+    confidence: high
+    evidence: "Paul Zimmermann (INRIA Nancy; MPFR, CORE-MATH) and Reto Zimmermann (ETH Zurich, later Synopsys; adders, VLSI). Different first names, fields and co-authors; not relatives."
+  - ids: ["dblp:71/967", "dblp:34/9716"]
+    confidence: medium
+    evidence: "A. Varma (1985) and Ajay Kumar Verma (2009): different surnames (Varma / Verma), 24 years apart, no shared co-authors."
+split: []
+info: []

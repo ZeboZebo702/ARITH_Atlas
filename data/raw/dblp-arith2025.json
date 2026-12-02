@@ -1,0 +1,487 @@
+{
+ "n": 32,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith2025.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/0001PFS25",
+   "title": "Hardware-Aware Training for Multiplierless Convolutional Neural Networks.",
+   "pages": "9-16",
+   "doi": "10.1109/ARITH64983.2025.00012",
+   "url": "",
+   "authors": [
+    {
+     "name": "Rémi Garcia 0002",
+     "pid": "280/2024-2"
+    },
+    {
+     "name": "Léo Pradels",
+     "pid": "381/9006"
+    },
+    {
+     "name": "Silviu-Ioan Filip",
+     "pid": "187/7260"
+    },
+    {
+     "name": "Olivier Sentieys",
+     "pid": "28/4014"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/0001SRK25",
+   "title": "A Generic Modulo-(2n±δ) Addition Algorithm via Two-Valued Digit Encoding.",
+   "pages": "85-92",
+   "doi": "10.1109/ARITH64983.2025.00023",
+   "url": "",
+   "authors": [
+    {
+     "name": "Saeid Gorgin 0001",
+     "pid": "92/547"
+    },
+    {
+     "name": "Amirhossein Sadr",
+     "pid": "410/0125"
+    },
+    {
+     "name": "Dara Rahmati",
+     "pid": "56/6575"
+    },
+    {
+     "name": "Jungrae Kim",
+     "pid": "94/2042"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/0001SYANM25",
+   "title": "Trailing-Ones Anticipation for Reducing the Latency of the Rounding Incrementer in FP FMA Units.",
+   "pages": "21-28",
+   "doi": "10.1109/ARITH64983.2025.00014",
+   "url": "",
+   "authors": [
+    {
+     "name": "Toru Koizumi 0001",
+     "pid": "196/1934-1"
+    },
+    {
+     "name": "Ryota Shioya",
+     "pid": "96/4041"
+    },
+    {
+     "name": "Takuya Yamauchi",
+     "pid": "93/10109"
+    },
+    {
+     "name": "Tomoya Adachi",
+     "pid": "05/10109"
+    },
+    {
+     "name": "Ken Namura",
+     "pid": "298/4000"
+    },
+    {
+     "name": "Jun Makino",
+     "pid": "63/2262"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/AhlbackJ25",
+   "title": "Fast Basecases for Arbitrary-Size Multiplication.",
+   "pages": "53-60",
+   "doi": "10.1109/ARITH64983.2025.00018",
+   "url": "",
+   "authors": [
+    {
+     "name": "Albin Ahlbäck",
+     "pid": "401/8617"
+    },
+    {
+     "name": "Fredrik Johansson",
+     "pid": "58/1342"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BouarahD25",
+   "title": "Hardware Fixed-Point 2D and 3D norms.",
+   "pages": "29-36",
+   "doi": "10.1109/ARITH64983.2025.00015",
+   "url": "",
+   "authors": [
+    {
+     "name": "Romain Bouarah",
+     "pid": "410/0123"
+    },
+    {
+     "name": "Florent de Dinechin",
+     "pid": "74/1204"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Caprioli25",
+   "title": "On the Flop and Flap Counts of the 2, 8-Split-Radix FFT.",
+   "pages": "45-52",
+   "doi": "10.1109/ARITH64983.2025.00017",
+   "url": "",
+   "authors": [
+    {
+     "name": "Paul Caprioli",
+     "pid": "79/861"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CorbineauZ25",
+   "title": "Correct Rounding in Double Extended Precision.",
+   "pages": "117-124",
+   "doi": "10.1109/ARITH64983.2025.00027",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sélène Corbineau",
+     "pid": "410/0131"
+    },
+    {
+     "name": "Paul Zimmermann 0001",
+     "pid": "z/PZimmermann"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DesrentesDD25",
+   "title": "Double-Word Decomposition in a Combined FP16, BF16 and FP32 Dot Product Add Operator.",
+   "pages": "73-80",
+   "doi": "10.1109/ARITH64983.2025.00021",
+   "url": "",
+   "authors": [
+    {
+     "name": "Orégane Desrentes",
+     "pid": "324/4346"
+    },
+    {
+     "name": "Benoît Dupont de Dinechin",
+     "pid": "47/6611"
+    },
+    {
+     "name": "Florent de Dinechin",
+     "pid": "74/1204"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/FitzgibbonF25",
+   "title": "On Stochastic Rounding with Few Random Bits.",
+   "pages": "133-140",
+   "doi": "10.1109/ARITH64983.2025.00029",
+   "url": "",
+   "authors": [
+    {
+     "name": "Andrew W. Fitzgibbon",
+     "pid": "f/AndrewWFitzgibbon"
+    },
+    {
+     "name": "Stephen Felix",
+     "pid": "65/5522"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HunholdQ25",
+   "title": "Evaluation of Bfloat16, Posit, and Takum Arithmetics in Sparse Linear Solvers.",
+   "pages": "61-68",
+   "doi": "10.1109/ARITH64983.2025.00019",
+   "url": "",
+   "authors": [
+    {
+     "name": "Laslo Hunhold",
+     "pid": "194/2831"
+    },
+    {
+     "name": "James Quinlan",
+     "pid": "282/9328"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/JeannerodZ25",
+   "title": "FastTwoSum revisited.",
+   "pages": "141-148",
+   "doi": "10.1109/ARITH64983.2025.00030",
+   "url": "",
+   "authors": [
+    {
+     "name": "Claude-Pierre Jeannerod",
+     "pid": "39/4442"
+    },
+    {
+     "name": "Paul Zimmermann 0001",
+     "pid": "z/PZimmermann"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KulkarniP25",
+   "title": "Mixing Condition Numbers and Oracles for Accurate Floating-point Debugging.",
+   "pages": "101-108",
+   "doi": "10.1109/ARITH64983.2025.00025",
+   "url": "",
+   "authors": [
+    {
+     "name": "Bhargav Kulkarni",
+     "pid": "401/9369"
+    },
+    {
+     "name": "Pavel Panchekha",
+     "pid": "132/1798"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Larsson-Edefors25",
+   "title": "Implementation Evaluation of Fixed-Point Multipliers for Complex Numbers.",
+   "pages": "81-84",
+   "doi": "10.1109/ARITH64983.2025.00022",
+   "url": "",
+   "authors": [
+    {
+     "name": "Per Larsson-Edefors",
+     "pid": "80/3712"
+    },
+    {
+     "name": "Erik Börjeson",
+     "pid": "265/0772"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/NguyenSAG25",
+   "title": "Rigorous Error Analysis for Logarithmic Number Systems.",
+   "pages": "125-132",
+   "doi": "10.1109/ARITH64983.2025.00028",
+   "url": "",
+   "authors": [
+    {
+     "name": "Thanh Son Nguyen",
+     "pid": "97/6880"
+    },
+    {
+     "name": "Alexey Solovyev",
+     "pid": "05/8735"
+    },
+    {
+     "name": "Mark G. Arnold",
+     "pid": "56/1934"
+    },
+    {
+     "name": "Ganesh Gopalakrishnan",
+     "pid": "g/GGopalakrishnan"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Petrot25",
+   "title": "Experimental Software and Hardware Evaluation of Ad-Hoc Constant Division Routines.",
+   "pages": "69-72",
+   "doi": "10.1109/ARITH64983.2025.00020",
+   "url": "",
+   "authors": [
+    {
+     "name": "Frédéric Pétrot",
+     "pid": "41/1007"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/PunBFLKMPRS25",
+   "title": "Range Extension with Supernormals for Mixed-Precision 8-bit DNN Training.",
+   "pages": "1-4",
+   "doi": "10.1109/ARITH64983.2025.00013",
+   "url": "",
+   "authors": [
+    {
+     "name": "Shing Wai Pun",
+     "pid": "409/9525"
+    },
+    {
+     "name": "Bozhang Bao",
+     "pid": "410/0114"
+    },
+    {
+     "name": "Silviu-Ioan Filip",
+     "pid": "187/7260"
+    },
+    {
+     "name": "Guy Lemieux",
+     "pid": "93/6343"
+    },
+    {
+     "name": "John V. Kim",
+     "pid": "410/0120"
+    },
+    {
+     "name": "Nazar Misyats",
+     "pid": "401/7775"
+    },
+    {
+     "name": "Nirvik Pande",
+     "pid": "410/0138"
+    },
+    {
+     "name": "Victor Ravain",
+     "pid": "410/0130"
+    },
+    {
+     "name": "Robert Sherrick",
+     "pid": "410/0126"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SwordsC25",
+   "title": "Robust, End-to-end Correctness Proofs of Industrial Divide and Square Root RTL Designs.",
+   "pages": "149-156",
+   "doi": "10.1109/ARITH64983.2025.00031",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sol Swords",
+     "pid": "06/513"
+    },
+    {
+     "name": "Cuong Chau",
+     "pid": "186/9612"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Tang25",
+   "title": "Rounding Error Statistics as Numerics Signature.",
+   "pages": "93-100",
+   "doi": "10.1109/ARITH64983.2025.00024",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ping Tak Peter Tang",
+     "pid": "02/917"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/VanoverDLR25",
+   "title": "Excvate: Spoofing Exceptions and Solving Constraints to Test Exception Handling in Numerical Libraries.",
+   "pages": "109-116",
+   "doi": "10.1109/ARITH64983.2025.00026",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jackson Vanover",
+     "pid": "269/8087"
+    },
+    {
+     "name": "James Demmel",
+     "pid": "d/JDemmel"
+    },
+    {
+     "name": "Xiaoye Sherry Li",
+     "pid": "25/1074"
+    },
+    {
+     "name": "Cindy Rubio-González",
+     "pid": "69/495"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/WangIBP0GB25",
+   "title": "VEXP: A Low-Cost RISC-V ISA Extension for Accelerated Softmax Computation in Transformers.",
+   "pages": "37-44",
+   "doi": "10.1109/ARITH64983.2025.00016",
+   "url": "",
+   "authors": [
+    {
+     "name": "Run Wang",
+     "pid": "95/8501"
+    },
+    {
+     "name": "Gamze Islamoglu",
+     "pid": "247/5257"
+    },
+    {
+     "name": "Andrea Belano",
+     "pid": "394/9019"
+    },
+    {
+     "name": "Viviane Potocnik",
+     "pid": "324/0813"
+    },
+    {
+     "name": "Francesco Conti 0001",
+     "pid": "50/8932-1"
+    },
+    {
+     "name": "Angelo Garofalo",
+     "pid": "248/2906"
+    },
+    {
+     "name": "Luca Benini",
+     "pid": "b/LucaBenini"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Wintersteiger25",
+   "title": "Formal Verification of the IEEE P3109 Standard for Binary Floating-Point Formats for Machine Learning.",
+   "pages": "157-160",
+   "doi": "10.1109/ARITH64983.2025.00032",
+   "url": "",
+   "authors": [
+    {
+     "name": "Christoph M. Wintersteiger",
+     "pid": "17/3100"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/YangDNNJL025",
+   "title": "An Empirical Study of Microscaling Formats for Low-Precision LLM Training.",
+   "pages": "1-8",
+   "doi": "10.1109/ARITH64983.2025.00011",
+   "url": "",
+   "authors": [
+    {
+     "name": "Hanmei Yang",
+     "pid": "236/7694"
+    },
+    {
+     "name": "Summer Deng",
+     "pid": "220/3467"
+    },
+    {
+     "name": "Amit Nagpal",
+     "pid": "408/0074"
+    },
+    {
+     "name": "Maxim Naumov",
+     "pid": "79/2042"
+    },
+    {
+     "name": "Mohammad Janani",
+     "pid": "41/8707"
+    },
+    {
+     "name": "Tongping Liu",
+     "pid": "15/4725"
+    },
+    {
+     "name": "Hui Guan 0001",
+     "pid": "77/6645-1"
+    }
+   ]
+  }
+ ]
+}

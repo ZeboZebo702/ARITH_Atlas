@@ -1,0 +1,494 @@
+{
+ "n": 25,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith2018.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/AndersonZC18",
+   "title": "Enhanced Vector Math Support on the Intel®AVX-512 Architecture.",
+   "pages": "120-124",
+   "doi": "10.1109/ARITH.2018.8464794",
+   "url": "",
+   "authors": [
+    {
+     "name": "Cristina S. Anderson",
+     "pid": "74/2639"
+    },
+    {
+     "name": "Jingwei Zhang",
+     "pid": "70/7037"
+    },
+    {
+     "name": "Marius Cornea",
+     "pid": "61/6723"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BoldoFT18",
+   "title": "A Formally-Proved Algorithm to Compute the Correct Average of Decimal Floating-Point Numbers.",
+   "pages": "69-75",
+   "doi": "10.1109/ARITH.2018.8464761",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sylvie Boldo",
+     "pid": "91/6208"
+    },
+    {
+     "name": "Florian Faissole",
+     "pid": "192/2240"
+    },
+    {
+     "name": "Vincent Tourneur",
+     "pid": "226/6922"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BrisebarreCEFIM18",
+   "title": "A High Throughput Polynomial and Rational Function Approximations Evaluator.",
+   "pages": "99-106",
+   "doi": "10.1109/ARITH.2018.8464778",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nicolas Brisebarre",
+     "pid": "71/5350"
+    },
+    {
+     "name": "George A. Constantinides",
+     "pid": "38/1966"
+    },
+    {
+     "name": "Milos Ercezovac",
+     "pid": "226/6921"
+    },
+    {
+     "name": "Silviu-Ioan Filip",
+     "pid": "187/7260"
+    },
+    {
+     "name": "Matei Istoan",
+     "pid": "136/3879"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Bruguera18",
+   "title": "Radix-64 Floating-Point Divider.",
+   "pages": "84-91",
+   "doi": "10.1109/ARITH.2018.8464815",
+   "url": "",
+   "authors": [
+    {
+     "name": "Javier D. Bruguera",
+     "pid": "89/806"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ChatelainC0DBT18",
+   "title": "VeriTracer: Context-enriched tracer for floating-point arithmetic analysis.",
+   "pages": "61-68",
+   "doi": "10.1109/ARITH.2018.8464687",
+   "url": "",
+   "authors": [
+    {
+     "name": "Yohan Chatelain",
+     "pid": "202/9698"
+    },
+    {
+     "name": "Pablo de Oliveira Castro",
+     "pid": "37/8006"
+    },
+    {
+     "name": "Eric Petit 0002",
+     "pid": "85/197-2"
+    },
+    {
+     "name": "David Defour",
+     "pid": "08/1837"
+    },
+    {
+     "name": "Jordan Bieder",
+     "pid": "181/0839"
+    },
+    {
+     "name": "Marc Torrent 0001",
+     "pid": "96/4368-1"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Defour18",
+   "title": "FP-ANR: A representation format to handle floating-point cancellation at run-time.",
+   "pages": "76-83",
+   "doi": "10.1109/ARITH.2018.8464784",
+   "url": "",
+   "authors": [
+    {
+     "name": "David Defour",
+     "pid": "08/1837"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DruckerGK18",
+   "title": "Fast multiplication of binary polynomials with the forthcoming vectorized VPCLMULQDQ instruction.",
+   "pages": "115-119",
+   "doi": "10.1109/ARITH.2018.8464777",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nir Drucker",
+     "pid": "179/7421"
+    },
+    {
+     "name": "Shay Gueron",
+     "pid": "38/1135"
+    },
+    {
+     "name": "Vlad Krasnov",
+     "pid": "97/11042"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DruckerGK18a",
+   "title": "The Comeback of Reed Solomon Codes.",
+   "pages": "125-129",
+   "doi": "10.1109/ARITH.2018.8464690",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nir Drucker",
+     "pid": "179/7421"
+    },
+    {
+     "name": "Shay Gueron",
+     "pid": "38/1135"
+    },
+    {
+     "name": "Vlad Krasnov",
+     "pid": "97/11042"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/EmmartZW18",
+   "title": "Faster Modular Exponentiation Using Double Precision Floating Point Arithmetic on the GPU.",
+   "pages": "130-137",
+   "doi": "10.1109/ARITH.2018.8464792",
+   "url": "",
+   "authors": [
+    {
+     "name": "Niall Emmart",
+     "pid": "97/6003"
+    },
+    {
+     "name": "Fangyu Zheng",
+     "pid": "153/3132"
+    },
+    {
+     "name": "Charles C. Weems",
+     "pid": "w/CharlesCWeems"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/EmmartZW18a",
+   "title": "A New Variant of the Barrett Algorithm Applied to Quotient Selection.",
+   "pages": "138-144",
+   "doi": "10.1109/ARITH.2018.8464771",
+   "url": "",
+   "authors": [
+    {
+     "name": "Niall Emmart",
+     "pid": "97/6003"
+    },
+    {
+     "name": "Fangyu Zheng",
+     "pid": "153/3132"
+    },
+    {
+     "name": "Charles C. Weems",
+     "pid": "w/CharlesCWeems"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/JeangoudouxL18",
+   "title": "A Correctly Rounded Mixed-Radix Fused-Multiply-Add.",
+   "pages": "21-28",
+   "doi": "10.1109/ARITH.2018.8464818",
+   "url": "",
+   "authors": [
+    {
+     "name": "Clothilde Jeangoudoux",
+     "pid": "226/6919"
+    },
+    {
+     "name": "Christoph Quirin Lauter",
+     "pid": "16/4680"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/JeannerodMZ18",
+   "title": "On Various Ways to Split a Floating-Point Number.",
+   "pages": "53-60",
+   "doi": "10.1109/ARITH.2018.8464793",
+   "url": "",
+   "authors": [
+    {
+     "name": "Claude-Pierre Jeannerod",
+     "pid": "39/4442"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    },
+    {
+     "name": "Paul Zimmermann 0001",
+     "pid": "z/PZimmermann"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KummGDKZ18",
+   "title": "Karatsuba with Rectangular Multipliers for FPGAs.",
+   "pages": "13-20",
+   "doi": "10.1109/ARITH.2018.8464809",
+   "url": "",
+   "authors": [
+    {
+     "name": "Martin Kumm",
+     "pid": "47/1055"
+    },
+    {
+     "name": "Oscar Gustafsson",
+     "pid": "70/3849"
+    },
+    {
+     "name": "Florent de Dinechin",
+     "pid": "74/1204"
+    },
+    {
+     "name": "Johannes Kappauf",
+     "pid": "205/4177"
+    },
+    {
+     "name": "Peter Zipf",
+     "pid": "z/PeterZipf"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LanghammerB18",
+   "title": "High Density and Performance Multiplication for FPGA.",
+   "pages": "5-12",
+   "doi": "10.1109/ARITH.2018.8464695",
+   "url": "",
+   "authors": [
+    {
+     "name": "Martin Langhammer",
+     "pid": "86/4036"
+    },
+    {
+     "name": "Gregg Baeckler",
+     "pid": "19/6969"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LiDWC18",
+   "title": "Digit Elision for Arbitrary-accuracy Iterative Computation.",
+   "pages": "107-114",
+   "doi": "10.1109/ARITH.2018.8464691",
+   "url": "",
+   "authors": [
+    {
+     "name": "He Li 0008",
+     "pid": "05/4746-8"
+    },
+    {
+     "name": "James J. Davis 0001",
+     "pid": "140/2422-1"
+    },
+    {
+     "name": "John Wickerson",
+     "pid": "21/7915"
+    },
+    {
+     "name": "George A. Constantinides",
+     "pid": "38/1966"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LiuLXWML18",
+   "title": "Combining Restoring Array and Logarithmic Dividers into an Approximate Hybrid Design.",
+   "pages": "92-98",
+   "doi": "10.1109/ARITH.2018.8464807",
+   "url": "",
+   "authors": [
+    {
+     "name": "Weiqiang Liu 0001",
+     "pid": "03/2089-1"
+    },
+    {
+     "name": "Jing Li 0117",
+     "pid": "181/2820-117"
+    },
+    {
+     "name": "Tao Xu",
+     "pid": "96/6771"
+    },
+    {
+     "name": "Chenghua Wang",
+     "pid": "76/1643"
+    },
+    {
+     "name": "Paolo Montuschi",
+     "pid": "68/2893"
+    },
+    {
+     "name": "Fabrizio Lombardi",
+     "pid": "l/FabrizioLombardi"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MikaitisLSFLGSH18",
+   "title": "Approximate Fixed-Point Elementary Function Accelerator for the SpiNNaker-2 Neuromorphic Chip.",
+   "pages": "37-44",
+   "doi": "10.1109/ARITH.2018.8464785",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mantas Mikaitis",
+     "pid": "202/6177"
+    },
+    {
+     "name": "David R. Lester",
+     "pid": "65/3491"
+    },
+    {
+     "name": "Delong Shang",
+     "pid": "68/6905"
+    },
+    {
+     "name": "Steve B. Furber",
+     "pid": "f/StephenBFurber"
+    },
+    {
+     "name": "Gengting Liu",
+     "pid": "193/6845"
+    },
+    {
+     "name": "Jim D. Garside",
+     "pid": "60/4660"
+    },
+    {
+     "name": "Stefan Scholze",
+     "pid": "35/9749"
+    },
+    {
+     "name": "Sebastian Höppner",
+     "pid": "19/9430"
+    },
+    {
+     "name": "Andreas Dixius",
+     "pid": "180/3843"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Nannarelli18",
+   "title": "Tunable Floating-Point for Energy Efficient Accelerators.",
+   "pages": "29-36",
+   "doi": "10.1109/ARITH.2018.8464797",
+   "url": "",
+   "authors": [
+    {
+     "name": "Alberto Nannarelli",
+     "pid": "34/1571"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/PopescuNWTW18",
+   "title": "Flexpoint: Predictive Numerics for Deep Learning.",
+   "pages": "1-4",
+   "doi": "10.1109/ARITH.2018.8464801",
+   "url": "",
+   "authors": [
+    {
+     "name": "Valentina Popescu",
+     "pid": "30/1729"
+    },
+    {
+     "name": "Marcel Nassar",
+     "pid": "61/7818"
+    },
+    {
+     "name": "Xin Wang",
+     "pid": "10/5630"
+    },
+    {
+     "name": "Evren Tumer",
+     "pid": "226/6920"
+    },
+    {
+     "name": "Tristania Webb",
+     "pid": "226/6916"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Reyhani-Masoleh18",
+   "title": "New Area Record for the AES Combined S-Box/Inverse S-Box.",
+   "pages": "145-152",
+   "doi": "10.1109/ARITH.2018.8464780",
+   "url": "",
+   "authors": [
+    {
+     "name": "Arash Reyhani-Masoleh",
+     "pid": "22/2829"
+    },
+    {
+     "name": "Mostafa M. I. Taha",
+     "pid": "33/3884"
+    },
+    {
+     "name": "Doaa Ashmawy",
+     "pid": "66/7548"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/RiedyD18",
+   "title": "Augmented Arithmetic Operations Proposed for IEEE-754 2018.",
+   "pages": "45-52",
+   "doi": "10.1109/ARITH.2018.8464813",
+   "url": "",
+   "authors": [
+    {
+     "name": "E. Jason Riedy",
+     "pid": "43/51"
+    },
+    {
+     "name": "James Demmel",
+     "pid": "d/JDemmel"
+    }
+   ]
+  }
+ ]
+}

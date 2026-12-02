@@ -1,0 +1,568 @@
+{
+ "n": 30,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith2023.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/Badizadegan23",
+   "title": "Newton-Raphson Integer Division for Area-Constrained Microcontrollers.",
+   "pages": "9-15",
+   "doi": "10.1109/ARITH58626.2023.00024",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nima D. Badizadegan",
+     "pid": "174/0989"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BavierKSL23",
+   "title": "Vectorized Nonlinear Functions with the RISC-V Vector Extension.",
+   "pages": "127-130",
+   "doi": "10.1109/ARITH58626.2023.00032",
+   "url": "",
+   "authors": [
+    {
+     "name": "Eric Bavier",
+     "pid": "124/3336"
+    },
+    {
+     "name": "Nicholas Knight",
+     "pid": "31/10956"
+    },
+    {
+     "name": "Hugues de Lassus Saint-Genies",
+     "pid": "167/9889"
+    },
+    {
+     "name": "Eric Love",
+     "pid": "87/8704"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BrisebarreF23",
+   "title": "Towards Machine-Efficient Rational L∞-Approximations of Mathematical Functions.",
+   "pages": "119-126",
+   "doi": "10.1109/ARITH58626.2023.00029",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nicolas Brisebarre",
+     "pid": "71/5350"
+    },
+    {
+     "name": "Silviu-Ioan Filip",
+     "pid": "187/7260"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BrisebarreMP23",
+   "title": "Error in ulps of the multiplication or division by a correctly-rounded function or constant in binary floating-point arithmetic.",
+   "pages": "88",
+   "doi": "10.1109/ARITH58626.2023.00036",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nicolas Brisebarre",
+     "pid": "71/5350"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    },
+    {
+     "name": "Joris Picot",
+     "pid": "220/0260"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BrisebarreMP23a",
+   "title": "Testing the Sharpness of Known Error Bounds on the Fast Fourier Transform.",
+   "pages": "89-92",
+   "doi": "10.1109/ARITH58626.2023.00027",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nicolas Brisebarre",
+     "pid": "71/5350"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    },
+    {
+     "name": "Joris Picot",
+     "pid": "220/0260"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DefourV23",
+   "title": "Chromatic Analysis of Numerical Programs.",
+   "pages": "97-100",
+   "doi": "10.1109/ARITH58626.2023.00012",
+   "url": "",
+   "authors": [
+    {
+     "name": "David Defour",
+     "pid": "08/1837"
+    },
+    {
+     "name": "Franck Védrine",
+     "pid": "12/1588"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DesrentesDD23",
+   "title": "Exact Fused Dot Product Add Operators.",
+   "pages": "151-158",
+   "doi": "10.1109/ARITH58626.2023.00016",
+   "url": "",
+   "authors": [
+    {
+     "name": "Orégane Desrentes",
+     "pid": "324/4346"
+    },
+    {
+     "name": "Benoît Dupont de Dinechin",
+     "pid": "47/6611"
+    },
+    {
+     "name": "Florent de Dinechin",
+     "pid": "74/1204"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/FakhreddineR23",
+   "title": "Using loop transformations for precision tuning in iterative programs.",
+   "pages": "159-166",
+   "doi": "10.1109/ARITH58626.2023.00031",
+   "url": "",
+   "authors": [
+    {
+     "name": "Youssef Fakhreddine",
+     "pid": "372/5045"
+    },
+    {
+     "name": "Guillaume Revy",
+     "pid": "30/2489"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/FlattP23",
+   "title": "Making Interval Arithmetic Robust to Overflow.",
+   "pages": "44-47",
+   "doi": "10.1109/ARITH58626.2023.00022",
+   "url": "",
+   "authors": [
+    {
+     "name": "Oliver Flatt",
+     "pid": "262/3988"
+    },
+    {
+     "name": "Pavel Panchekha",
+     "pid": "132/1798"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GorodeckyS23",
+   "title": "Scalable architecture of constant division on FPGA.",
+   "pages": "16-23",
+   "doi": "10.1109/ARITH58626.2023.00025",
+   "url": "",
+   "authors": [
+    {
+     "name": "Danila A. Gorodecky",
+     "pid": "131/6664"
+    },
+    {
+     "name": "Leonel Sousa",
+     "pid": "s/LeonelSousa"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GraillatIJL23",
+   "title": "A parallel compensated Horner scheme for SIMD architecture.",
+   "pages": "131-138",
+   "doi": "10.1109/ARITH58626.2023.00010",
+   "url": "",
+   "authors": [
+    {
+     "name": "Stef Graillat",
+     "pid": "06/4155"
+    },
+    {
+     "name": "Youness Ibrahimy",
+     "pid": "372/5554"
+    },
+    {
+     "name": "Clothilde Jeangoudoux",
+     "pid": "226/6919"
+    },
+    {
+     "name": "Christoph Quirin Lauter",
+     "pid": "16/4680"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GraleS23",
+   "title": "Improved Montgomery Multiplication.",
+   "pages": "60-67",
+   "doi": "10.1109/ARITH58626.2023.00019",
+   "url": "",
+   "authors": [
+    {
+     "name": "Trenton J. Grale",
+     "pid": "217/8267"
+    },
+    {
+     "name": "Earl E. Swartzlander Jr.",
+     "pid": "35/4911"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HubrechtJZ23",
+   "title": "Towards a correctly-rounded and fast power function in binary64 arithmetic.",
+   "pages": "111-118",
+   "doi": "10.1109/ARITH58626.2023.00028",
+   "url": "",
+   "authors": [
+    {
+     "name": "Tom Hubrecht",
+     "pid": "372/4687"
+    },
+    {
+     "name": "Claude-Pierre Jeannerod",
+     "pid": "39/4442"
+    },
+    {
+     "name": "Paul Zimmermann 0001",
+     "pid": "z/PZimmermann"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/JaberipurGAL23",
+   "title": "Modulo-(2q - 3) Multiplication with Fully Modular Partial Product Generation and Reduction.",
+   "pages": "68-75",
+   "doi": "10.1109/ARITH58626.2023.00023",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ghassem Jaberipur",
+     "pid": "09/2313"
+    },
+    {
+     "name": "Saeid Gorgin 0001",
+     "pid": "92/547"
+    },
+    {
+     "name": "Navid Ahamadian",
+     "pid": "372/5507"
+    },
+    {
+     "name": "Jeong-A Lee",
+     "pid": "47/1839"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KapoorFJK23",
+   "title": "Formal Verification of Floating-Point Division.",
+   "pages": "93-96",
+   "doi": "10.1109/ARITH58626.2023.00018",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ashish Kapoor",
+     "pid": "93/161"
+    },
+    {
+     "name": "Warren E. Ferguson",
+     "pid": "45/300"
+    },
+    {
+     "name": "Himanshu Jain",
+     "pid": "82/185"
+    },
+    {
+     "name": "Sudipta Kundu",
+     "pid": "82/3612"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KavvousanosSKPS23",
+   "title": "Improving Residue-Level Sparsity in RNS-based Neural Network Hardware Accelerators via Regularization.",
+   "pages": "102-109",
+   "doi": "10.1109/ARITH58626.2023.00020",
+   "url": "",
+   "authors": [
+    {
+     "name": "Emmanouil Kavvousanos",
+     "pid": "365/8725"
+    },
+    {
+     "name": "Vasilis Sakellariou",
+     "pid": "296/1062"
+    },
+    {
+     "name": "Ioannis Kouretas",
+     "pid": "19/3565"
+    },
+    {
+     "name": "Vassilis Paliouras",
+     "pid": "76/5675"
+    },
+    {
+     "name": "Thanos Stouraitis",
+     "pid": "44/3113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KellisonATB23",
+   "title": "LAProof: A Library of Formal Proofs of Accuracy and Correctness for Linear Algebra Programs.",
+   "pages": "36-43",
+   "doi": "10.1109/ARITH58626.2023.00021",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ariel E. Kellison",
+     "pid": "236/2103"
+    },
+    {
+     "name": "Andrew W. Appel",
+     "pid": "a/AWAppel"
+    },
+    {
+     "name": "Mohit Tekriwal",
+     "pid": "289/1053"
+    },
+    {
+     "name": "David Bindel",
+     "pid": "96/6719"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LamarliereMF23",
+   "title": "Slimmer Formal Proofs for Mathematical Libraries.",
+   "pages": "32-35",
+   "doi": "10.1109/ARITH58626.2023.00026",
+   "url": "",
+   "authors": [
+    {
+     "name": "Paul Geneau de Lamarlière",
+     "pid": "372/5742"
+    },
+    {
+     "name": "Guillaume Melquiond",
+     "pid": "20/5309"
+    },
+    {
+     "name": "Florian Faissole",
+     "pid": "192/2240"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/PascaL23",
+   "title": "Extracting low-precision floating-point adders from embedded hard FP DSP Blocks on FPGAs.",
+   "pages": "139-142",
+   "doi": "10.1109/ARITH58626.2023.00017",
+   "url": "",
+   "authors": [
+    {
+     "name": "Bogdan Pasca 0001",
+     "pid": "31/8122"
+    },
+    {
+     "name": "Martin Langhammer",
+     "pid": "86/4036"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/RenSS23",
+   "title": "Efficient Additions and Montgomery Reductions of Large Integers for SIMD.",
+   "pages": "48-59",
+   "doi": "10.1109/ARITH58626.2023.00034",
+   "url": "",
+   "authors": [
+    {
+     "name": "Pengchang Ren",
+     "pid": "339/9948"
+    },
+    {
+     "name": "Reiji Suda",
+     "pid": "50/4517"
+    },
+    {
+     "name": "Vorapong Suppakitpaisarn",
+     "pid": "72/10310"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SafiehFS23",
+   "title": "An Efficient Barrett Reduction Algorithm for Gaussian Integer Moduli.",
+   "pages": "76-83",
+   "doi": "10.1109/ARITH58626.2023.00011",
+   "url": "",
+   "authors": [
+    {
+     "name": "Malek Safieh",
+     "pid": "205/9711"
+    },
+    {
+     "name": "Andreas Furch",
+     "pid": "193/1374"
+    },
+    {
+     "name": "Fabrizio De Santis",
+     "pid": "00/7653"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SakellariouPKSS23",
+   "title": "A multiplier-Free RNS-Based CNN accelerator exploiting bit-Level sparsity.",
+   "pages": "101",
+   "doi": "10.1109/ARITH58626.2023.00037",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vasilis Sakellariou",
+     "pid": "296/1062"
+    },
+    {
+     "name": "Vassilis Paliouras",
+     "pid": "76/5675"
+    },
+    {
+     "name": "Ioannis Kouretas",
+     "pid": "19/3565"
+    },
+    {
+     "name": "Hani Saleh",
+     "pid": "139/9023"
+    },
+    {
+     "name": "Thanos Stouraitis",
+     "pid": "44/3113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SeoK23",
+   "title": "Dual-Purpose Hardware Algorithms and Architectures - Part 2: Integer Division.",
+   "pages": "1-8",
+   "doi": "10.1109/ARITH58626.2023.00014",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jihee Seo",
+     "pid": "227/7583"
+    },
+    {
+     "name": "Dae-Hyun Kim 0004",
+     "pid": "85/5149-4"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SeoK23a",
+   "title": "Dual-Purpose Hardware Algorithms and Architectures - Part 1: Floating-Point Division.",
+   "pages": "24-31",
+   "doi": "10.1109/ARITH58626.2023.00013",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jihee Seo",
+     "pid": "227/7583"
+    },
+    {
+     "name": "Dae-Hyun Kim 0004",
+     "pid": "85/5149-4"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SohnDQW23",
+   "title": "Enhanced Floating-Point Multiply-Add with Full Denormal Support.",
+   "pages": "143-150",
+   "doi": "10.1109/ARITH58626.2023.00015",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jongwook Sohn",
+     "pid": "119/7150"
+    },
+    {
+     "name": "David K. Dean",
+     "pid": "336/1608"
+    },
+    {
+     "name": "Eric Quintana",
+     "pid": "202/1379"
+    },
+    {
+     "name": "Wing Shek Wong",
+     "pid": "336/1560"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/TompaziK23",
+   "title": "AI-based Timing Error Modelling: A Case Study on a Pipelined Floating-point Core.",
+   "pages": "110",
+   "doi": "10.1109/ARITH58626.2023.00035",
+   "url": "",
+   "authors": [
+    {
+     "name": "Styliani Tompazi",
+     "pid": "339/0657"
+    },
+    {
+     "name": "Georgios Karakonstantis",
+     "pid": "34/2281"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/VollmerBT23",
+   "title": "Using Hierarchical Approach to Speed-up RNS Base Extensions in Homomorphic Encryption Context.",
+   "pages": "84-87",
+   "doi": "10.1109/ARITH58626.2023.00030",
+   "url": "",
+   "authors": [
+    {
+     "name": "Morgane Vollmer",
+     "pid": "372/5401"
+    },
+    {
+     "name": "Karim Bigou",
+     "pid": "132/6973"
+    },
+    {
+     "name": "Arnaud Tisserand",
+     "pid": "22/3864"
+    }
+   ]
+  }
+ ]
+}

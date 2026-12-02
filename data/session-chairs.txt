@@ -1,0 +1,78 @@
+# n | year | kind | session title | chair(s) | programme
+30|2023|session|Session 1: Hardware Operators 1|Naofumi Takagi|https://arith2023.arithsymposium.org/program.html
+30|2023|session|Keynote Talk (John Harrison)|Marius Cornea|https://arith2023.arithsymposium.org/program.html
+30|2023|session|Session 2: Error Analysis and Formal Verification 1|Paul Zimmermann|https://arith2023.arithsymposium.org/program.html
+30|2023|session|Session 3: Arithmetic for Cryptography|Julio Villalba|https://arith2023.arithsymposium.org/program.html
+30|2023|session|Session 4: Error Analysis and Formal Verification 2|Eric Schwarz|https://arith2023.arithsymposium.org/program.html
+30|2023|session|Keynote Talk (Pallab Dasgupta)|Theo Drane|https://arith2023.arithsymposium.org/program.html
+30|2023|session|Session 5: Arithmetic for AI|Florent de Dinechin|https://arith2023.arithsymposium.org/program.html
+30|2023|session|Session 6: Function Approximation|Guillaume Revy|https://arith2023.arithsymposium.org/program.html
+30|2023|session|Session 7: Software/Evaluation 1|Mioara Joldes|https://arith2023.arithsymposium.org/program.html
+30|2023|session|Session 8: Hardware Operators 2|Milos Ercegovac|https://arith2023.arithsymposium.org/program.html
+30|2023|session|Session 9: Software/Evaluation 2|Mioara Joldes|https://arith2023.arithsymposium.org/program.html
+28|2021|session|Keynote Talk (James P. Held)|Mioara Joldes|http://arith2021.arithsymposium.org/program.html
+28|2021|session|Session 1: Precision tuning and verification|Guillaume Melquiond|http://arith2021.arithsymposium.org/program.html
+28|2021|session|Session 2: Floating point error analysis|Marius Cornea|http://arith2021.arithsymposium.org/program.html
+28|2021|session|Session 3: Arithmetic operators 1|Martin Kumm|http://arith2021.arithsymposium.org/program.html
+28|2021|session|Session 4: Custom precision floating point mathematical libraries|Nathalie Revol|http://arith2021.arithsymposium.org/program.html
+28|2021|session|Session 5: Stochastic computing|Vassilis Paliouras|http://arith2021.arithsymposium.org/program.html
+28|2021|session|Session 6: Arithmetic for Cryptography 1|Leonel Sousa|http://arith2021.arithsymposium.org/program.html
+28|2021|session|Session 7: Arithmetic operators 2|Naofumi Takagi|http://arith2021.arithsymposium.org/program.html
+28|2021|session|Session 8: Invited session "Hardware and Software Tools for Computer Arithmetic"|Bogdan Pasca|http://arith2021.arithsymposium.org/program.html
+28|2021|session|Keynote Talk (Théo Mary)|Jean-Michel Muller|http://arith2021.arithsymposium.org/program.html
+28|2021|session|Session 9: Arithmetic for Cryptography 2|Arash Reyhani-Masoleh|http://arith2021.arithsymposium.org/program.html
+29|2022|session|Session 1: Applications I|Pavel Panchekha|https://arith2022.arithsymposium.org/program.html
+29|2022|session|Session 2: Arithmetic Operators I|Marius Cornea|https://arith2022.arithsymposium.org/program.html
+29|2022|session|Session 3: Datapath Automation|Alex Tenca|https://arith2022.arithsymposium.org/program.html
+29|2022|session|Session 4: Applications II|Anastasia Volkova|https://arith2022.arithsymposium.org/program.html
+29|2022|session|Session 5: Arithmetic Operators II|Martin Kumm|https://arith2022.arithsymposium.org/program.html
+29|2022|session|Session 6: Crypto I|Jiafeng Xie|https://arith2022.arithsymposium.org/program.html
+29|2022|session|Session 7: Crypto II|Laurent-Stéphane Didier|https://arith2022.arithsymposium.org/program.html
+29|2022|session|Session 8: Error Analysis and Formal Verification|Guillaume Melquiond|https://arith2022.arithsymposium.org/program.html
+31|2024|session|Session 1: Arithmetic for Cryptography|Leonel Sousa|https://www.ac.uma.es/arith2024/program.html
+31|2024|session|Session 2: Datapath Design I|Mioara Joldes|https://www.ac.uma.es/arith2024/program.html
+31|2024|session|Session 3: Datapath Design II|Bogdan Pasca|https://www.ac.uma.es/arith2024/program.html
+31|2024|session|Session 4: Math Tools, Libraries and Software Evaluation|Theo Drane|https://www.ac.uma.es/arith2024/program.html
+31|2024|session|Session 5: Transcendental functions and error analysis|Mantas Mikaitis|https://www.ac.uma.es/arith2024/program.html
+31|2024|session|Session 6: Arithmetic Operators|Christoph Lauter|https://www.ac.uma.es/arith2024/program.html
+31|2024|session|Session 7: Alternative formats|Florent de Dinechin|https://www.ac.uma.es/arith2024/program.html
+32|2025|session|Session 1: AI and Arithmetic|Frédéric Pétrot|https://arith2025.org/program.html
+32|2025|session|Session 2: Hardware Operators|Alexandre Tenca|https://arith2025.org/program.html
+32|2025|session|Session 3: Scientific Computing and Arithmetic|Peter Tang|https://arith2025.org/program.html
+32|2025|session|Session 4: Arithmetic Operations|Valentina Popescu|https://arith2025.org/program.html
+32|2025|session|Session 5: Numerical Tools and Software|Christoph Lauter|https://arith2025.org/program.html
+32|2025|session|Session 6: Floating-Point and Error Analysis|Pavel Panchekha|https://arith2025.org/program.html
+32|2025|session|Session 7: Verification|Guillaume Melquiond|https://arith2025.org/program.html
+33|2026|session|Session 1: Software with Basic Arithmetic Operations|Guillaume Melquiond|https://www.arith2026.org/program.html
+33|2026|session|Session 2: Formats and Arithmetic for Machine Learning|Tue Ly|https://www.arith2026.org/program.html
+33|2026|session|Session 3: Verification|Mioara Joldes|https://www.arith2026.org/program.html
+33|2026|session|Session 4: Hardware Arithmetic|Bogdan Pasca|https://www.arith2026.org/program.html
+33|2026|session|Session 5: Elementary Functions|Santosh Nagarakatte|https://www.arith2026.org/program.html
+33|2026|session|Session 6: Crypto / Finite Fields|Vassil Dimitrov|https://www.arith2026.org/program.html
+33|2026|session|Session 7: Hardware for Multiply-Accumulate, Dot Products and Matrix Multiplication|Reto Zimmermann|https://www.arith2026.org/program.html
+33|2026|session|Session 8: Quantum Algorithms for Elementary Functions|Jean-Michel Muller|https://www.arith2026.org/program.html
+33|2026|session|Keynote Talk (Erin Carson)|Anastasia Volkova|https://www.arith2026.org/program.html
+33|2026|session|Keynote Talk (Jean-Michel Muller)|Peter Tang|https://www.arith2026.org/program.html
+33|2026|session|Demo Session|Anastasia Volkova;Theo Drane|https://www.arith2026.org/program.html
+25|2018|session|Session 1: Multiplication and Fused-Multiply-Add|Vojin Oklobdzija|http://www.ecs.umass.edu/arith-2018/program.html
+25|2018|session|Special Session: Arithmetic for Artificial Intelligence and Machine Learning|Eric Schwarz|http://www.ecs.umass.edu/arith-2018/program.html
+25|2018|session|Session 2: Accelerators for Artificial Intelligence and Machine Learning|Milos Ercegovac|http://www.ecs.umass.edu/arith-2018/program.html
+25|2018|session|Special Session: IEEE Standard 754-2018 and Future Plans|Marius Cornea|http://www.ecs.umass.edu/arith-2018/program.html
+25|2018|session|Session 3: Accurate computation|David Hough|http://www.ecs.umass.edu/arith-2018/program.html
+25|2018|session|Session 4: Floating-point|Stuart Oberman|http://www.ecs.umass.edu/arith-2018/program.html
+25|2018|session|Session 5: Division|Alberto Nannarelli|http://www.ecs.umass.edu/arith-2018/program.html
+25|2018|session|Session 6: Function evaluator and numerical solver|Sylvie Boldo|http://www.ecs.umass.edu/arith-2018/program.html
+25|2018|session|Session 7: Industry track - SIMD operations|Elisardo Antelo|http://www.ecs.umass.edu/arith-2018/program.html
+25|2018|session|Session 8: Modular operations and Cryptography|Martin Langhammer|http://www.ecs.umass.edu/arith-2018/program.html
+24|2017|session|Session 1: Keynote Talk (Nicholas J. Higham)|Nathalie Revol|http://arith24.arithsymposium.org/program.html
+24|2017|session|Session 2: Multiprecision Arithmetic|David Hough|http://arith24.arithsymposium.org/program.html
+24|2017|session|Session 3: Arithmetic Operators|Alberto Nannarelli|http://arith24.arithsymposium.org/program.html
+24|2017|session|Session 4: Invited Talk (Fredrik Johansson)|Jean-Michel Muller|http://arith24.arithsymposium.org/program.html
+24|2017|session|Session 5: Realizing Efficient Matrix Computations (special session)|Martin Langhammer|http://arith24.arithsymposium.org/program.html
+24|2017|session|Session 6: Floating-Point Error Analysis|Elisardo Antelo|http://arith24.arithsymposium.org/program.html
+24|2017|session|Session 7: Hardware for Fast and Reproducible Arithmetic|Eric Schwarz|http://arith24.arithsymposium.org/program.html
+24|2017|session|Session 8: Keynote Talk (Jean-Christophe Rioual)|Milos Ercegovac|http://arith24.arithsymposium.org/program.html
+24|2017|session|Session 9: Arithmetic in FPGAs|Oscar Gustafsson|http://arith24.arithsymposium.org/program.html
+24|2017|session|Session 10: Arithmetic in DSP (special session)|Julio Villalba|http://arith24.arithsymposium.org/program.html
+24|2017|session|Session 11: Cryptography|Naofumi Takagi|http://arith24.arithsymposium.org/program.html
+24|2017|session|Session 12: Miscellaneous Topics in Computer Arithmetic|Martin Kumm|http://arith24.arithsymposium.org/program.html

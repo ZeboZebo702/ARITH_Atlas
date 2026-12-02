@@ -1,0 +1,526 @@
+{
+ "n": 4,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith1978.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/Agrawal78",
+   "title": "On arithmetic inter-relationships and hardware interchangeabiltty of negabinary and binary systems.",
+   "pages": "88-96",
+   "doi": "10.1109/ARITH.1978.6155763",
+   "url": "",
+   "authors": [
+    {
+     "name": "Dharma P. Agrawal",
+     "pid": "a/DharmaPAgrawal"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/AgrawalR78",
+   "title": "On modulo (2n+1) arithmetic logic.",
+   "pages": "104-108",
+   "doi": "10.1109/ARITH.1978.6155764",
+   "url": "",
+   "authors": [
+    {
+     "name": "Dharma P. Agrawal",
+     "pid": "a/DharmaPAgrawal"
+    },
+    {
+     "name": "T. R. N. Rao",
+     "pid": "r/TRNRao"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/AtkinsO78",
+   "title": "A comparison of two approaches to multi-operand binary addition.",
+   "pages": "125-139",
+   "doi": "10.1109/ARITH.1978.6155765",
+   "url": "",
+   "authors": [
+    {
+     "name": "Daniel E. Atkins",
+     "pid": "29/5357"
+    },
+    {
+     "name": "Shauchi Ong",
+     "pid": "96/1862"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ChowR78",
+   "title": "Logical design of a redundant binary adder.",
+   "pages": "109-115",
+   "doi": "10.1109/ARITH.1978.6155767",
+   "url": "",
+   "authors": [
+    {
+     "name": "Catherine Y. Chow",
+     "pid": "66/10964"
+    },
+    {
+     "name": "James E. Robertson",
+     "pid": "62/5304"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Cohen78",
+   "title": "Mathematical approach to iterative computation networks.",
+   "pages": "226-238",
+   "doi": "10.1109/ARITH.1978.6155768",
+   "url": "",
+   "authors": [
+    {
+     "name": "Danny Cohen",
+     "pid": "96/581"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Dadda78",
+   "title": "Multiple addition of binary serial numbers.",
+   "pages": "140-148",
+   "doi": "10.1109/ARITH.1978.6155772",
+   "url": "",
+   "authors": [
+    {
+     "name": "Luigi Dadda",
+     "pid": "15/6862"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Ercegovac78",
+   "title": "An on-line square rooting algorithm.",
+   "pages": "183-189",
+   "doi": "10.1109/ARITH.1978.6155773",
+   "url": "",
+   "authors": [
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ErcegovacT78",
+   "title": "An arithmetic module for efficient evaluation of functions.",
+   "pages": "190-199",
+   "doi": "10.1109/ARITH.1978.6155774",
+   "url": "",
+   "authors": [
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    },
+    {
+     "name": "Melvin M. Takata",
+     "pid": "98/10963"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Frankowski78",
+   "title": "A realistic model for error estimates in the evaluation of elementary functions.",
+   "pages": "70-74",
+   "doi": "10.1109/ARITH.1978.6155776",
+   "url": "",
+   "authors": [
+    {
+     "name": "Krzysztof S. Frankowski",
+     "pid": "83/10964"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GajskiR78",
+   "title": "Design of arithmetic elements for Burroughs Scientific Processor.",
+   "pages": "245-256",
+   "doi": "10.1109/ARITH.1978.6155777",
+   "url": "",
+   "authors": [
+    {
+     "name": "Daniel D. Gajski",
+     "pid": "g/DanielDGajski"
+    },
+    {
+     "name": "Louis P. Rubinfield",
+     "pid": "41/1052"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GarciaGH78",
+   "title": "An approximate and empirical study of the distribution of adder inputs and maximum carry length propagation.",
+   "pages": "97-103",
+   "doi": "10.1109/ARITH.1978.6155778",
+   "url": "",
+   "authors": [
+    {
+     "name": "Oscar N. Garcia",
+     "pid": "77/6007"
+    },
+    {
+     "name": "Harvey Glass",
+     "pid": "11/3566"
+    },
+    {
+     "name": "Stanley C. Haimes",
+     "pid": "77/10961"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HorspoolH78",
+   "title": "Exact arithmetic using a variable-length P-ADIC representation.",
+   "pages": "10-14",
+   "doi": "10.1109/ARITH.1978.6155779",
+   "url": "",
+   "authors": [
+    {
+     "name": "R. Nigel Horspool",
+     "pid": "h/RNigelHorspool"
+    },
+    {
+     "name": "Eric C. R. Hehner",
+     "pid": "h/EricCRHehner"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Hull78",
+   "title": "Desirable floating-point arithmetic and elementary functions for numerical computation.",
+   "pages": "63-69",
+   "doi": "10.1109/ARITH.1978.6155780",
+   "url": "",
+   "authors": [
+    {
+     "name": "Thomas E. Hull",
+     "pid": "77/815"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HwangC78",
+   "title": "An interleaved rational/radix arithmetic system for high-precision computations.",
+   "pages": "15-24",
+   "doi": "10.1109/ARITH.1978.6155781",
+   "url": "",
+   "authors": [
+    {
+     "name": "Kai Hwang 0001",
+     "pid": "85/276-1"
+    },
+    {
+     "name": "T. P. Chang",
+     "pid": "27/10961"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/JullienM78",
+   "title": "Application of the residue number system to computer processing of digital signals.",
+   "pages": "220-225",
+   "doi": "10.1109/ARITH.1978.6155782",
+   "url": "",
+   "authors": [
+    {
+     "name": "Graham A. Jullien",
+     "pid": "33/6775"
+    },
+    {
+     "name": "William C. Miller",
+     "pid": "56/3601"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KorenM78",
+   "title": "A unified approach to a class of number systems.",
+   "pages": "25-28",
+   "doi": "10.1109/ARITH.1978.6155783",
+   "url": "",
+   "authors": [
+    {
+     "name": "Israel Koren",
+     "pid": "26/6860"
+    },
+    {
+     "name": "Yoram Maliniak",
+     "pid": "06/2226"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KornerupM78",
+   "title": "A feasibility analysis of fixed-slash rational arithmetic.",
+   "pages": "39-47",
+   "doi": "10.1109/ARITH.1978.6155784",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter Kornerup",
+     "pid": "03/5202"
+    },
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KriphnamurthyV78",
+   "title": "Multivariable polynomial processing - Applications to interpolation.",
+   "pages": "81-87",
+   "doi": "10.1109/ARITH.1978.6155785",
+   "url": "",
+   "authors": [
+    {
+     "name": "E. V. Kriphnamurthy",
+     "pid": "64/10966"
+    },
+    {
+     "name": "H. Venkateswaran",
+     "pid": "52/5407"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Liddiard78",
+   "title": "Required scientific floating point arithmetic.",
+   "pages": "56-62",
+   "doi": "10.1109/ARITH.1978.6155786",
+   "url": "",
+   "authors": [
+    {
+     "name": "Lawrence A. Liddiard",
+     "pid": "37/10963"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LillevikF78",
+   "title": "Computational design alternatives with microprocessor-based systems.",
+   "pages": "267-273",
+   "doi": "10.1109/ARITH.1978.6155787",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sigurd L. Lillevik",
+     "pid": "41/1654"
+    },
+    {
+     "name": "P. David Fisher",
+     "pid": "11/3714"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Lim78",
+   "title": "High-speed multiplication and multiple summand addition.",
+   "pages": "149-153",
+   "doi": "10.1109/ARITH.1978.6155788",
+   "url": "",
+   "authors": [
+    {
+     "name": "Raymond S. Lim",
+     "pid": "73/10962"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Matula78",
+   "title": "Basic digit sets for radix representation of the integers.",
+   "pages": "1-9",
+   "doi": "10.1109/ARITH.1978.6155789",
+   "url": "",
+   "authors": [
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MatulaK78",
+   "title": "A feasibility analysis of binary fixed-slash and floating-slash number systems.",
+   "pages": "29-38",
+   "doi": "10.1109/ARITH.1978.6155752",
+   "url": "",
+   "authors": [
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    },
+    {
+     "name": "Peter Kornerup",
+     "pid": "03/5202"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ReuterJAS78",
+   "title": "Some experiments using interval arithmetic.",
+   "pages": "75-80",
+   "doi": "10.1109/ARITH.1978.6155754",
+   "url": "",
+   "authors": [
+    {
+     "name": "Eric K. Reuter",
+     "pid": "05/10961"
+    },
+    {
+     "name": "John P. Jeter",
+     "pid": "30/10965"
+    },
+    {
+     "name": "J. Wayne Anderson",
+     "pid": "65/6507"
+    },
+    {
+     "name": "Bruce D. Shriver",
+     "pid": "30/1206"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SchreiberS78",
+   "title": "Two methods for fast integer binary-BCD conversion.",
+   "pages": "200-207",
+   "doi": "10.1109/ARITH.1978.6155755",
+   "url": "",
+   "authors": [
+    {
+     "name": "Fabio Alberto Schreiber",
+     "pid": "s/FASchreiber"
+    },
+    {
+     "name": "Renato Stefanelli",
+     "pid": "12/3058"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SlekysA78",
+   "title": "A modified bi-imaginary number system.",
+   "pages": "48-55",
+   "doi": "10.1109/ARITH.1978.6155756",
+   "url": "",
+   "authors": [
+    {
+     "name": "Arunas G. Slekys",
+     "pid": "69/10964"
+    },
+    {
+     "name": "Algirdas Avizienis",
+     "pid": "74/5913"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Svoboda78",
+   "title": "Arithmetic circuit fault detection by modular encoding.",
+   "pages": "208-219",
+   "doi": "10.1109/ARITH.1978.6155757",
+   "url": "",
+   "authors": [
+    {
+     "name": "Antonín Svoboda",
+     "pid": "36/284"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Swartzlander78",
+   "title": "Merged arithmetic for signal processing.",
+   "pages": "239-244",
+   "doi": "10.1109/ARITH.1978.6155758",
+   "url": "",
+   "authors": [
+    {
+     "name": "Earl E. Swartzlander Jr.",
+     "pid": "35/4911"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Tan78",
+   "title": "The theory and implementations of high-radix division.",
+   "pages": "154-163",
+   "doi": "10.1109/ARITH.1978.6155753",
+   "url": "",
+   "authors": [
+    {
+     "name": "Kwang G. Tan",
+     "pid": "33/10965"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/TrivediR78",
+   "title": "Higher radix on-line division.",
+   "pages": "164-174",
+   "doi": "10.1109/ARITH.1978.6155759",
+   "url": "",
+   "authors": [
+    {
+     "name": "Kishor S. Trivedi",
+     "pid": "t/KishorSTrivedi"
+    },
+    {
+     "name": "Joseph G. Rusnak",
+     "pid": "32/10962"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Waser78",
+   "title": "Survey of arithmetic integrated circuits.",
+   "pages": "257-266",
+   "doi": "10.1109/ARITH.1978.6155760",
+   "url": "",
+   "authors": [
+    {
+     "name": "Shlomo Waser",
+     "pid": "47/10965"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Weinberger78",
+   "title": "Parallel adders using standard plas.",
+   "pages": "116-124",
+   "doi": "10.1109/ARITH.1978.6155761",
+   "url": "",
+   "authors": [
+    {
+     "name": "Arnold Weinberger",
+     "pid": "47/634"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/WrathallC78",
+   "title": "Convergence guarantee and improvements for a fast hardware exponential and logarithm evaluation scheme.",
+   "pages": "175-182",
+   "doi": "10.1109/ARITH.1978.6155762",
+   "url": "",
+   "authors": [
+    {
+     "name": "Celia Wrathall",
+     "pid": "71/5303"
+    },
+    {
+     "name": "Tien Chi Chen",
+     "pid": "45/6235"
+    }
+   ]
+  }
+ ]
+}

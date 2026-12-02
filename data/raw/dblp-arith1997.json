@@ -1,0 +1,611 @@
+{
+ "n": 13,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith1997.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/AokiAH97",
+   "title": "Real/Complex Reconfigurable Arithmetic Using Redundant Complex Number Systems.",
+   "pages": "200-207",
+   "doi": "10.1109/ARITH.1997.614896",
+   "url": "",
+   "authors": [
+    {
+     "name": "Takafumi Aoki",
+     "pid": "66/2859"
+    },
+    {
+     "name": "Hiroaki Amada",
+     "pid": "92/4472"
+    },
+    {
+     "name": "Tatsuo Higuchi 0001",
+     "pid": "46/3686-1"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ArnoldBCW97",
+   "title": "Arithmetic Co-transformations in the Real and Complex Logarithmic Number Systems.",
+   "pages": "190-199",
+   "doi": "10.1109/ARITH.1997.614895",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mark G. Arnold",
+     "pid": "56/1934"
+    },
+    {
+     "name": "Thomas A. Bailey",
+     "pid": "55/1528"
+    },
+    {
+     "name": "John R. Cowles",
+     "pid": "76/2875"
+    },
+    {
+     "name": "Mark D. Winkel",
+     "pid": "38/4540"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BajardDK97",
+   "title": "An IWS Montgomery Modular Multiplication Algorithm.",
+   "pages": "234-239",
+   "doi": "10.1109/ARITH.1997.614900",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean-Claude Bajard",
+     "pid": "71/570"
+    },
+    {
+     "name": "Laurent-Stéphane Didier",
+     "pid": "76/6321"
+    },
+    {
+     "name": "Peter Kornerup",
+     "pid": "03/5202"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Beaumont-SmithB97",
+   "title": "A GaAs 32-bit Adder.",
+   "pages": "10-17",
+   "doi": "10.1109/ARITH.1997.614874",
+   "url": "",
+   "authors": [
+    {
+     "name": "Andrew Beaumont-Smith",
+     "pid": "26/2327"
+    },
+    {
+     "name": "Neil Burgess",
+     "pid": "54/4203"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Burgess97",
+   "title": "Scaled and Unscaled Residue Number System to Binary Conversion Techniques using the Core Function.",
+   "pages": "250-",
+   "doi": "10.1109/ARITH.1997.614902",
+   "url": "",
+   "authors": [
+    {
+     "name": "Neil Burgess",
+     "pid": "54/4203"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CallawayS97",
+   "title": "Power-Delay Characteristics of CMOS Multipliers.",
+   "pages": "26-",
+   "doi": "10.1109/ARITH.1997.614876",
+   "url": "",
+   "authors": [
+    {
+     "name": "Thomas K. Callaway",
+     "pid": "08/1250"
+    },
+    {
+     "name": "Earl E. Swartzlander Jr.",
+     "pid": "35/4911"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CaoW97",
+   "title": "High-Performance Hardware for Function Generation.",
+   "pages": "184-",
+   "doi": "10.1109/ARITH.1997.614894",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jun Cao",
+     "pid": "06/3313"
+    },
+    {
+     "name": "Belle W. Y. Wei",
+     "pid": "12/1750"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CenaMCS97",
+   "title": "A Q-Coder Algorithm with Carry Free Addition.",
+   "pages": "282-",
+   "doi": "10.1109/ARITH.1997.614906",
+   "url": "",
+   "authors": [
+    {
+     "name": "Gianluca Cena",
+     "pid": "99/2235"
+    },
+    {
+     "name": "Paolo Montuschi",
+     "pid": "68/2893"
+    },
+    {
+     "name": "Luigi Ciminiera",
+     "pid": "40/5391"
+    },
+    {
+     "name": "Andrea Sanna",
+     "pid": "07/5983"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DimitrovJM97",
+   "title": "Theory and applications for a double-base number system.",
+   "pages": "44-",
+   "doi": "10.1109/ARITH.1997.614878",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vassil S. Dimitrov",
+     "pid": "02/6940"
+    },
+    {
+     "name": "Graham A. Jullien",
+     "pid": "33/6775"
+    },
+    {
+     "name": "William C. Miller",
+     "pid": "56/3601"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DimitrovJM97a",
+   "title": "Algorithms for Multi-Exponentiation Based on Complex Arithmetic.",
+   "pages": "208-",
+   "doi": "10.1109/ARITH.1997.614897",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vassil S. Dimitrov",
+     "pid": "02/6940"
+    },
+    {
+     "name": "Graham A. Jullien",
+     "pid": "33/6775"
+    },
+    {
+     "name": "William C. Miller",
+     "pid": "56/3601"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/EvenP97",
+   "title": "On the Design of IEEE Compliant Floating Point Units.",
+   "pages": "54-63",
+   "doi": "10.1109/ARITH.1997.614879",
+   "url": "",
+   "authors": [
+    {
+     "name": "Guy Even",
+     "pid": "45/1790"
+    },
+    {
+     "name": "Wolfgang J. Paul",
+     "pid": "15/1572"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Frougny97",
+   "title": "On-the-Fly Algorithms and Sequential Machines.",
+   "pages": "260-265",
+   "doi": "10.1109/ARITH.1997.614903",
+   "url": "",
+   "authors": [
+    {
+     "name": "Christiane Frougny",
+     "pid": "27/7026"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HarrisOH97",
+   "title": "SRT Division Architectures and Implementations.",
+   "pages": "18-25",
+   "doi": "10.1109/ARITH.1997.614875",
+   "url": "",
+   "authors": [
+    {
+     "name": "David L. Harris",
+     "pid": "81/60"
+    },
+    {
+     "name": "Stuart F. Oberman",
+     "pid": "23/4674"
+    },
+    {
+     "name": "Mark Horowitz",
+     "pid": "h/MarkHorowitz"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HekstraD97",
+   "title": "Fast Rotations: Low-cost Arithmetic Methods for Orthonormal Rotation.",
+   "pages": "116-125",
+   "doi": "10.1109/ARITH.1997.614886",
+   "url": "",
+   "authors": [
+    {
+     "name": "Gerben J. Hekstra",
+     "pid": "85/2616"
+    },
+    {
+     "name": "Ed F. Deprettere",
+     "pid": "89/6154"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HiasatA97",
+   "title": "Design and Implementation of An RNS Division Algorithmm.",
+   "pages": "240-249",
+   "doi": "10.1109/ARITH.1997.614901",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ahmad A. Hiasat",
+     "pid": "90/2216"
+    },
+    {
+     "name": "Hoda S. Abdel-Aty-Zohdy",
+     "pid": "82/379"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KocA97",
+   "title": "Fast Software Exponentiation in GF(2k).",
+   "pages": "225-",
+   "doi": "10.1109/ARITH.1997.614899",
+   "url": "",
+   "authors": [
+    {
+     "name": "Çetin Kaya Koç",
+     "pid": "01/4208"
+    },
+    {
+     "name": "Tolga Acar",
+     "pid": "43/5044"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Kramer97",
+   "title": "A Priori Worst-Case Error Bounds for Floating-Point Computations.",
+   "pages": "64-",
+   "doi": "10.1109/ARITH.1997.614880",
+   "url": "",
+   "authors": [
+    {
+     "name": "Walter Krämer",
+     "pid": "41/1169"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LangA97",
+   "title": "CORDIC Vectoring with Arbitrary Target Value.",
+   "pages": "108-115",
+   "doi": "10.1109/ARITH.1997.614885",
+   "url": "",
+   "authors": [
+    {
+     "name": "Tomás Lang",
+     "pid": "55/6764"
+    },
+    {
+     "name": "Elisardo Antelo",
+     "pid": "48/2572"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LefevreTM97",
+   "title": "Towards Correctly Rounded Transcendentals.",
+   "pages": "132-",
+   "doi": "10.1109/ARITH.1997.614888",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vincent Lefèvre",
+     "pid": "47/3864"
+    },
+    {
+     "name": "Arnaud Tisserand",
+     "pid": "22/3864"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LutzJ97",
+   "title": "The Half-Adder Form and Early Branch Condition Resolution.",
+   "pages": "266-273",
+   "doi": "10.1109/ARITH.1997.614904",
+   "url": "",
+   "authors": [
+    {
+     "name": "David Raymond Lutz",
+     "pid": "63/5918"
+    },
+    {
+     "name": "Doddaballapur Narasimha-Murthy Jayasimha",
+     "pid": "80/2392"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MatulaN97",
+   "title": "Pipelined Packet-Forwarding Floating Point: I. Foundations and a Rounder.",
+   "pages": "140-147",
+   "doi": "10.1109/ARITH.1997.614889",
+   "url": "",
+   "authors": [
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    },
+    {
+     "name": "Asger Munk Nielsen",
+     "pid": "58/784"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/NielsenK97",
+   "title": "On Radix Representation of Rings.",
+   "pages": "34-43",
+   "doi": "10.1109/ARITH.1997.614877",
+   "url": "",
+   "authors": [
+    {
+     "name": "Asger Munk Nielsen",
+     "pid": "58/784"
+    },
+    {
+     "name": "Peter Kornerup",
+     "pid": "03/5202"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/NielsenMLE97",
+   "title": "Pipelined Packet-Forwarding Floating Point: II. An Adder.",
+   "pages": "148-155",
+   "doi": "10.1109/ARITH.1997.614890",
+   "url": "",
+   "authors": [
+    {
+     "name": "Asger Munk Nielsen",
+     "pid": "58/784"
+    },
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    },
+    {
+     "name": "Chung Nan Lyu",
+     "pid": "44/2789"
+    },
+    {
+     "name": "Guy Even",
+     "pid": "45/1790"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ObermanAF97",
+   "title": "The SNAP Project: Design of Floating Point Arithmetic Unit.",
+   "pages": "156-",
+   "doi": "10.1109/ARITH.1997.614891",
+   "url": "",
+   "authors": [
+    {
+     "name": "Stuart F. Oberman",
+     "pid": "23/4674"
+    },
+    {
+     "name": "Hesham A. Al-Twaijry",
+     "pid": "43/5927"
+    },
+    {
+     "name": "Michael J. Flynn",
+     "pid": "f/MichaelJFlynn"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Priest97",
+   "title": "Fast Table-Driven Algorithms for Interval Elementary Functions.",
+   "pages": "168-174",
+   "doi": "10.1109/ARITH.1997.614892",
+   "url": "",
+   "authors": [
+    {
+     "name": "Douglas M. Priest",
+     "pid": "59/1149"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/RiceH97",
+   "title": "Multiprecision Division on an 8-bit Processor.",
+   "pages": "74-81",
+   "doi": "10.1109/ARITH.1997.614881",
+   "url": "",
+   "authors": [
+    {
+     "name": "Eric Rice",
+     "pid": "32/3768"
+    },
+    {
+     "name": "Richard Hughey",
+     "pid": "44/6970"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SarmaM97",
+   "title": "Faithful Interpolation in Reciprocal Tables.",
+   "pages": "82-91",
+   "doi": "10.1109/ARITH.1997.614882",
+   "url": "",
+   "authors": [
+    {
+     "name": "Debjit Das Sarma",
+     "pid": "94/955"
+    },
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SchulteS97",
+   "title": "Symmetric Bipartite Tables for Accurate Function Approximation.",
+   "pages": "175-183",
+   "doi": "10.1109/ARITH.1997.614893",
+   "url": "",
+   "authors": [
+    {
+     "name": "Michael J. Schulte",
+     "pid": "s/MichaelJSchulte"
+    },
+    {
+     "name": "James E. Stine",
+     "pid": "23/1649"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SchwarzAS97",
+   "title": "A Radix-8 CMOS S/390 Multiplier.",
+   "pages": "2-9",
+   "doi": "10.1109/ARITH.1997.614873",
+   "url": "",
+   "authors": [
+    {
+     "name": "Eric M. Schwarz",
+     "pid": "34/1836"
+    },
+    {
+     "name": "Robert M. Averill III",
+     "pid": "53/2630"
+    },
+    {
+     "name": "Leon J. Sigal",
+     "pid": "78/10"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Stan97",
+   "title": "Synchronous Up/Down Counter with Clock Period Independent of Counter Size.",
+   "pages": "274-281",
+   "doi": "10.1109/ARITH.1997.614905",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mircea R. Stan",
+     "pid": "s/MirceaRStan"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/StellingO97",
+   "title": "Implementing Multiply-Accumulate Operation in Multiplication Time.",
+   "pages": "99-",
+   "doi": "10.1109/ARITH.1997.614884",
+   "url": "",
+   "authors": [
+    {
+     "name": "Paul F. Stelling",
+     "pid": "02/3183"
+    },
+    {
+     "name": "Vojin G. Oklobdzija",
+     "pid": "22/1080"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Takagi97",
+   "title": "Generating a Power of an Operand by a Table Look-up and a Multiplication.",
+   "pages": "126-131",
+   "doi": "10.1109/ARITH.1997.614887",
+   "url": "",
+   "authors": [
+    {
+     "name": "Naofumi Takagi",
+     "pid": "47/3300"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Turner97",
+   "title": "Fraction-Free RNS Algorithms for Solving Linear Systems.",
+   "pages": "218-217",
+   "doi": "10.1109/ARITH.1997.614898",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter R. Turner",
+     "pid": "45/5361"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Walter97",
+   "title": "Exponentiation using Division Chains.",
+   "pages": "92-97",
+   "doi": "10.1109/ARITH.1997.614883",
+   "url": "",
+   "authors": [
+    {
+     "name": "Colin D. Walter",
+     "pid": "39/4541"
+    }
+   ]
+  }
+ ]
+}

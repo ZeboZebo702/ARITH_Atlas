@@ -1,0 +1,22 @@
+# Settings of this conference atlas (the shared page and the shared exchange format read them).
+id: arith
+short: ARITH
+name: IEEE Symposium on Computer Arithmetic
+edition_word: symposium
+repo: https://github.com/ZeboZebo702/ARITH_Atlas
+site: https://zebozebo702.github.io/ARITH_Atlas/
+intro: >-
+  Every circle is a person who published a paper at the IEEE Symposium on Computer Arithmetic (ARITH),
+  gave a talk there or chaired a session, from the first symposium in 1969 to today. A line joins two
+  people who wrote a paper together; a thicker line means more joint papers. A group is a set of people
+  linked by chains of co-authors. Click a circle to see the person's ARITH papers and co-authors.
+gaps: >-
+  The papers come from the dblp tables of contents of all 33 symposia, checked against Crossref.
+  People are told apart by their dblp person id; look-alike names were checked by hand (see data/people.yaml).
+  Talks outside the proceedings (keynotes, invited and journal talks, panels, demos) and session chairs are
+  known only from the programmes of 2017, 2018 and 2021-2026.
+talks_note: >-
+  Besides the papers of the proceedings, the programmes since 2017 have keynotes, invited talks, talks about
+  journal papers, panels and demos, and they name the chair of every session. They are shown with a label and
+  counted apart; turn them off with the box “talks, panels and session chairs”. A dashed line means a joint
+  talk, not a joint paper.

@@ -1,0 +1,580 @@
+{
+ "n": 21,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith2013.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/Bailey13",
+   "title": "High-precision computation: Applications and challenges [Keynote I].",
+   "pages": "3",
+   "doi": "10.1109/ARITH.2013.39",
+   "url": "",
+   "authors": [
+    {
+     "name": "David H. Bailey",
+     "pid": "74/2925"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BajardEG13",
+   "title": "Fault Detection in RNS Montgomery Modular Multiplication.",
+   "pages": "119-126",
+   "doi": "10.1109/ARITH.2013.31",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean-Claude Bajard",
+     "pid": "71/570"
+    },
+    {
+     "name": "Julien Eynard",
+     "pid": "08/7277"
+    },
+    {
+     "name": "Filippo Gandino",
+     "pid": "74/374"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Boldo13",
+   "title": "How to Compute the Area of a Triangle: A Formal Revisit.",
+   "pages": "91-98",
+   "doi": "10.1109/ARITH.2013.29",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sylvie Boldo",
+     "pid": "91/6208"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BoldoJLM13",
+   "title": "A Formally-Verified C Compiler Supporting Floating-Point Arithmetic.",
+   "pages": "107-115",
+   "doi": "10.1109/ARITH.2013.30",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sylvie Boldo",
+     "pid": "91/6208"
+    },
+    {
+     "name": "Jacques-Henri Jourdan",
+     "pid": "80/11109"
+    },
+    {
+     "name": "Xavier Leroy",
+     "pid": "03/352"
+    },
+    {
+     "name": "Guillaume Melquiond",
+     "pid": "20/5309"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BrisebarreMML13",
+   "title": "Comparison between Binary64 and Decimal64 Floating-Point Numbers.",
+   "pages": "145-152",
+   "doi": "10.1109/ARITH.2013.23",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nicolas Brisebarre",
+     "pid": "71/5350"
+    },
+    {
+     "name": "Marc Mezzarobba",
+     "pid": "60/948"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    },
+    {
+     "name": "Christoph Quirin Lauter",
+     "pid": "16/4680"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ChabrierT13",
+   "title": "On-the-Fly Multi-base Recoding for ECC Scalar Multiplication without Pre-computations.",
+   "pages": "219-228",
+   "doi": "10.1109/ARITH.2013.17",
+   "url": "",
+   "authors": [
+    {
+     "name": "Thomas Chabrier",
+     "pid": "131/5118"
+    },
+    {
+     "name": "Arnaud Tisserand",
+     "pid": "22/3864"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ChevillardM13",
+   "title": "Multiple-Precision Evaluation of the Airy Ai Function with Reduced Cancellation.",
+   "pages": "175-182",
+   "doi": "10.1109/ARITH.2013.33",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sylvain Chevillard",
+     "pid": "02/6661"
+    },
+    {
+     "name": "Marc Mezzarobba",
+     "pid": "60/948"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Cornea13",
+   "title": "Precision, Accuracy, and Rounding Error Propagation in Exascale Computing.",
+   "pages": "231-234",
+   "doi": "10.1109/ARITH.2013.42",
+   "url": "",
+   "authors": [
+    {
+     "name": "Marius Cornea",
+     "pid": "61/6723"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DemmelN13",
+   "title": "Fast Reproducible Floating-Point Summation.",
+   "pages": "163-172",
+   "doi": "10.1109/ARITH.2013.9",
+   "url": "",
+   "authors": [
+    {
+     "name": "James Demmel",
+     "pid": "d/JDemmel"
+    },
+    {
+     "name": "Hong Diep Nguyen",
+     "pid": "75/9033"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DemmelN13a",
+   "title": "Numerical Reproducibility and Accuracy at ExaScale.",
+   "pages": "235-237",
+   "doi": "10.1109/ARITH.2013.43",
+   "url": "",
+   "authors": [
+    {
+     "name": "James Demmel",
+     "pid": "d/JDemmel"
+    },
+    {
+     "name": "Hong Diep Nguyen",
+     "pid": "75/9033"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DetreyGV13",
+   "title": "Relation Collection for the Function Field Sieve.",
+   "pages": "201-210",
+   "doi": "10.1109/ARITH.2013.28",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jérémie Detrey",
+     "pid": "73/2340"
+    },
+    {
+     "name": "Pierrick Gaudry",
+     "pid": "94/2869"
+    },
+    {
+     "name": "Marion Videau",
+     "pid": "44/1487"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DimitrovJ13",
+   "title": "Another Look at Inversions over Binary Fields.",
+   "pages": "211-218",
+   "doi": "10.1109/ARITH.2013.25",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vassil S. Dimitrov",
+     "pid": "02/6940"
+    },
+    {
+     "name": "Kimmo Järvinen 0001",
+     "pid": "93/54"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Edmunds13",
+   "title": "The Antikythera Mechanism and the early history of mechanical computing.",
+   "pages": "79",
+   "doi": "10.1109/ARITH.2013.40",
+   "url": "",
+   "authors": [
+    {
+     "name": "M. G. Edmunds",
+     "pid": "131/5099"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/EngelsKPYM13",
+   "title": "A Non-Linear/Linear Instruction Set Extension for Lightweight Ciphers.",
+   "pages": "67-75",
+   "doi": "10.1109/ARITH.2013.36",
+   "url": "",
+   "authors": [
+    {
+     "name": "Susanne Engels",
+     "pid": "131/5139"
+    },
+    {
+     "name": "Elif Bilge Kavun",
+     "pid": "00/8569"
+    },
+    {
+     "name": "Christof Paar",
+     "pid": "p/ChristofPaar"
+    },
+    {
+     "name": "Tolga Yalçin",
+     "pid": "07/8571"
+    },
+    {
+     "name": "Hristina Mihajloska",
+     "pid": "131/5134"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GalalSBPVH13",
+   "title": "FPU Generator for Design Space Exploration.",
+   "pages": "25-34",
+   "doi": "10.1109/ARITH.2013.27",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sameh Galal",
+     "pid": "93/5975"
+    },
+    {
+     "name": "Ofer Shacham",
+     "pid": "48/5791"
+    },
+    {
+     "name": "John S. Brunhaver",
+     "pid": "08/11470"
+    },
+    {
+     "name": "Jing Pu",
+     "pid": "131/5127"
+    },
+    {
+     "name": "Artem Vassiliev",
+     "pid": "44/3174"
+    },
+    {
+     "name": "Mark Horowitz",
+     "pid": "h/MarkHorowitz"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GiorgiII13",
+   "title": "Parallel Modular Multiplication on Multi-core Processors.",
+   "pages": "135-142",
+   "doi": "10.1109/ARITH.2013.20",
+   "url": "",
+   "authors": [
+    {
+     "name": "Pascal Giorgi",
+     "pid": "30/1961"
+    },
+    {
+     "name": "Laurent Imbert",
+     "pid": "57/4865"
+    },
+    {
+     "name": "Thomas Izard",
+     "pid": "49/9955"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/JeannerodLM13",
+   "title": "On the Componentwise Accuracy of Complex Floating-Point Division with an FMA.",
+   "pages": "83-90",
+   "doi": "10.1109/ARITH.2013.8",
+   "url": "",
+   "authors": [
+    {
+     "name": "Claude-Pierre Jeannerod",
+     "pid": "39/4442"
+    },
+    {
+     "name": "Nicolas Louvet",
+     "pid": "82/5196"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/JiangGB13",
+   "title": "Accurate and Fast Evaluation of Elementary Symmetric Functions.",
+   "pages": "183-190",
+   "doi": "10.1109/ARITH.2013.18",
+   "url": "",
+   "authors": [
+    {
+     "name": "Hao Jiang 0001",
+     "pid": "38/6049-1"
+    },
+    {
+     "name": "Stef Graillat",
+     "pid": "06/4155"
+    },
+    {
+     "name": "Roberto Barrio",
+     "pid": "65/6902"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KadricGD13",
+   "title": "Accurate Parallel Floating-Point Accumulation.",
+   "pages": "153-162",
+   "doi": "10.1109/ARITH.2013.19",
+   "url": "",
+   "authors": [
+    {
+     "name": "Edin Kadric",
+     "pid": "123/8887"
+    },
+    {
+     "name": "Paul Gurniak",
+     "pid": "131/5104"
+    },
+    {
+     "name": "André DeHon",
+     "pid": "d/ADeHon"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KurkaD13",
+   "title": "The Unary Arithmetical Algorithm in Bimodular Number Systems.",
+   "pages": "127-134",
+   "doi": "10.1109/ARITH.2013.10",
+   "url": "",
+   "authors": [
+    {
+     "name": "Petr Kurka",
+     "pid": "72/4846"
+    },
+    {
+     "name": "Martin Delacourt",
+     "pid": "77/1499"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Lefevre13",
+   "title": "SIPE: Small Integer Plus Exponent.",
+   "pages": "99-106",
+   "doi": "10.1109/ARITH.2013.22",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vincent Lefèvre",
+     "pid": "47/3864"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/PedramGG13",
+   "title": "Floating Point Architecture Extensions for Optimized Matrix Factorization.",
+   "pages": "49-58",
+   "doi": "10.1109/ARITH.2013.21",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ardavan Pedram",
+     "pid": "68/8120"
+    },
+    {
+     "name": "Andreas Gerstlauer",
+     "pid": "96/2951"
+    },
+    {
+     "name": "Robert A. van de Geijn",
+     "pid": "g/RobertAvandeGeijn"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/RupleyKQGPSDBB13",
+   "title": "The Floating-Point Unit of the Jaguar x86 Core.",
+   "pages": "7-16",
+   "doi": "10.1109/ARITH.2013.24",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jeff Rupley",
+     "pid": "14/46"
+    },
+    {
+     "name": "John King",
+     "pid": "65/3008"
+    },
+    {
+     "name": "Eric Quinnell",
+     "pid": "73/1651"
+    },
+    {
+     "name": "Frank Galloway",
+     "pid": "131/5137"
+    },
+    {
+     "name": "Ken Patton",
+     "pid": "131/5122"
+    },
+    {
+     "name": "Peter-Michael Seidel",
+     "pid": "s/PMSeidel"
+    },
+    {
+     "name": "James Dinh",
+     "pid": "131/5125"
+    },
+    {
+     "name": "Hai Bui",
+     "pid": "131/5119"
+    },
+    {
+     "name": "Anasua Bhowmik",
+     "pid": "24/3488"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SohnS13",
+   "title": "Improved Architectures for a Floating-Point Fused Dot Product Unit.",
+   "pages": "41-48",
+   "doi": "10.1109/ARITH.2013.26",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jongwook Sohn",
+     "pid": "119/7150"
+    },
+    {
+     "name": "Earl E. Swartzlander Jr.",
+     "pid": "35/4911"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SrinivasanBRBJMKE13",
+   "title": "Split-Path Fused Floating Point Multiply Accumulate (FPMAC).",
+   "pages": "17-24",
+   "doi": "10.1109/ARITH.2013.32",
+   "url": "",
+   "authors": [
+    {
+     "name": "Suresh Srinivasan",
+     "pid": "68/6024"
+    },
+    {
+     "name": "Ketan Bhudiya",
+     "pid": "131/5102"
+    },
+    {
+     "name": "Rajaraman Ramanarayanan",
+     "pid": "16/6431"
+    },
+    {
+     "name": "P. Sahit Babu",
+     "pid": "131/5101"
+    },
+    {
+     "name": "Tiju Jacob",
+     "pid": "25/10274"
+    },
+    {
+     "name": "Sanu Mathew",
+     "pid": "15/5597"
+    },
+    {
+     "name": "Ram Krishnamurthy 0001",
+     "pid": "19/6426-1"
+    },
+    {
+     "name": "Vasantha Erraguntla",
+     "pid": "00/2138"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SullivanS13",
+   "title": "Truncated Logarithmic Approximation.",
+   "pages": "191-198",
+   "doi": "10.1109/ARITH.2013.34",
+   "url": "",
+   "authors": [
+    {
+     "name": "Michael B. Sullivan 0001",
+     "pid": "82/9635"
+    },
+    {
+     "name": "Earl E. Swartzlander Jr.",
+     "pid": "35/4911"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/YuceUGD13",
+   "title": "A Fast Circuit Topology for Finding the Maximum of N k-bit Numbers.",
+   "pages": "59-66",
+   "doi": "10.1109/ARITH.2013.35",
+   "url": "",
+   "authors": [
+    {
+     "name": "Bilgiday Yuce",
+     "pid": "131/5132"
+    },
+    {
+     "name": "H. Fatih Ugurdag",
+     "pid": "22/2851"
+    },
+    {
+     "name": "Sezer Gören 0001",
+     "pid": "30/3531"
+    },
+    {
+     "name": "Günhan Dündar",
+     "pid": "07/2766"
+    }
+   ]
+  }
+ ]
+}

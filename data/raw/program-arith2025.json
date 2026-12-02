@@ -1,0 +1,148 @@
+{
+ "n": 32,
+ "source": "programme",
+ "url": "https://arith2025.org/program.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "note": "Talks of the printed programme that are not papers of the proceedings, and the chairs of its sessions.",
+ "papers": [
+  {
+   "title": "Arithmetic questions in Fully Homomorphic Encryption",
+   "kind": "keynote",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2025.org/program.html",
+   "authors": [
+    {
+     "name": "Anamaria Costache",
+     "pid": "",
+     "matched": "new person (name only)"
+    }
+   ]
+  },
+  {
+   "title": "Application-Specific Arithmetic",
+   "kind": "keynote",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2025.org/program.html",
+   "authors": [
+    {
+     "name": "Florent de Dinechin",
+     "pid": "74/1204",
+     "matched": "same full name"
+    },
+    {
+     "name": "Martin Kumm",
+     "pid": "47/1055",
+     "matched": "same full name"
+    }
+   ]
+  },
+  {
+   "title": "Session 1: AI and Arithmetic",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2025.org/program.html",
+   "authors": [
+    {
+     "name": "Frédéric Pétrot",
+     "pid": "41/1007",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Hardware Operators",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2025.org/program.html",
+   "authors": [
+    {
+     "name": "Alexandre Tenca",
+     "pid": "t/AlexandreFTenca",
+     "matched": "same surname, compatible first name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Scientific Computing and Arithmetic",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2025.org/program.html",
+   "authors": [
+    {
+     "name": "Peter Tang",
+     "pid": "02/917",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Arithmetic Operations",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2025.org/program.html",
+   "authors": [
+    {
+     "name": "Valentina Popescu",
+     "pid": "30/1729",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Numerical Tools and Software",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2025.org/program.html",
+   "authors": [
+    {
+     "name": "Christoph Lauter",
+     "pid": "16/4680",
+     "matched": "same surname, compatible first name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Floating-Point and Error Analysis",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2025.org/program.html",
+   "authors": [
+    {
+     "name": "Pavel Panchekha",
+     "pid": "132/1798",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Verification",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2025.org/program.html",
+   "authors": [
+    {
+     "name": "Guillaume Melquiond",
+     "pid": "20/5309",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  }
+ ]
+}

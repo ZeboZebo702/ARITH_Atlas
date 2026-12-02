@@ -1,0 +1,421 @@
+{
+ "n": 27,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith2020.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/BajardEMSZ20",
+   "title": "An asymptotically faster version of FV supported on HPR.",
+   "pages": "80-87",
+   "doi": "10.1109/ARITH48897.2020.00020",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean-Claude Bajard",
+     "pid": "71/570"
+    },
+    {
+     "name": "Julien Eynard",
+     "pid": "08/7277"
+    },
+    {
+     "name": "Paulo Martins 0002",
+     "pid": "01/3650-2"
+    },
+    {
+     "name": "Leonel Sousa",
+     "pid": "s/LeonelSousa"
+    },
+    {
+     "name": "Vincent Zucca",
+     "pid": "181/1574"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BoldoGH20",
+   "title": "A Correctly-Rounded Fixed-Point-Arithmetic Dot-Product Algorithm.",
+   "pages": "9-16",
+   "doi": "10.1109/ARITH48897.2020.00011",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sylvie Boldo",
+     "pid": "91/6208"
+    },
+    {
+     "name": "Diane Gallois-Wong",
+     "pid": "183/6322"
+    },
+    {
+     "name": "Thibault Hilaire",
+     "pid": "80/8759"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BottcherKK20",
+   "title": "Heuristics for the Design of Large Multipliers for FPGAs.",
+   "pages": "17-24",
+   "doi": "10.1109/ARITH48897.2020.00012",
+   "url": "",
+   "authors": [
+    {
+     "name": "Andreas Böttcher",
+     "pid": "191/5512"
+    },
+    {
+     "name": "Keanu Kullmann",
+     "pid": "273/5875"
+    },
+    {
+     "name": "Martin Kumm",
+     "pid": "47/1055"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CowardDH20",
+   "title": "Automatic Design Space Exploration for an Error Tolerant Application.",
+   "pages": "117-120",
+   "doi": "10.1109/ARITH48897.2020.00025",
+   "url": "",
+   "authors": [
+    {
+     "name": "Samuel Coward",
+     "pid": "273/6026"
+    },
+    {
+     "name": "Theo Drane",
+     "pid": "23/10954"
+    },
+    {
+     "name": "Yoav Harel",
+     "pid": "93/3290"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DefourCIP20",
+   "title": "Custom-Precision Mathematical Library Explorations for Code Profiling and Optimization.",
+   "pages": "121-124",
+   "doi": "10.1109/ARITH48897.2020.00026",
+   "url": "",
+   "authors": [
+    {
+     "name": "David Defour",
+     "pid": "08/1837"
+    },
+    {
+     "name": "Pablo de Oliveira Castro",
+     "pid": "37/8006"
+    },
+    {
+     "name": "Matei Istoan",
+     "pid": "136/3879"
+    },
+    {
+     "name": "Eric Petit 0002",
+     "pid": "85/197-2"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ElkhatibAK20",
+   "title": "Highly Optimized Montgomery Multiplier for SIKE Primes on FPGA.",
+   "pages": "64-71",
+   "doi": "10.1109/ARITH48897.2020.00018",
+   "url": "",
+   "authors": [
+    {
+     "name": "Rami Elkhatib",
+     "pid": "244/8940"
+    },
+    {
+     "name": "Reza Azarderakhsh",
+     "pid": "14/7448"
+    },
+    {
+     "name": "Mehran Mozaffari Kermani",
+     "pid": "85/5526"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GraillatLM20",
+   "title": "Alternative Split Functions and Dekker's Product.",
+   "pages": "41-47",
+   "doi": "10.1109/ARITH48897.2020.00015",
+   "url": "",
+   "authors": [
+    {
+     "name": "Stef Graillat",
+     "pid": "06/4155"
+    },
+    {
+     "name": "Vincent Lefèvre",
+     "pid": "47/3864"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GuL20",
+   "title": "A Novel Method of Modular Multiplication Based on Karatsuba-like Multiplication.",
+   "pages": "33-40",
+   "doi": "10.1109/ARITH48897.2020.00014",
+   "url": "",
+   "authors": [
+    {
+     "name": "Zhen Gu",
+     "pid": "203/2388"
+    },
+    {
+     "name": "Shuguo Li",
+     "pid": "40/9350"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HickmannCRYUA20",
+   "title": "Intel Nervana Neural Network Processor-T (NNP-T) Fused Floating Point Many-Term Dot Product.",
+   "pages": "133-136",
+   "doi": "10.1109/ARITH48897.2020.00029",
+   "url": "",
+   "authors": [
+    {
+     "name": "Brian Hickmann",
+     "pid": "273/6049"
+    },
+    {
+     "name": "Jieasheng Chen",
+     "pid": "273/5921"
+    },
+    {
+     "name": "Michael Rotzin",
+     "pid": "273/6019"
+    },
+    {
+     "name": "Andrew Yang",
+     "pid": "37/6465"
+    },
+    {
+     "name": "Maciej Urbanski",
+     "pid": "81/10673"
+    },
+    {
+     "name": "Sasikanth Avancha",
+     "pid": "35/5048"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HormigoVG20",
+   "title": "Floating-Point Fused Multiply-Add under HUB Format.",
+   "pages": "1-8",
+   "doi": "10.1109/ARITH48897.2020.00010",
+   "url": "",
+   "authors": [
+    {
+     "name": "Javier Hormigo",
+     "pid": "58/7026"
+    },
+    {
+     "name": "Julio Villalba-Moreno",
+     "pid": "31/4679"
+    },
+    {
+     "name": "Sonia Gonzalez-Navarro",
+     "pid": "49/107"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Johnson20",
+   "title": "Efficient, arbitrarily high precision hardware logarithmic arithmetic for linear algebra.",
+   "pages": "25-32",
+   "doi": "10.1109/ARITH48897.2020.00013",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jeff Johnson",
+     "pid": "98/6746"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/JoldesM20",
+   "title": "Algorithms for Manipulating Quaternions in Floating-Point Arithmetic.",
+   "pages": "48-55",
+   "doi": "10.1109/ARITH48897.2020.00016",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mioara Joldes",
+     "pid": "33/7693"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LauterV20",
+   "title": "A Framework for Semi-Automatic Precision and Accuracy Analysis for Fast and Rigorous Deep Learning.",
+   "pages": "103-110",
+   "doi": "10.1109/ARITH48897.2020.00023",
+   "url": "",
+   "authors": [
+    {
+     "name": "Christoph Quirin Lauter",
+     "pid": "16/4680"
+    },
+    {
+     "name": "Anastasia Volkova 0001",
+     "pid": "167/2469"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Lindstrom20",
+   "title": "Variable-Radix Coding of the Reals.",
+   "pages": "111-116",
+   "doi": "10.1109/ARITH48897.2020.00024",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter Lindstrom 0001",
+     "pid": "89/4312"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MarquerR20",
+   "title": "A Hole in the Ladder : Interleaved Variables in Iterative Conditional Branching.",
+   "pages": "56-63",
+   "doi": "10.1109/ARITH48897.2020.00017",
+   "url": "",
+   "authors": [
+    {
+     "name": "Yoann Marquer",
+     "pid": "182/3735"
+    },
+    {
+     "name": "Tania Richmond",
+     "pid": "138/3375"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Mikaitis20",
+   "title": "Issues with rounding in the GCC implementation of the ISO 18037: 2008 standard fixed-point arithmetic.",
+   "pages": "129-132",
+   "doi": "10.1109/ARITH48897.2020.00028",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mantas Mikaitis",
+     "pid": "202/6177"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Nannarelli20",
+   "title": "Variable Precision 16-Bit Floating-Point Vector Unit for Embedded Processors.",
+   "pages": "96-102",
+   "doi": "10.1109/ARITH48897.2020.00022",
+   "url": "",
+   "authors": [
+    {
+     "name": "Alberto Nannarelli",
+     "pid": "34/1571"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/NiasarKAK20",
+   "title": "Fast, Small, and Area-Time Efficient Architectures for Key-Exchange on Curve25519.",
+   "pages": "72-79",
+   "doi": "10.1109/ARITH48897.2020.00019",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mojtaba Bisheh-Niasar",
+     "pid": "270/7335"
+    },
+    {
+     "name": "Rami El Khatib",
+     "pid": "244/8940"
+    },
+    {
+     "name": "Reza Azarderakhsh",
+     "pid": "14/7448"
+    },
+    {
+     "name": "Mehran Mozaffari Kermani",
+     "pid": "85/5526"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Papachatzopoulos20",
+   "title": "Maximum Delay Models for Parallel-Prefix Adders in the Presence of Threshold Voltage Variations.",
+   "pages": "88-95",
+   "doi": "10.1109/ARITH48897.2020.00021",
+   "url": "",
+   "authors": [
+    {
+     "name": "Kleanthis Papachatzopoulos",
+     "pid": "184/4208"
+    },
+    {
+     "name": "Vassilis Paliouras",
+     "pid": "76/5675"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/PayerLKSLHB20",
+   "title": "SIMD Multi Format Floating-Point Unit on the IBM z15(TM).",
+   "pages": "125-128",
+   "doi": "10.1109/ARITH48897.2020.00027",
+   "url": "",
+   "authors": [
+    {
+     "name": "Stefan Payer",
+     "pid": "273/5031"
+    },
+    {
+     "name": "Cédric Lichtenau",
+     "pid": "19/1024"
+    },
+    {
+     "name": "Michael Klein",
+     "pid": "07/6845"
+    },
+    {
+     "name": "Kerstin Schelm",
+     "pid": "27/9996"
+    },
+    {
+     "name": "Petra Leber",
+     "pid": "41/9995"
+    },
+    {
+     "name": "Nicol Hofmann",
+     "pid": "273/5937"
+    },
+    {
+     "name": "Tina Babinsky",
+     "pid": "145/9363"
+    }
+   ]
+  }
+ ]
+}

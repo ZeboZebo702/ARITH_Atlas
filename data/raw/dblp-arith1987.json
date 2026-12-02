@@ -1,0 +1,600 @@
+{
+ "n": 8,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith1987.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/BalsaraO87",
+   "title": "Systolic & semi-systolic digit serial multipliers.",
+   "pages": "169-173",
+   "doi": "10.1109/ARITH.1987.6158682",
+   "url": "",
+   "authors": [
+    {
+     "name": "Poras T. Balsara",
+     "pid": "93/947"
+    },
+    {
+     "name": "Robert Michael Owens",
+     "pid": "56/3346"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Barrett87",
+   "title": "A formal approach to rounding.",
+   "pages": "247-254",
+   "doi": "10.1109/ARITH.1987.6158683",
+   "url": "",
+   "authors": [
+    {
+     "name": "Geoff Barrett",
+     "pid": "18/1756"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BosePTP87",
+   "title": "Fast multiply and divide for a VLSI floating-point unit.",
+   "pages": "87-94",
+   "doi": "10.1109/ARITH.1987.6158684",
+   "url": "",
+   "authors": [
+    {
+     "name": "Bidyut Kumar Bose",
+     "pid": "56/11061"
+    },
+    {
+     "name": "Li-fan Pei",
+     "pid": "97/11060"
+    },
+    {
+     "name": "George S. Taylor",
+     "pid": "28/1545"
+    },
+    {
+     "name": "David A. Patterson 0001",
+     "pid": "p/DAPatterson"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Carter87",
+   "title": "Structured arithmetic tiling of integrated circuits.",
+   "pages": "41-48",
+   "doi": "10.1109/ARITH.1987.6158685",
+   "url": "",
+   "authors": [
+    {
+     "name": "Tony M. Carter",
+     "pid": "c/TonyMCarter"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CavallaroL87",
+   "title": "CORDIC arithmetic for an SVD processor.",
+   "pages": "113-120",
+   "doi": "10.1109/ARITH.1987.6158686",
+   "url": "",
+   "authors": [
+    {
+     "name": "Joseph R. Cavallaro",
+     "pid": "41/5458"
+    },
+    {
+     "name": "Franklin T. Luk",
+     "pid": "38/4690"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Ciminiera87",
+   "title": "Parallel multipliers based on horizontal compressors.",
+   "pages": "63-69",
+   "doi": "10.1109/ARITH.1987.6158687",
+   "url": "",
+   "authors": [
+    {
+     "name": "Luigi Ciminiera",
+     "pid": "40/5391"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ColagrossiM87",
+   "title": "A normalization algorithm for truncated p-adic arithmetic.",
+   "pages": "212-216",
+   "doi": "10.1109/ARITH.1987.6158688",
+   "url": "",
+   "authors": [
+    {
+     "name": "Attilio Colagrossi",
+     "pid": "50/7036"
+    },
+    {
+     "name": "Alfonso Miola",
+     "pid": "21/2283"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CosnardGHMOPZ87",
+   "title": "The FELIN arithmetic coprocessor chip.",
+   "pages": "107-112",
+   "doi": "10.1109/ARITH.1987.6158691",
+   "url": "",
+   "authors": [
+    {
+     "name": "Michel Cosnard",
+     "pid": "c/MichelCosnard"
+    },
+    {
+     "name": "Alain Guyot",
+     "pid": "96/4908"
+    },
+    {
+     "name": "Bertrand Hochet",
+     "pid": "76/101"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    },
+    {
+     "name": "Hassan Ouaouicha",
+     "pid": "02/11062"
+    },
+    {
+     "name": "P. Paul",
+     "pid": "91/11060"
+    },
+    {
+     "name": "Eytan Zysman",
+     "pid": "48/11061"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CrozP87",
+   "title": "The development of a floating-point validation package.",
+   "pages": "255",
+   "doi": "10.1109/ARITH.1987.6158693",
+   "url": "",
+   "authors": [
+    {
+     "name": "J. Du Croz",
+     "pid": "61/5040"
+    },
+    {
+     "name": "M. Pont",
+     "pid": "32/11061"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Demmel87",
+   "title": "On error analysis in arithmetic with varying relative precision.",
+   "pages": "148-152",
+   "doi": "10.1109/ARITH.1987.6158694",
+   "url": "",
+   "authors": [
+    {
+     "name": "James Demmel",
+     "pid": "d/JDemmel"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ErcegovacL87",
+   "title": "On-line scheme for computing rotation factors.",
+   "pages": "196-203",
+   "doi": "10.1109/ARITH.1987.6158695",
+   "url": "",
+   "authors": [
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    },
+    {
+     "name": "Tomás Lang",
+     "pid": "55/6764"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Fandrianto87",
+   "title": "Algorithm for high speed shared radix 4 division and radix 4 square-root.",
+   "pages": "73-79",
+   "doi": "10.1109/ARITH.1987.6158696",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jan Fandrianto",
+     "pid": "55/5229"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Hamada87",
+   "title": "A new real number representation and its operation.",
+   "pages": "153-157",
+   "doi": "10.1109/ARITH.1987.6158698",
+   "url": "",
+   "authors": [
+    {
+     "name": "Hozumi Hamada",
+     "pid": "39/4508"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HanC87",
+   "title": "Fast area-efficient VLSI adders.",
+   "pages": "49-56",
+   "doi": "10.1109/ARITH.1987.6158699",
+   "url": "",
+   "authors": [
+    {
+     "name": "Tack-Don Han",
+     "pid": "79/2684"
+    },
+    {
+     "name": "David A. Carlson",
+     "pid": "64/861"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HochetQR87",
+   "title": "Systolic solution of linear systems over GF(p) with partial pivoting.",
+   "pages": "161-168",
+   "doi": "10.1109/ARITH.1987.6158700",
+   "url": "",
+   "authors": [
+    {
+     "name": "Bertrand Hochet",
+     "pid": "76/101"
+    },
+    {
+     "name": "Patrice Quinton",
+     "pid": "44/4069"
+    },
+    {
+     "name": "Yves Robert",
+     "pid": "r/YvesRobert"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HullC87",
+   "title": "Toward an ideal computer arithmetic.",
+   "pages": "131-138",
+   "doi": "10.1109/ARITH.1987.6158701",
+   "url": "",
+   "authors": [
+    {
+     "name": "Thomas E. Hull",
+     "pid": "77/815"
+    },
+    {
+     "name": "Marty S. Cohen",
+     "pid": "99/5977"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HwangWX87",
+   "title": "Evaluating elementary functions with Chebyshev polynomials on pipeline nets.",
+   "pages": "121-128",
+   "doi": "10.1109/ARITH.1987.6158702",
+   "url": "",
+   "authors": [
+    {
+     "name": "Kai Hwang 0001",
+     "pid": "85/276-1"
+    },
+    {
+     "name": "H. C. Wang",
+     "pid": "22/3635"
+    },
+    {
+     "name": "Z. Xu",
+     "pid": "92/6887"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KaoT87",
+   "title": "Implementation of the single modulus complex ALU.",
+   "pages": "21-27",
+   "doi": "10.1109/ARITH.1987.6158703",
+   "url": "",
+   "authors": [
+    {
+     "name": "Rom-Shen Kao",
+     "pid": "17/11061"
+    },
+    {
+     "name": "Fred J. Taylor",
+     "pid": "59/2569"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KirchnerK87",
+   "title": "Arithmetic for vector processors.",
+   "pages": "256-269",
+   "doi": "10.1109/ARITH.1987.6158704",
+   "url": "",
+   "authors": [
+    {
+     "name": "Reinhard Kirchner",
+     "pid": "k/ReinhardKirchner"
+    },
+    {
+     "name": "Ulrich W. Kulisch",
+     "pid": "36/4484"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KornerupM87",
+   "title": "A bit-serial arithmetic unit for rational arithmetic.",
+   "pages": "204-211",
+   "doi": "10.1109/ARITH.1987.6158705",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter Kornerup",
+     "pid": "03/5202"
+    },
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KuninobuNETT87",
+   "title": "Design of high speed MOS multiplier and divider using redundant binary representation.",
+   "pages": "80-86",
+   "doi": "10.1109/ARITH.1987.6158706",
+   "url": "",
+   "authors": [
+    {
+     "name": "Shigeo Kuninobu",
+     "pid": "58/6487"
+    },
+    {
+     "name": "Tamotsu Nishiyama",
+     "pid": "70/11061"
+    },
+    {
+     "name": "Hisakazu Edamatsu",
+     "pid": "50/391"
+    },
+    {
+     "name": "Takashi Taniguchi",
+     "pid": "62/5892"
+    },
+    {
+     "name": "Naofumi Takagi",
+     "pid": "47/3300"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LinS87",
+   "title": "A novel floating-point online division algorithm.",
+   "pages": "188-195",
+   "doi": "10.1109/ARITH.1987.6158707",
+   "url": "",
+   "authors": [
+    {
+     "name": "Hai-Xiang Lin",
+     "pid": "l/HaiXiangLin"
+    },
+    {
+     "name": "Henk J. Sips",
+     "pid": "s/HJSips"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Olver87",
+   "title": "A closed computer arithmetic.",
+   "pages": "139-143",
+   "doi": "10.1109/ARITH.1987.6158708",
+   "url": "",
+   "authors": [
+    {
+     "name": "Frank W. J. Olver",
+     "pid": "28/3156"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/OlverT87",
+   "title": "Implementation of level-index arithmetic using partial table look-up.",
+   "pages": "144-147",
+   "doi": "10.1109/ARITH.1987.6158709",
+   "url": "",
+   "authors": [
+    {
+     "name": "Frank W. J. Olver",
+     "pid": "28/3156"
+    },
+    {
+     "name": "Peter R. Turner",
+     "pid": "45/5361"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Parhami87",
+   "title": "Systolic up/down counters with zero and sign detection.",
+   "pages": "174-178",
+   "doi": "10.1109/ARITH.1987.6158710",
+   "url": "",
+   "authors": [
+    {
+     "name": "Behrooz Parhami",
+     "pid": "p/BehroozParhami"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/PengSG87",
+   "title": "On the implementation of shifters, multipliers, and dividers in VLSI floating point units.",
+   "pages": "95-102",
+   "doi": "10.1109/ARITH.1987.6158711",
+   "url": "",
+   "authors": [
+    {
+     "name": "Victor Peng",
+     "pid": "22/3016"
+    },
+    {
+     "name": "Sridhar Samudrala",
+     "pid": "38/11061"
+    },
+    {
+     "name": "Moshe Gavrielov",
+     "pid": "15/1794"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Piuri87",
+   "title": "Fault-tolerant systolic arrays: An approach based upon residue arithmetic.",
+   "pages": "230-238",
+   "doi": "10.1109/ARITH.1987.6158712",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vincenzo Piuri",
+     "pid": "62/577"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Redinbo87",
+   "title": "Protecting convolution-type aritmetic array calculations with generalized cyclic codes.",
+   "pages": "219-225",
+   "doi": "10.1109/ARITH.1987.6158713",
+   "url": "",
+   "authors": [
+    {
+     "name": "G. Robert Redinbo",
+     "pid": "43/4190"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Robertson87",
+   "title": "Error detection and correction for addition and subtraction, through use of higher radix extensions of hamming codes.",
+   "pages": "226-229",
+   "doi": "10.1109/ARITH.1987.6158714",
+   "url": "",
+   "authors": [
+    {
+     "name": "James E. Robertson",
+     "pid": "62/5304"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SchersonM87",
+   "title": "Vector computations on an orthogonal memory access multiprocessing system.",
+   "pages": "28-37",
+   "doi": "10.1109/ARITH.1987.6158715",
+   "url": "",
+   "authors": [
+    {
+     "name": "Isaac D. Scherson",
+     "pid": "s/IsaacDScherson"
+    },
+    {
+     "name": "Yiming Ma",
+     "pid": "380/2045"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Schumacher87",
+   "title": "Computer arithmetic and ill-conditioned algebraic problems.",
+   "pages": "270-276",
+   "doi": "10.1109/ARITH.1987.6158716",
+   "url": "",
+   "authors": [
+    {
+     "name": "Günter Schumacher",
+     "pid": "76/11061"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Sharma87",
+   "title": "Area-time efficient arithmetic elements for VLSI systems.",
+   "pages": "57-62",
+   "doi": "10.1109/ARITH.1987.6158717",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ramautar Sharma",
+     "pid": "63/4824"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SmithD87",
+   "title": "Synthesis of area-efficient VLSI architectures for vector and matrix multiplication.",
+   "pages": "13-20",
+   "doi": "10.1109/ARITH.1987.6158718",
+   "url": "",
+   "authors": [
+    {
+     "name": "Steven G. Smith",
+     "pid": "07/2545"
+    },
+    {
+     "name": "Peter B. Denyer",
+     "pid": "11/528"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/TuE87",
+   "title": "A radix-4 on-line division algorithm.",
+   "pages": "181-187",
+   "doi": "10.1109/ARITH.1987.6158719",
+   "url": "",
+   "authors": [
+    {
+     "name": "Paul K.-G. Tu",
+     "pid": "13/4731"
+    },
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Umeo87",
+   "title": "A design of time-optimum and register-number-minimum systolic convolver.",
+   "pages": "5-12",
+   "doi": "10.1109/ARITH.1987.6158720",
+   "url": "",
+   "authors": [
+    {
+     "name": "Hiroshi Umeo",
+     "pid": "88/1613"
+    }
+   ]
+  }
+ ]
+}

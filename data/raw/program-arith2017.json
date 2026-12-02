@@ -1,0 +1,218 @@
+{
+ "n": 24,
+ "source": "programme",
+ "url": "http://arith24.arithsymposium.org/program.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "note": "Talks of the printed programme that are not papers of the proceedings, and the chairs of its sessions.",
+ "papers": [
+  {
+   "title": "Arb: Efficient Arbitrary-Precision Midpoint-Radius Interval Arithmetic",
+   "kind": "invited",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith24.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Fredrik Johansson",
+     "pid": "58/1342-1",
+     "matched": "same full name"
+    }
+   ]
+  },
+  {
+   "title": "High performance and energy efficient circuit technologies for machine learning accelerators in sub-10nm process generations",
+   "kind": "invited",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith24.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Ram Krishnamurthy",
+     "pid": "19/6426-1",
+     "matched": "same full name"
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Keynote Talk (Nicholas J. Higham)",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith24.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Nathalie Revol",
+     "pid": "",
+     "matched": "new person (name only)",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Multiprecision Arithmetic",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith24.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "David Hough",
+     "pid": "42/305",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Arithmetic Operators",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith24.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Alberto Nannarelli",
+     "pid": "34/1571",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Invited Talk (Fredrik Johansson)",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith24.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Realizing Efficient Matrix Computations (special session)",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith24.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Martin Langhammer",
+     "pid": "86/4036",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Floating-Point Error Analysis",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith24.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Elisardo Antelo",
+     "pid": "48/2572",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Hardware for Fast and Reproducible Arithmetic",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith24.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Eric Schwarz",
+     "pid": "34/1836",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Keynote Talk (Jean-Christophe Rioual)",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith24.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Milos Ercegovac",
+     "pid": "e/MDErcegovac",
+     "matched": "same surname, compatible first name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 9: Arithmetic in FPGAs",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith24.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Oscar Gustafsson",
+     "pid": "70/3849",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 10: Arithmetic in DSP (special session)",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith24.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Julio Villalba",
+     "pid": "31/4679",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 11: Cryptography",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith24.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Naofumi Takagi",
+     "pid": "47/3300",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 12: Miscellaneous Topics in Computer Arithmetic",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith24.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Martin Kumm",
+     "pid": "47/1055",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,442 @@
+{
+ "n": 22,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith2015.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/AktanBO15",
+   "title": "Minimizing Energy by Achieving Optimal Sparseness in Parallel Adders.",
+   "pages": "10-17",
+   "doi": "10.1109/ARITH.2015.13",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mustafa Aktan",
+     "pid": "36/740"
+    },
+    {
+     "name": "Dursun Baran",
+     "pid": "52/8364"
+    },
+    {
+     "name": "Vojin G. Oklobdzija",
+     "pid": "22/1080"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BajardEMP15",
+   "title": "RNS Arithmetic Approach in Lattice-Based Cryptography: Accelerating the \"Rounding-off\" Core Procedure.",
+   "pages": "113-120",
+   "doi": "10.1109/ARITH.2015.30",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean-Claude Bajard",
+     "pid": "71/570"
+    },
+    {
+     "name": "Julien Eynard",
+     "pid": "08/7277"
+    },
+    {
+     "name": "Nabil Merkiche",
+     "pid": "146/7950"
+    },
+    {
+     "name": "Thomas Plantard",
+     "pid": "15/5348"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BrainTRW15",
+   "title": "An Automatable Formal Semantics for IEEE-754 Floating-Point Arithmetic.",
+   "pages": "160-167",
+   "doi": "10.1109/ARITH.2015.26",
+   "url": "",
+   "authors": [
+    {
+     "name": "Martin Brain",
+     "pid": "25/2814"
+    },
+    {
+     "name": "Cesare Tinelli",
+     "pid": "37/4921"
+    },
+    {
+     "name": "Philipp Rümmer",
+     "pid": "79/5611"
+    },
+    {
+     "name": "Thomas Wahl",
+     "pid": "72/5272"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BrunieDKL15",
+   "title": "Code Generators for Mathematical Functions.",
+   "pages": "66-73",
+   "doi": "10.1109/ARITH.2015.22",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nicolas Brunie",
+     "pid": "117/0563"
+    },
+    {
+     "name": "Florent de Dinechin",
+     "pid": "74/1204"
+    },
+    {
+     "name": "Olga Kupriianova",
+     "pid": "139/0598"
+    },
+    {
+     "name": "Christoph Quirin Lauter",
+     "pid": "16/4680"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DinechinI15",
+   "title": "Hardware Implementations of Fixed-Point Atan2.",
+   "pages": "34-41",
+   "doi": "10.1109/ARITH.2015.23",
+   "url": "",
+   "authors": [
+    {
+     "name": "Florent de Dinechin",
+     "pid": "74/1204"
+    },
+    {
+     "name": "Matei Istoan",
+     "pid": "136/3879"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/El-RazoukR15",
+   "title": "New Bit-Level Serial GF (2m) Multiplication Using Polynomial Basis.",
+   "pages": "129-136",
+   "doi": "10.1109/ARITH.2015.11",
+   "url": "",
+   "authors": [
+    {
+     "name": "Hayssam El-Razouk",
+     "pid": "68/2680"
+    },
+    {
+     "name": "Arash Reyhani-Masoleh",
+     "pid": "22/2829"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Fukushima15",
+   "title": "Precise and Fast Computation of Elliptic Integrals and Functions.",
+   "pages": "50-57",
+   "doi": "10.1109/ARITH.2015.15",
+   "url": "",
+   "authors": [
+    {
+     "name": "Toshio Fukushima",
+     "pid": "13/9478"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GerardKM15",
+   "title": "Contributions to the Design of Residue Number System Architectures.",
+   "pages": "105-112",
+   "doi": "10.1109/ARITH.2015.25",
+   "url": "",
+   "authors": [
+    {
+     "name": "Benoît Gérard",
+     "pid": "98/7591"
+    },
+    {
+     "name": "Jean-Gabriel Kammerer",
+     "pid": "00/8147"
+    },
+    {
+     "name": "Nabil Merkiche",
+     "pid": "146/7950"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Gouicem15",
+   "title": "Modular Multiplication and Division Algorithms Based on Continued Fraction Expansion.",
+   "pages": "137-143",
+   "doi": "10.1109/ARITH.2015.21",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mourad Gouicem",
+     "pid": "63/10310"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Gustafson15",
+   "title": "The end of numerical error.",
+   "pages": "74",
+   "doi": "10.1109/ARITH.2015.34",
+   "url": "",
+   "authors": [
+    {
+     "name": "John Gustafson",
+     "pid": "54/2801"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Hart15",
+   "title": "Efficient Divide-and-Conquer Multiprecision Integer Division.",
+   "pages": "90-95",
+   "doi": "10.1109/ARITH.2015.19",
+   "url": "",
+   "authors": [
+    {
+     "name": "William Bruce Hart",
+     "pid": "167/2375"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HoevenL15",
+   "title": "Faster FFTs in Medium Precision.",
+   "pages": "75-82",
+   "doi": "10.1109/ARITH.2015.10",
+   "url": "",
+   "authors": [
+    {
+     "name": "Joris van der Hoeven",
+     "pid": "59/6541"
+    },
+    {
+     "name": "Grégoire Lecerf",
+     "pid": "43/1794"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Johansson15",
+   "title": "Efficient Implementation of Elementary Functions in the Medium-Precision Range.",
+   "pages": "83-89",
+   "doi": "10.1109/ARITH.2015.16",
+   "url": "",
+   "authors": [
+    {
+     "name": "Fredrik Johansson 0001",
+     "pid": "58/1342-1"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KummAZ15",
+   "title": "An Efficient Softcore Multiplier Architecture for Xilinx FPGAs.",
+   "pages": "18-25",
+   "doi": "10.1109/ARITH.2015.17",
+   "url": "",
+   "authors": [
+    {
+     "name": "Martin Kumm",
+     "pid": "47/1055"
+    },
+    {
+     "name": "Shahid Abbas",
+     "pid": "167/2362"
+    },
+    {
+     "name": "Peter Zipf",
+     "pid": "z/PeterZipf"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Kurka15",
+   "title": "The Exact Real Arithmetical Algorithm in Binary Continued Fractions.",
+   "pages": "168-175",
+   "doi": "10.1109/ARITH.2015.20",
+   "url": "",
+   "authors": [
+    {
+     "name": "Petr Kurka",
+     "pid": "72/4846"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LanghammerP15",
+   "title": "Design and Implementation of an Embedded FPGA Floating Point DSP Block.",
+   "pages": "26-33",
+   "doi": "10.1109/ARITH.2015.18",
+   "url": "",
+   "authors": [
+    {
+     "name": "Martin Langhammer",
+     "pid": "86/4036"
+    },
+    {
+     "name": "Bogdan Pasca 0001",
+     "pid": "31/8122"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LangroudiJ15",
+   "title": "Modulo-(2n - 2q - 1) Parallel Prefix Addition via Excess-Modulo Encoding of Residues.",
+   "pages": "121-128",
+   "doi": "10.1109/ARITH.2015.9",
+   "url": "",
+   "authors": [
+    {
+     "name": "Seyed Hamed Fatemi Langroudi",
+     "pid": "163/3645"
+    },
+    {
+     "name": "Ghassem Jaberipur",
+     "pid": "09/2313"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Laskar15",
+   "title": "Numerical challenges in long term integrations of the solar system.",
+   "pages": "104",
+   "doi": "10.1109/ARITH.2015.35",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jacques Laskar",
+     "pid": "47/6752"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LauterM15",
+   "title": "Semi-Automatic Floating-Point Implementation of Special Functions.",
+   "pages": "58-65",
+   "doi": "10.1109/ARITH.2015.12",
+   "url": "",
+   "authors": [
+    {
+     "name": "Christoph Quirin Lauter",
+     "pid": "16/4680"
+    },
+    {
+     "name": "Marc Mezzarobba",
+     "pid": "60/948"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/NegrePR15",
+   "title": "Efficient Modular Exponentiation Based on Multiple Multiplications by a Common Operand.",
+   "pages": "144-151",
+   "doi": "10.1109/ARITH.2015.24",
+   "url": "",
+   "authors": [
+    {
+     "name": "Christophe Nègre",
+     "pid": "76/3598"
+    },
+    {
+     "name": "Thomas Plantard",
+     "pid": "15/5348"
+    },
+    {
+     "name": "Jean-Marc Robert 0003",
+     "pid": "28/5164-3"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/NguyenD15",
+   "title": "Reproducible Tall-Skinny QR.",
+   "pages": "152-159",
+   "doi": "10.1109/ARITH.2015.28",
+   "url": "",
+   "authors": [
+    {
+     "name": "Hong Diep Nguyen",
+     "pid": "75/9033"
+    },
+    {
+     "name": "James Demmel",
+     "pid": "d/JDemmel"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Proust15",
+   "title": "Calculating in floating sexagesimal place value notation, 4000 years ago.",
+   "pages": "1",
+   "doi": "10.1109/ARITH.2015.33",
+   "url": "",
+   "authors": [
+    {
+     "name": "Christine Proust",
+     "pid": "167/2568"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SullivanS15",
+   "title": "Low-Cost Duplicate Multiplication.",
+   "pages": "2-9",
+   "doi": "10.1109/ARITH.2015.29",
+   "url": "",
+   "authors": [
+    {
+     "name": "Michael B. Sullivan 0001",
+     "pid": "82/9635"
+    },
+    {
+     "name": "Earl E. Swartzlander Jr.",
+     "pid": "35/4911"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Thomas15",
+   "title": "A General-Purpose Method for Faithfully Rounded Floating-Point Function Approximation in FPGAs.",
+   "pages": "42-49",
+   "doi": "10.1109/ARITH.2015.27",
+   "url": "",
+   "authors": [
+    {
+     "name": "David B. Thomas",
+     "pid": "93/438"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/VolkovaHL15",
+   "title": "Reliable Evaluation of the Worst-Case Peak Gain Matrix in Multiple Precision.",
+   "pages": "96-103",
+   "doi": "10.1109/ARITH.2015.14",
+   "url": "",
+   "authors": [
+    {
+     "name": "Anastasia Volkova 0001",
+     "pid": "167/2469"
+    },
+    {
+     "name": "Thibault Hilaire",
+     "pid": "80/8759"
+    },
+    {
+     "name": "Christoph Quirin Lauter",
+     "pid": "16/4680"
+    }
+   ]
+  }
+ ]
+}

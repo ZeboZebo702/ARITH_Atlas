@@ -1,0 +1,243 @@
+{
+ "n": 28,
+ "source": "programme",
+ "url": "http://arith2021.arithsymposium.org/program.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "note": "Talks of the printed programme that are not papers of the proceedings, and the chairs of its sessions.",
+ "papers": [
+  {
+   "title": "Realizing the Promise of Quantum Computing",
+   "kind": "keynote",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith2021.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "James P. Held",
+     "pid": "",
+     "matched": "new person (name only)"
+    }
+   ]
+  },
+  {
+   "title": "Opportunities for Mixed Precision Arithmetic in Numerical Linear Algebra",
+   "kind": "keynote",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith2021.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Théo Mary",
+     "pid": "",
+     "matched": "new person (name only)"
+    }
+   ]
+  },
+  {
+   "title": "Industry panel: Processors for the Computing of the 2020s",
+   "kind": "panel",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith2021.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Reza Azarderakhsh",
+     "pid": "14/7448",
+     "matched": "same full name",
+     "role": "organizer"
+    },
+    {
+     "name": "Javier D. Bruguera",
+     "pid": "89/806",
+     "matched": "same full name"
+    },
+    {
+     "name": "Marius Cornea",
+     "pid": "61/6723",
+     "matched": "same full name"
+    },
+    {
+     "name": "Paulius Micikevicius",
+     "pid": "",
+     "matched": "new person (name only)"
+    },
+    {
+     "name": "Krishnakumar Nair",
+     "pid": "",
+     "matched": "new person (name only)"
+    },
+    {
+     "name": "Eric M. Schwarz",
+     "pid": "34/1836",
+     "matched": "same full name"
+    }
+   ]
+  },
+  {
+   "title": "Keynote Talk (James P. Held)",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith2021.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Mioara Joldes",
+     "pid": "33/7693",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Precision tuning and verification",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith2021.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Guillaume Melquiond",
+     "pid": "20/5309",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Floating point error analysis",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith2021.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Marius Cornea",
+     "pid": "61/6723",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Arithmetic operators 1",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith2021.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Martin Kumm",
+     "pid": "47/1055",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Custom precision floating point mathematical libraries",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith2021.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Nathalie Revol",
+     "pid": "",
+     "matched": "new person (name only)",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Stochastic computing",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith2021.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Vassilis Paliouras",
+     "pid": "76/5675",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Arithmetic for Cryptography 1",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith2021.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Leonel Sousa",
+     "pid": "s/LeonelSousa",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Arithmetic operators 2",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith2021.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Naofumi Takagi",
+     "pid": "47/3300",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Invited session \"Hardware and Software Tools for Computer Arithmetic\"",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith2021.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Bogdan Pasca",
+     "pid": "31/8122",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Keynote Talk (Théo Mary)",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith2021.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 9: Arithmetic for Cryptography 2",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://arith2021.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Arash Reyhani-Masoleh",
+     "pid": "22/2829",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  }
+ ]
+}

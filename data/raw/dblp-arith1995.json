@@ -1,0 +1,636 @@
+{
+ "n": 12,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith1995.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/AnteloBVZ95",
+   "title": "Redundant CORDIC Rotator Based on Parallel Prediction.",
+   "pages": "172-179",
+   "doi": "10.1109/ARITH.1995.465362",
+   "url": "",
+   "authors": [
+    {
+     "name": "Elisardo Antelo",
+     "pid": "48/2572"
+    },
+    {
+     "name": "Javier D. Bruguera",
+     "pid": "89/806"
+    },
+    {
+     "name": "Julio Villalba",
+     "pid": "31/4679"
+    },
+    {
+     "name": "Emilio L. Zapata",
+     "pid": "z/EmilioLZapata"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Baumhof95",
+   "title": "A New VLSI Vector Arithmetic Coprocessor for the PC.",
+   "pages": "210-215",
+   "doi": "10.1109/ARITH.1995.465356",
+   "url": "",
+   "authors": [
+    {
+     "name": "Christoph Baumhof",
+     "pid": "15/2513"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BederrNG95",
+   "title": "Analytic approach for error masking elimination in on-line multipliers.",
+   "pages": "30-37",
+   "doi": "10.1109/ARITH.1995.465380",
+   "url": "",
+   "authors": [
+    {
+     "name": "Hakim Bederr",
+     "pid": "96/1094"
+    },
+    {
+     "name": "Michael Nicolaidis",
+     "pid": "70/5855"
+    },
+    {
+     "name": "Alain Guyot",
+     "pid": "96/4908"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CoeT95",
+   "title": "It Takes Six Ones To Reach a Flaw.",
+   "pages": "140-",
+   "doi": "10.1109/ARITH.1995.465365",
+   "url": "",
+   "authors": [
+    {
+     "name": "Tim Coe",
+     "pid": "06/3309"
+    },
+    {
+     "name": "Ping Tak Peter Tang",
+     "pid": "02/917"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CuiBLE95",
+   "title": "A GaAs IEEE Floating Point Standard Single Precision Multiplier.",
+   "pages": "91-97",
+   "doi": "10.1109/ARITH.1995.465372",
+   "url": "",
+   "authors": [
+    {
+     "name": "Song Cui",
+     "pid": "13/11068"
+    },
+    {
+     "name": "Neil Burgess",
+     "pid": "54/4203"
+    },
+    {
+     "name": "Michael J. Liebelt",
+     "pid": "37/4168"
+    },
+    {
+     "name": "Kamran Eshraghian",
+     "pid": "326/6800"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DrunenSLNU95",
+   "title": "Arithmetic for Relative Accuracy.",
+   "pages": "208-",
+   "doi": "10.1109/ARITH.1995.465357",
+   "url": "",
+   "authors": [
+    {
+     "name": "Rudi van Drunen",
+     "pid": "d/RudivanDrunen"
+    },
+    {
+     "name": "Lambert Spaanenburg",
+     "pid": "s/LambertSpaanenburg"
+    },
+    {
+     "name": "Paul G. Lucassen",
+     "pid": "03/5482"
+    },
+    {
+     "name": "J. A. G. Nijhuis",
+     "pid": "45/3262"
+    },
+    {
+     "name": "Jan Tijmen Udding",
+     "pid": "56/6727"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ErcegovacL95",
+   "title": "Sign detection and comparison networks with a small number of transitions.",
+   "pages": "59-66",
+   "doi": "10.1109/ARITH.1995.465376",
+   "url": "",
+   "authors": [
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    },
+    {
+     "name": "Tomás Lang",
+     "pid": "55/6764"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Ferguson95",
+   "title": "Exact Computation of a Sum or Difference with Applications to Argument Reduction.",
+   "pages": "216-221",
+   "doi": "10.1109/ARITH.1995.465355",
+   "url": "",
+   "authors": [
+    {
+     "name": "Warren E. Ferguson",
+     "pid": "45/300"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/FlynnNBSQ95",
+   "title": "The SNAP Project: Towards Sub-Nanosecond Arithmetic.",
+   "pages": "75-",
+   "doi": "10.1109/ARITH.1995.465374",
+   "url": "",
+   "authors": [
+    {
+     "name": "Michael J. Flynn",
+     "pid": "f/MichaelJFlynn"
+    },
+    {
+     "name": "Kevin J. Nowka",
+     "pid": "27/1884"
+    },
+    {
+     "name": "Gary Bewick",
+     "pid": "50/1095"
+    },
+    {
+     "name": "Eric M. Schwarz",
+     "pid": "34/1836"
+    },
+    {
+     "name": "Nhon T. Quach",
+     "pid": "38/6333"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HamanoTYP95",
+   "title": "O(n)-depth circuit algorithm for modular exponentiation.",
+   "pages": "188-192",
+   "doi": "10.1109/ARITH.1995.465360",
+   "url": "",
+   "authors": [
+    {
+     "name": "Takafumi Hamano",
+     "pid": "25/2401"
+    },
+    {
+     "name": "Naofumi Takagi",
+     "pid": "47/3300"
+    },
+    {
+     "name": "Shuzo Yajima",
+     "pid": "28/711"
+    },
+    {
+     "name": "Franco P. Preparata",
+     "pid": "p/FPPreparata"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HasslerT95",
+   "title": "Function Evaluation by Table Look-up and Addition.",
+   "pages": "10-16",
+   "doi": "10.1109/ARITH.1995.465382",
+   "url": "",
+   "authors": [
+    {
+     "name": "Hannes Hassler",
+     "pid": "93/109"
+    },
+    {
+     "name": "Naofumi Takagi",
+     "pid": "47/3300"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HouelleMVAG95",
+   "title": "Application of fast layout synthesis environment to dividers evaluation.",
+   "pages": "67-74",
+   "doi": "10.1109/ARITH.1995.465375",
+   "url": "",
+   "authors": [
+    {
+     "name": "A. Houelle",
+     "pid": "67/4513"
+    },
+    {
+     "name": "Habib Mehrez",
+     "pid": "56/2953"
+    },
+    {
+     "name": "Nicolas Vaucher",
+     "pid": "90/5321"
+    },
+    {
+     "name": "Luis A. Montalvo",
+     "pid": "55/6385"
+    },
+    {
+     "name": "Alain Guyot",
+     "pid": "96/4908"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ItoTY95",
+   "title": "Efficient Initial Approximation and Fast Converging Methods for Division and Square Root.",
+   "pages": "2-8",
+   "doi": "10.1109/ARITH.1995.465383",
+   "url": "",
+   "authors": [
+    {
+     "name": "Masayuki Ito",
+     "pid": "75/2920"
+    },
+    {
+     "name": "Naofumi Takagi",
+     "pid": "47/3300"
+    },
+    {
+     "name": "Shuzo Yajima",
+     "pid": "28/711"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/JainL95",
+   "title": "High-speed double precision computation of nonlinear functions.",
+   "pages": "107-114",
+   "doi": "10.1109/ARITH.1995.465370",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vijay K. Jain",
+     "pid": "j/VijayKJain"
+    },
+    {
+     "name": "L. Lin",
+     "pid": "54/4171"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KwanJS95",
+   "title": "Cascaded Implementation of an Iterative Inverse--Square--Root Algorithm, with Overflow Lookahead.",
+   "pages": "115-",
+   "doi": "10.1109/ARITH.1995.465369",
+   "url": "",
+   "authors": [
+    {
+     "name": "Hercule Kwan",
+     "pid": "17/5972"
+    },
+    {
+     "name": "Robert Leonard Nelson Jr.",
+     "pid": "87/4573"
+    },
+    {
+     "name": "Earl E. Swartzlander Jr.",
+     "pid": "35/4911"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LangM95",
+   "title": "Very-high radix combined division and square root with prescaling and selection by rounding.",
+   "pages": "124-131",
+   "doi": "10.1109/ARITH.1995.465367",
+   "url": "",
+   "authors": [
+    {
+     "name": "Tomás Lang",
+     "pid": "55/6764"
+    },
+    {
+     "name": "Paolo Montuschi",
+     "pid": "68/2893"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LynchASCT95",
+   "title": "The K5 transcendental functions.",
+   "pages": "163-",
+   "doi": "10.1109/ARITH.1995.465368",
+   "url": "",
+   "authors": [
+    {
+     "name": "Thomas W. Lynch",
+     "pid": "14/6383"
+    },
+    {
+     "name": "Ashraf Ahmed",
+     "pid": "27/5172"
+    },
+    {
+     "name": "Michael J. Schulte",
+     "pid": "s/MichaelJSchulte"
+    },
+    {
+     "name": "Thomas K. Callaway",
+     "pid": "08/1250"
+    },
+    {
+     "name": "Robert Tisdale",
+     "pid": "34/4288"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LyuM95",
+   "title": "Redundant Binary Booth Recoding.",
+   "pages": "50-",
+   "doi": "10.1109/ARITH.1995.465377",
+   "url": "",
+   "authors": [
+    {
+     "name": "Chung Nan Lyu",
+     "pid": "44/2789"
+    },
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MartelORS95",
+   "title": "Design Strategies for Optimal Multiplier Circuits.",
+   "pages": "42-49",
+   "doi": "10.1109/ARITH.1995.465378",
+   "url": "",
+   "authors": [
+    {
+     "name": "Charles U. Martel",
+     "pid": "77/5716"
+    },
+    {
+     "name": "Vojin G. Oklobdzija",
+     "pid": "22/1080"
+    },
+    {
+     "name": "R. Ravi 0001",
+     "pid": "r/RRavi-1"
+    },
+    {
+     "name": "Paul F. Stelling",
+     "pid": "02/3183"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MatsubaraITSG95",
+   "title": "30-ns 55-b Radix 2 Division and Square Root Using a Self-Timed Circuit.",
+   "pages": "98-",
+   "doi": "10.1109/ARITH.1995.465371",
+   "url": "",
+   "authors": [
+    {
+     "name": "Gensoh Matsubara",
+     "pid": "06/6305"
+    },
+    {
+     "name": "Nobuhiro Ide",
+     "pid": "84/2142"
+    },
+    {
+     "name": "Haruyuki Tago",
+     "pid": "60/2079"
+    },
+    {
+     "name": "Seigo Suzuki",
+     "pid": "44/2482"
+    },
+    {
+     "name": "Nobuyuki Goto",
+     "pid": "25/6427"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Michelucci95",
+   "title": "An epsilon-Arithmetic for Removing Degeneracies.",
+   "pages": "230-",
+   "doi": "10.1109/ARITH.1995.465353",
+   "url": "",
+   "authors": [
+    {
+     "name": "Dominique Michelucci",
+     "pid": "46/1013"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MullerTS95",
+   "title": "Semi-Logarithmic Number Systems.",
+   "pages": "201-207",
+   "doi": "10.1109/ARITH.1995.465358",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    },
+    {
+     "name": "Arnaud Tisserand",
+     "pid": "22/3864"
+    },
+    {
+     "name": "Alexandre Scherbyna",
+     "pid": "18/3408"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Orup95",
+   "title": "Simplifying Quotient Determination in High-Radix Modular Multiplication.",
+   "pages": "193-",
+   "doi": "10.1109/ARITH.1995.465359",
+   "url": "",
+   "authors": [
+    {
+     "name": "Holger Orup",
+     "pid": "15/6500"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/OwensBI95",
+   "title": "Reducing the number of counters needed for integer multiplication.",
+   "pages": "38-41",
+   "doi": "10.1109/ARITH.1995.465379",
+   "url": "",
+   "authors": [
+    {
+     "name": "Robert Michael Owens",
+     "pid": "56/3346"
+    },
+    {
+     "name": "Raminder Singh Bajwa",
+     "pid": "30/3804"
+    },
+    {
+     "name": "Mary Jane Irwin",
+     "pid": "i/MaryJaneIrwin"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/PrabhuZ95",
+   "title": "167 MHz Radix-8 Divide and Square Root Using Overlapped Radix-2 Stages.",
+   "pages": "155-162",
+   "doi": "10.1109/ARITH.1995.465363",
+   "url": "",
+   "authors": [
+    {
+     "name": "J. Arjun Prabhu",
+     "pid": "20/5707"
+    },
+    {
+     "name": "Gregory B. Zyner",
+     "pid": "33/1085"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SarmaM95",
+   "title": "Faithful Bipartite ROM Reciprocal Tables.",
+   "pages": "17-",
+   "doi": "10.1109/ARITH.1995.465381",
+   "url": "",
+   "authors": [
+    {
+     "name": "Debjit Das Sarma",
+     "pid": "94/955"
+    },
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SchulteS95",
+   "title": "Hardware Design and Arithmetic Algorithms for a Variable-Precision, Interval Arithmetic Coprocessor.",
+   "pages": "222-229",
+   "doi": "10.1109/ARITH.1995.465354",
+   "url": "",
+   "authors": [
+    {
+     "name": "Michael J. Schulte",
+     "pid": "s/MichaelJSchulte"
+    },
+    {
+     "name": "Earl E. Swartzlander Jr.",
+     "pid": "35/4911"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SoderquistL95",
+   "title": "An Area/Performance Comparison of Subtractive and Multiplicative Divide/Square Root Implementations.",
+   "pages": "132-139",
+   "doi": "10.1109/ARITH.1995.465366",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter Soderquist",
+     "pid": "15/6141"
+    },
+    {
+     "name": "Miriam Leeser",
+     "pid": "l/MiriamLeeser"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/WeiDC95",
+   "title": "A complex-number multiplier using radix-4 digits.",
+   "pages": "84-",
+   "doi": "10.1109/ARITH.1995.465373",
+   "url": "",
+   "authors": [
+    {
+     "name": "Belle W. Y. Wei",
+     "pid": "12/1750"
+    },
+    {
+     "name": "He Du",
+     "pid": "60/667"
+    },
+    {
+     "name": "Honglu Chen",
+     "pid": "27/1671"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/YuZ95",
+   "title": "167 MHz Radix-4 Floating Point Multiplier.",
+   "pages": "149-154",
+   "doi": "10.1109/ARITH.1995.465364",
+   "url": "",
+   "authors": [
+    {
+     "name": "Robert K. Yu",
+     "pid": "72/2980"
+    },
+    {
+     "name": "Gregory B. Zyner",
+     "pid": "33/1085"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ZhouK95",
+   "title": "High Speed DCT/IDCT Using a Pipelined CORDIC Algorithm.",
+   "pages": "180-187",
+   "doi": "10.1109/ARITH.1995.465361",
+   "url": "",
+   "authors": [
+    {
+     "name": "Feng Zhou",
+     "pid": "21/6430"
+    },
+    {
+     "name": "Peter Kornerup",
+     "pid": "03/5202"
+    }
+   ]
+  }
+ ]
+}

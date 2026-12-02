@@ -1,0 +1,540 @@
+{
+ "n": 33,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith2026.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/AokiT26",
+   "title": "Explicit Correction Probabilities for Montgomery Multiplication via Arithmetic Analysis.",
+   "pages": "121-128",
+   "doi": "10.1109/ARITH69512.2026.00025",
+   "url": "",
+   "authors": [
+    {
+     "name": "Daichi Aoki",
+     "pid": "131/3964"
+    },
+    {
+     "name": "Tsuyoshi Takagi",
+     "pid": "t/TsuyoshiTakagi"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BonnetainGK26",
+   "title": "Quantum Algorithms for Exponentiation in a Group.",
+   "pages": "175-182",
+   "doi": "10.1109/ARITH69512.2026.00032",
+   "url": "",
+   "authors": [
+    {
+     "name": "Xavier Bonnetain",
+     "pid": "205/0210"
+    },
+    {
+     "name": "Pierrick Gaudry",
+     "pid": "94/2869"
+    },
+    {
+     "name": "Medhi Kermaoui",
+     "pid": "450/0117"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BrisebarreHLMR26",
+   "title": "Correctly Rounded Vector Implementation of the Exponential Function in Binary64 Arithmetic.",
+   "pages": "105-112",
+   "doi": "10.1109/ARITH69512.2026.00023",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nicolas Brisebarre",
+     "pid": "71/5350"
+    },
+    {
+     "name": "Tom Hubrecht",
+     "pid": "372/4687"
+    },
+    {
+     "name": "Christoph Quirin Lauter",
+     "pid": "16/4680"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    },
+    {
+     "name": "Kristalys Ruiz-Rohena",
+     "pid": "361/7447"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ChengYCYWCL26",
+   "title": "A Hardware-Efficient Training-Oriented Quadratic Approximation Softmax for Transformers.",
+   "pages": "49-56",
+   "doi": "10.1109/ARITH69512.2026.00016",
+   "url": "",
+   "authors": [
+    {
+     "name": "Zehao Cheng",
+     "pid": "450/0102"
+    },
+    {
+     "name": "Weichao Yi",
+     "pid": "255/8929"
+    },
+    {
+     "name": "Hui Chen 0015",
+     "pid": "12/417-15"
+    },
+    {
+     "name": "Chenggang Yan 0002",
+     "pid": "315/0827-2"
+    },
+    {
+     "name": "Bi Wu 0002",
+     "pid": "99/10047-2"
+    },
+    {
+     "name": "Ke Chen 0018",
+     "pid": "47/6529-18"
+    },
+    {
+     "name": "Weiqiang Liu 0001",
+     "pid": "03/2089-1"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DebelleTB26",
+   "title": "RNS Base Extension Through Operand Scaling on FPGA for Large Integers.",
+   "pages": "137-144",
+   "doi": "10.1109/ARITH69512.2026.00027",
+   "url": "",
+   "authors": [
+    {
+     "name": "Émilie Debelle",
+     "pid": "450/0057"
+    },
+    {
+     "name": "Arnaud Tisserand",
+     "pid": "22/3864"
+    },
+    {
+     "name": "Karim Bigou",
+     "pid": "132/6973"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DoeraeneS26",
+   "title": "64-Bit Integer Division for the Javascript Platform.",
+   "pages": "9-16",
+   "doi": "10.1109/ARITH69512.2026.00011",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sébastien Doeraene",
+     "pid": "163/0078"
+    },
+    {
+     "name": "Tobias Schlatter",
+     "pid": "39/4043"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/FerrereZLA26",
+   "title": "Vectorized Fused Dot Product.",
+   "pages": "153-160",
+   "doi": "10.1109/ARITH69512.2026.00029",
+   "url": "",
+   "authors": [
+    {
+     "name": "Thomas Ferrere",
+     "pid": "450/0120"
+    },
+    {
+     "name": "Jeremy Zolnai-Lucas",
+     "pid": "450/0044"
+    },
+    {
+     "name": "Tai Li",
+     "pid": "52/2387"
+    },
+    {
+     "name": "Adedotun Adeyemo",
+     "pid": "154/0652"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/FitzgibbonWS26",
+   "title": "Novel Aspects of IEEE SA P3109 Arithmetic Formats for Machine Learning.",
+   "pages": "25-32",
+   "doi": "10.1109/ARITH69512.2026.00013",
+   "url": "",
+   "authors": [
+    {
+     "name": "Andrew Fitzgibbon",
+     "pid": "439/6860"
+    },
+    {
+     "name": "Christoph M. Wintersteiger",
+     "pid": "17/3100"
+    },
+    {
+     "name": "Jeffrey Sarnoff",
+     "pid": "439/7542"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GorodeckyS26",
+   "title": "LUT-Oriented Boolean Decomposition for Efficient Arithmetic on FPGAs and ASICs.",
+   "pages": "81-88",
+   "doi": "10.1109/ARITH69512.2026.00020",
+   "url": "",
+   "authors": [
+    {
+     "name": "Danila A. Gorodecky",
+     "pid": "131/6664"
+    },
+    {
+     "name": "Leonel Sousa",
+     "pid": "s/LeonelSousa"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HubrechtM26",
+   "title": "Verifying Code That Uses Error-Free Transformations.",
+   "pages": "57-64",
+   "doi": "10.1109/ARITH69512.2026.00017",
+   "url": "",
+   "authors": [
+    {
+     "name": "Tom Hubrecht",
+     "pid": "372/4687"
+    },
+    {
+     "name": "Guillaume Melquiond",
+     "pid": "20/5309"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/JeannerodJLM26",
+   "title": "Extended-Precision FMA Under Parameterized Double-Word Overlap: Tight Error Bounds and Examples.",
+   "pages": "17-24",
+   "doi": "10.1109/ARITH69512.2026.00012",
+   "url": "",
+   "authors": [
+    {
+     "name": "Claude-Pierre Jeannerod",
+     "pid": "39/4442"
+    },
+    {
+     "name": "Mioara Joldes",
+     "pid": "33/7693"
+    },
+    {
+     "name": "Nicolas Louvet",
+     "pid": "82/5196"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KleinekathoferWDD26",
+   "title": "A Conflict-Aware Learning Approach to SCA Verification for MAC Architectures.",
+   "pages": "65-72",
+   "doi": "10.1109/ARITH69512.2026.00018",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jan Kleinekathöfer",
+     "pid": "277/2059"
+    },
+    {
+     "name": "Lennart Weingarten",
+     "pid": "348/3599"
+    },
+    {
+     "name": "Kamalika Datta",
+     "pid": "24/11161"
+    },
+    {
+     "name": "Rolf Drechsler",
+     "pid": "d/RolfDrechsler"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LarssonEdeforsB26",
+   "title": "Efficacy of Pipelining to Reduce Energy of Floating-Point Adders and Multipliers.",
+   "pages": "1-6",
+   "doi": "10.1109/ARITH69512.2026.00030",
+   "url": "",
+   "authors": [
+    {
+     "name": "Per Larsson-Edefors",
+     "pid": "80/3712"
+    },
+    {
+     "name": "Erik Börjeson",
+     "pid": "265/0772"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LefevreLZ26",
+   "title": "Computing Hard-to-Round Cases of Sin, Cos, Tan in Double Precision.",
+   "pages": "113-120",
+   "doi": "10.1109/ARITH69512.2026.00024",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vincent Lefèvre",
+     "pid": "47/3864"
+    },
+    {
+     "name": "Tue Ly",
+     "pid": "06/8652"
+    },
+    {
+     "name": "Paul Zimmermann 0001",
+     "pid": "z/PZimmermann"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LindbergG26",
+   "title": "Approximating Floating-Point Addition Using the Geometric Mean.",
+   "pages": "89-96",
+   "doi": "10.1109/ARITH69512.2026.00021",
+   "url": "",
+   "authors": [
+    {
+     "name": "Theodor Lindberg",
+     "pid": "380/7184"
+    },
+    {
+     "name": "Oscar Gustafsson",
+     "pid": "70/3849"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LiuYLSMWSHH26",
+   "title": "TensorGauge: A Pre-Silicon End-to-End Framework for Quantifying Numerical Effects of Tensor Core Microarchitecture in GEMM.",
+   "pages": "145-152",
+   "doi": "10.1109/ARITH69512.2026.00028",
+   "url": "",
+   "authors": [
+    {
+     "name": "Wei Liu 0305",
+     "pid": "49/3283-305"
+    },
+    {
+     "name": "Yi Yu",
+     "pid": "99/111"
+    },
+    {
+     "name": "Qianliang Liu",
+     "pid": "359/5408"
+    },
+    {
+     "name": "Xiaoyou Song",
+     "pid": "450/0073"
+    },
+    {
+     "name": "Mingyuan Ma",
+     "pid": "210/2509"
+    },
+    {
+     "name": "Yuhan Wang",
+     "pid": "60/6089"
+    },
+    {
+     "name": "Haonan Sun",
+     "pid": "198/6151"
+    },
+    {
+     "name": "Yumin Hou",
+     "pid": "194/2204"
+    },
+    {
+     "name": "Hu He 0001",
+     "pid": "48/4498-1"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MiaoPBLV26",
+   "title": "Area-Efficient LUT-Based Multipliers for AMD Versal FPGAs.",
+   "pages": "73-80",
+   "doi": "10.1109/ARITH69512.2026.00019",
+   "url": "",
+   "authors": [
+    {
+     "name": "Zetao Miao",
+     "pid": "429/9025"
+    },
+    {
+     "name": "Xander Pottier",
+     "pid": "392/4871"
+    },
+    {
+     "name": "Jonas Bertels",
+     "pid": "348/5401"
+    },
+    {
+     "name": "Wouter Legiest",
+     "pid": "345/1724"
+    },
+    {
+     "name": "Ingrid Verbauwhede",
+     "pid": "92/16"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MorrisonK26",
+   "title": "The Table Maker's Quantum Search.",
+   "pages": "167-174",
+   "doi": "10.1109/ARITH69512.2026.00031",
+   "url": "",
+   "authors": [
+    {
+     "name": "Benjamin C. A. Morrison",
+     "pid": "272/9068"
+    },
+    {
+     "name": "Stefanos Kourtis",
+     "pid": "205/3237"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ParkLN26",
+   "title": "Odd but Error-Free FastTwoSum.",
+   "pages": "1-8",
+   "doi": "10.1109/ARITH69512.2026.00010",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sehyeok Park",
+     "pid": "120/9168"
+    },
+    {
+     "name": "Jay P. Lim",
+     "pid": "219/9089"
+    },
+    {
+     "name": "Santosh Nagarakatte",
+     "pid": "57/1735"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/PrasadBRCB26",
+   "title": "FMA Is (Almost) All You Need: Sharing FMA Resources for Linear and Nonlinear Function Acceleration in Attention-Based Networks.",
+   "pages": "33-40",
+   "doi": "10.1109/ARITH69512.2026.00014",
+   "url": "",
+   "authors": [
+    {
+     "name": "Arpan Suravi Prasad",
+     "pid": "213/3166"
+    },
+    {
+     "name": "Andrea Belano",
+     "pid": "394/9019"
+    },
+    {
+     "name": "Davide Rossi 0001",
+     "pid": "43/2815-1"
+    },
+    {
+     "name": "Francesco Conti 0001",
+     "pid": "50/8932-1"
+    },
+    {
+     "name": "Luca Benini",
+     "pid": "b/LucaBenini"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/VasilasVVV26",
+   "title": "Exploration of High-Speed Modulo $2{n}-1$ Adders.",
+   "pages": "129-136",
+   "doi": "10.1109/ARITH69512.2026.00026",
+   "url": "",
+   "authors": [
+    {
+     "name": "Konstantinos Vasilas",
+     "pid": "450/0123"
+    },
+    {
+     "name": "Theofanis Vergos",
+     "pid": "414/4009"
+    },
+    {
+     "name": "Polykarpos Vergos",
+     "pid": "414/4096"
+    },
+    {
+     "name": "Haridimos T. Vergos",
+     "pid": "40/1531"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ZhouGCL26",
+   "title": "A Word-Level Multi-Precision Systolic Array Architecture for Accelerating Deep Neural Networks.",
+   "pages": "41-48",
+   "doi": "10.1109/ARITH69512.2026.00015",
+   "url": "",
+   "authors": [
+    {
+     "name": "Xinjun Zhou",
+     "pid": "280/0983"
+    },
+    {
+     "name": "Fen Ge",
+     "pid": "158/7560"
+    },
+    {
+     "name": "Hui Chen 0015",
+     "pid": "12/417-15"
+    },
+    {
+     "name": "Weiqiang Liu 0001",
+     "pid": "03/2089-1"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Zimmermann26",
+   "title": "The GNU Libc Atanh is Correctly Rounded.",
+   "pages": "97-104",
+   "doi": "10.1109/ARITH69512.2026.00022",
+   "url": "",
+   "authors": [
+    {
+     "name": "Paul Zimmermann 0001",
+     "pid": "z/PZimmermann"
+    }
+   ]
+  }
+ ]
+}

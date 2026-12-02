@@ -1,0 +1,799 @@
+{
+ "n": 17,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith2005.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/AdharapurapuE05",
+   "title": "A Linear-System Operator Based Scheme for Evaluation of Multinomials.",
+   "pages": "249-256",
+   "doi": "10.1109/ARITH.2005.8",
+   "url": "",
+   "authors": [
+    {
+     "name": "Pavan Adharapurapu",
+     "pid": "91/5212"
+    },
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/AharoniAMNNZ05",
+   "title": "Solving Constraints on the Invisible Bits of the Intermediate Result for Floating-Point Verification.",
+   "pages": "76-83",
+   "doi": "10.1109/ARITH.2005.38",
+   "url": "",
+   "authors": [
+    {
+     "name": "Merav Aharoni",
+     "pid": "42/3991"
+    },
+    {
+     "name": "Sigal Asaf",
+     "pid": "47/1652"
+    },
+    {
+     "name": "Ron Maharik",
+     "pid": "75/889"
+    },
+    {
+     "name": "Ilan Nehama",
+     "pid": "08/2971"
+    },
+    {
+     "name": "Ilya Nikulshin",
+     "pid": "09/1090"
+    },
+    {
+     "name": "Abraham Ziv",
+     "pid": "53/3586"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/AnteloLMN05",
+   "title": "Low Latency Digit-Recurrence Reciprocal and Square-Root Reciprocal Algorithm and Architecture.",
+   "pages": "147-154",
+   "doi": "10.1109/ARITH.2005.29",
+   "url": "",
+   "authors": [
+    {
+     "name": "Elisardo Antelo",
+     "pid": "48/2572"
+    },
+    {
+     "name": "Tomás Lang",
+     "pid": "55/6764"
+    },
+    {
+     "name": "Paolo Montuschi",
+     "pid": "68/2893"
+    },
+    {
+     "name": "Alberto Nannarelli",
+     "pid": "34/1571"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/AnteloV05",
+   "title": "Low Latency Pipelined Circular CORDIC.",
+   "pages": "280-287",
+   "doi": "10.1109/ARITH.2005.30",
+   "url": "",
+   "authors": [
+    {
+     "name": "Elisardo Antelo",
+     "pid": "48/2572"
+    },
+    {
+     "name": "Julio Villalba",
+     "pid": "31/4679"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Arnold05",
+   "title": "The Residue Logarithmic Number System: Theory and Implementation.",
+   "pages": "196-205",
+   "doi": "10.1109/ARITH.2005.44",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mark G. Arnold",
+     "pid": "56/1934"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BajardIJ05",
+   "title": "Parallel Montgomery Multiplication in GF(2k) Using Trinomial Residue Arithmetic.",
+   "pages": "164-171",
+   "doi": "10.1109/ARITH.2005.34",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean-Claude Bajard",
+     "pid": "71/570"
+    },
+    {
+     "name": "Laurent Imbert",
+     "pid": "57/4865"
+    },
+    {
+     "name": "Graham A. Jullien",
+     "pid": "33/6775"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BajardIP05",
+   "title": "Arithmetic Operations in the Polynomial Modular Number System.",
+   "pages": "206-213",
+   "doi": "10.1109/ARITH.2005.11",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean-Claude Bajard",
+     "pid": "71/570"
+    },
+    {
+     "name": "Laurent Imbert",
+     "pid": "57/4865"
+    },
+    {
+     "name": "Thomas Plantard",
+     "pid": "15/5348"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BoldoM05",
+   "title": "Some Functions Computable with a Fused-Mac.",
+   "pages": "52-58",
+   "doi": "10.1109/ARITH.2005.39",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sylvie Boldo",
+     "pid": "91/6208"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BrisebarreM05",
+   "title": "Correctly Rounded Multiplication by Arbitrary Precision Constants.",
+   "pages": "13-20",
+   "doi": "10.1109/ARITH.2005.13",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nicolas Brisebarre",
+     "pid": "71/5350"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BrugueraL05",
+   "title": "Floating-Point Fused Multiply-Add: Reduced Latency for Floating-Point Addition.",
+   "pages": "42-51",
+   "doi": "10.1109/ARITH.2005.22",
+   "url": "",
+   "authors": [
+    {
+     "name": "Javier D. Bruguera",
+     "pid": "89/806"
+    },
+    {
+     "name": "Tomás Lang",
+     "pid": "55/6764"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ChaniotakisKP05",
+   "title": "Long Number Bit-Serial Squarers.",
+   "pages": "29-36",
+   "doi": "10.1109/ARITH.2005.28",
+   "url": "",
+   "authors": [
+    {
+     "name": "E. Chaniotakis",
+     "pid": "73/3810"
+    },
+    {
+     "name": "Paraskevas Kalivas",
+     "pid": "91/3078"
+    },
+    {
+     "name": "Kiamal Z. Pekmestzi",
+     "pid": "03/1577"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ChoiS05",
+   "title": "Parallel Prefix Adder Design with Matrix Representation.",
+   "pages": "90-98",
+   "doi": "10.1109/ARITH.2005.35",
+   "url": "",
+   "authors": [
+    {
+     "name": "Youngmoon Choi",
+     "pid": "90/2790"
+    },
+    {
+     "name": "Earl E. Swartzlander Jr.",
+     "pid": "35/4911"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DaumasMM05",
+   "title": "Guaranteed Proofs Using Interval Arithmetic.",
+   "pages": "188-195",
+   "doi": "10.1109/ARITH.2005.25",
+   "url": "",
+   "authors": [
+    {
+     "name": "Marc Daumas",
+     "pid": "62/4618"
+    },
+    {
+     "name": "Guillaume Melquiond",
+     "pid": "20/5309"
+    },
+    {
+     "name": "César A. Muñoz",
+     "pid": "26/2079"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DinechinEG05",
+   "title": "Towards the Post-Ultimate libm.",
+   "pages": "288-295",
+   "doi": "10.1109/ARITH.2005.46",
+   "url": "",
+   "authors": [
+    {
+     "name": "Florent de Dinechin",
+     "pid": "74/1204"
+    },
+    {
+     "name": "Alexey V. Ershov",
+     "pid": "63/5246"
+    },
+    {
+     "name": "Nicolas Gast",
+     "pid": "64/4367"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ErleSS05",
+   "title": "Decimal Multiplication with Efficient Partial Product Generation.",
+   "pages": "21-28",
+   "doi": "10.1109/ARITH.2005.15",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mark A. Erle",
+     "pid": "01/5737"
+    },
+    {
+     "name": "Eric M. Schwarz",
+     "pid": "34/1836"
+    },
+    {
+     "name": "Michael J. Schulte",
+     "pid": "s/MichaelJSchulte"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GolliverMOSSB05",
+   "title": "Pain versus Gain in the Hardware Design of FPUs and Supercomputers.",
+   "pages": "39",
+   "doi": "10.1109/ARITH.2005.33",
+   "url": "",
+   "authors": [
+    {
+     "name": "Roger A. Golliver",
+     "pid": "45/6662"
+    },
+    {
+     "name": "Silvia M. Müller",
+     "pid": "41/6682"
+    },
+    {
+     "name": "Stuart F. Oberman",
+     "pid": "23/4674"
+    },
+    {
+     "name": "Martin S. Schmookler",
+     "pid": "02/4072"
+    },
+    {
+     "name": "Debjit Das Sarma",
+     "pid": "94/955"
+    },
+    {
+     "name": "Andrew Beaumont-Smith",
+     "pid": "26/2327"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HarrisKAMH05",
+   "title": "An Improved Unified Scalable Radix-2 Montgomery Multiplier.",
+   "pages": "172-178",
+   "doi": "10.1109/ARITH.2005.9",
+   "url": "",
+   "authors": [
+    {
+     "name": "David Money Harris",
+     "pid": "36/5748"
+    },
+    {
+     "name": "Ram Krishnamurthy 0001",
+     "pid": "19/6426-1"
+    },
+    {
+     "name": "Mark A. Anders 0001",
+     "pid": "03/845-1"
+    },
+    {
+     "name": "Sanu Mathew",
+     "pid": "15/5597"
+    },
+    {
+     "name": "Steven Hsu",
+     "pid": "21/4709"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HoughHKRST05",
+   "title": "Arithmetic Interactions: From Hardware to Applications.",
+   "pages": "87",
+   "doi": "10.1109/ARITH.2005.10",
+   "url": "",
+   "authors": [
+    {
+     "name": "David Hough 0001",
+     "pid": "42/305"
+    },
+    {
+     "name": "Bill Hay",
+     "pid": "77/5404"
+    },
+    {
+     "name": "Jeff Kidder",
+     "pid": "28/1224"
+    },
+    {
+     "name": "E. Jason Riedy",
+     "pid": "43/51"
+    },
+    {
+     "name": "Guy L. Steele Jr.",
+     "pid": "s/GuyLSteeleJr"
+    },
+    {
+     "name": "Jim Thomas 0004",
+     "pid": "330/3847-4"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KornerupM05",
+   "title": "Single Precision Reciprocals by Multipartite Table Lookup.",
+   "pages": "240-248",
+   "doi": "10.1109/ARITH.2005.37",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter Kornerup",
+     "pid": "03/5202"
+    },
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Lefevre05",
+   "title": "New Results on the Distance between a Segment and Z2. Application to the Exact Rounding.",
+   "pages": "68-75",
+   "doi": "10.1109/ARITH.2005.32",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vincent Lefèvre",
+     "pid": "47/3864"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MacchettiD05",
+   "title": "Quasi-Pipelined Hash Circuits.",
+   "pages": "222-229",
+   "doi": "10.1109/ARITH.2005.36",
+   "url": "",
+   "authors": [
+    {
+     "name": "Marco Macchetti",
+     "pid": "91/3195"
+    },
+    {
+     "name": "Luigi Dadda",
+     "pid": "15/6862"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Markstein05",
+   "title": "A Fast-Start Method for Computing the Inverse Tangent.",
+   "pages": "266-271",
+   "doi": "10.1109/ARITH.2005.5",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter W. Markstein",
+     "pid": "91/1465"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MatulaFT05",
+   "title": "Table Lookup Structures for Multiplicative Inverses Modulo 2k.",
+   "pages": "156-163",
+   "doi": "10.1109/ARITH.2005.43",
+   "url": "",
+   "authors": [
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    },
+    {
+     "name": "Alex Fit-Florea",
+     "pid": "20/1030"
+    },
+    {
+     "name": "Mitchell Aaron Thornton",
+     "pid": "t/MitchellAThornton"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MullerJOTCMNTNYMD05",
+   "title": "The Vector Floating-Point Unit in a Synergistic Processor Element of a CELL Processor.",
+   "pages": "59-67",
+   "doi": "10.1109/ARITH.2005.45",
+   "url": "",
+   "authors": [
+    {
+     "name": "Silvia M. Müller",
+     "pid": "41/6682"
+    },
+    {
+     "name": "Christian Jacobi 0002",
+     "pid": "j/CJacobi2"
+    },
+    {
+     "name": "Hwa-Joon Oh",
+     "pid": "27/1617"
+    },
+    {
+     "name": "Kevin D. Tran",
+     "pid": "20/3174"
+    },
+    {
+     "name": "Scott R. Cottier",
+     "pid": "75/3237"
+    },
+    {
+     "name": "Brad W. Michael",
+     "pid": "22/5593"
+    },
+    {
+     "name": "Hiroo Nishikawa",
+     "pid": "51/5105"
+    },
+    {
+     "name": "Yonetaro Totsuka",
+     "pid": "68/4316"
+    },
+    {
+     "name": "Tatsuya Namatame",
+     "pid": "10/5926"
+    },
+    {
+     "name": "Naoka Yano",
+     "pid": "03/256"
+    },
+    {
+     "name": "Takashi Machida",
+     "pid": "87/2464"
+    },
+    {
+     "name": "Sang H. Dhong",
+     "pid": "31/3397"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MullerTDM05",
+   "title": "Division by Constant for the ST100 DSP Microprocessor.",
+   "pages": "124-130",
+   "doi": "10.1109/ARITH.2005.17",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    },
+    {
+     "name": "Arnaud Tisserand",
+     "pid": "22/3864"
+    },
+    {
+     "name": "Benoît Dupont de Dinechin",
+     "pid": "47/6611"
+    },
+    {
+     "name": "Christophe Monat",
+     "pid": "72/4281"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ObermanS05",
+   "title": "A High-Performance Area-Efficient Multifunction Interpolator.",
+   "pages": "272-279",
+   "doi": "10.1109/ARITH.2005.7",
+   "url": "",
+   "authors": [
+    {
+     "name": "Stuart F. Oberman",
+     "pid": "23/4674"
+    },
+    {
+     "name": "Michael Y. Siu",
+     "pid": "40/5136"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/PhatakG05",
+   "title": "Fast Modular Reduction for Large Wordlengths via One Linear and One Cyclic Convolution.",
+   "pages": "179-186",
+   "doi": "10.1109/ARITH.2005.21",
+   "url": "",
+   "authors": [
+    {
+     "name": "Dhananjay S. Phatak",
+     "pid": "33/2901"
+    },
+    {
+     "name": "Tom Goff",
+     "pid": "37/1072"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Robison05",
+   "title": "N-Bit Unsigned Division via N-Bit Multiply-Add.",
+   "pages": "131-139",
+   "doi": "10.1109/ARITH.2005.31",
+   "url": "",
+   "authors": [
+    {
+     "name": "Arch D. Robison",
+     "pid": "67/929"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Seidel05",
+   "title": "High-Radix Implementation of IEEE Floating-Point Addition.",
+   "pages": "99-106",
+   "doi": "10.1109/ARITH.2005.26",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter-Michael Seidel",
+     "pid": "s/PMSeidel"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/StehleZ05",
+   "title": "Gal's Accurate Tables Method Revisited.",
+   "pages": "257-264",
+   "doi": "10.1109/ARITH.2005.24",
+   "url": "",
+   "authors": [
+    {
+     "name": "Damien Stehlé",
+     "pid": "03/2822"
+    },
+    {
+     "name": "Paul Zimmermann 0001",
+     "pid": "z/PZimmermann"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/TakagiKT05",
+   "title": "A Hardware Algorithm for Integer Division.",
+   "pages": "140-146",
+   "doi": "10.1109/ARITH.2005.6",
+   "url": "",
+   "authors": [
+    {
+     "name": "Naofumi Takagi",
+     "pid": "47/3300"
+    },
+    {
+     "name": "Shunsuke Kadowaki",
+     "pid": "33/125"
+    },
+    {
+     "name": "Kazuyoshi Takagi",
+     "pid": "25/599"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/WahidDJ05",
+   "title": "Error-Free Computation of 8x8 2-D DCT and IDCT Using Two-Dimensional Algebraic Integer Quantization.",
+   "pages": "214-221",
+   "doi": "10.1109/ARITH.2005.20",
+   "url": "",
+   "authors": [
+    {
+     "name": "Khan Wahid",
+     "pid": "20/6872"
+    },
+    {
+     "name": "Vassil S. Dimitrov",
+     "pid": "02/6940"
+    },
+    {
+     "name": "Graham A. Jullien",
+     "pid": "33/6775"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/WalterS05",
+   "title": "Data Dependent Power Use in Multipliers.",
+   "pages": "4-12",
+   "doi": "10.1109/ARITH.2005.14",
+   "url": "",
+   "authors": [
+    {
+     "name": "Colin D. Walter",
+     "pid": "39/4541"
+    },
+    {
+     "name": "David Samyde",
+     "pid": "76/4909"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/WaltersS05",
+   "title": "Efficient Function Approximation Using Truncated Multipliers and Squarers.",
+   "pages": "232-239",
+   "doi": "10.1109/ARITH.2005.18",
+   "url": "",
+   "authors": [
+    {
+     "name": "E. George Walters III",
+     "pid": "80/1220"
+    },
+    {
+     "name": "Michael J. Schulte",
+     "pid": "s/MichaelJSchulte"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/WoK05",
+   "title": "Synthesis of Saturating Counters Using Traditional and Non-Traditional Basic Counters.",
+   "pages": "114-121",
+   "doi": "10.1109/ARITH.2005.42",
+   "url": "",
+   "authors": [
+    {
+     "name": "Zhaojun Wo",
+     "pid": "92/6756"
+    },
+    {
+     "name": "Israel Koren",
+     "pid": "26/6860"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/X05",
+   "title": "Forword.",
+   "pages": "",
+   "doi": "10.1109/ARITH.2005.23",
+   "url": "",
+   "authors": []
+  },
+  {
+   "key": "conf/arith/X05a",
+   "title": "Dedication.",
+   "pages": "",
+   "doi": "10.1109/ARITH.2005.16",
+   "url": "",
+   "authors": []
+  },
+  {
+   "key": "conf/arith/X05b",
+   "title": "Steering Committee.",
+   "pages": "",
+   "doi": "10.1109/ARITH.2005.40",
+   "url": "",
+   "authors": [],
+   "kind": "front"
+  },
+  {
+   "key": "conf/arith/X05c",
+   "title": "Symposium Committee.",
+   "pages": "",
+   "doi": "10.1109/ARITH.2005.41",
+   "url": "",
+   "authors": [],
+   "kind": "front"
+  },
+  {
+   "key": "conf/arith/X05d",
+   "title": "List of Referees.",
+   "pages": "",
+   "doi": "10.1109/ARITH.2005.27",
+   "url": "",
+   "authors": []
+  },
+  {
+   "key": "conf/arith/ZeydelKO05",
+   "title": "Efficient Mapping of Addition Recurrence Algorithms in CMOS.",
+   "pages": "107-113",
+   "doi": "10.1109/ARITH.2005.19",
+   "url": "",
+   "authors": [
+    {
+     "name": "Bart R. Zeydel",
+     "pid": "95/5008"
+    },
+    {
+     "name": "Theo T. J. H. Kluter",
+     "pid": "k/TiesKluter"
+    },
+    {
+     "name": "Vojin G. Oklobdzija",
+     "pid": "22/1080"
+    }
+   ]
+  }
+ ]
+}

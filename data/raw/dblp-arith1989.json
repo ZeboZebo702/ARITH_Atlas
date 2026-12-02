@@ -1,0 +1,511 @@
+{
+ "n": 9,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith1989.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/Ahmed89",
+   "title": "Efficient elementary function generation with multipliers.",
+   "pages": "52-59",
+   "doi": "10.1109/ARITH.1989.72809",
+   "url": "",
+   "authors": [
+    {
+     "name": "Hassan M. Ahmed",
+     "pid": "02/3092"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ArnoldBCC89",
+   "title": "Redundant logarithmic number systems.",
+   "pages": "144-151",
+   "doi": "10.1109/ARITH.1989.72820",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mark G. Arnold",
+     "pid": "56/1934"
+    },
+    {
+     "name": "Thomas A. Bailey",
+     "pid": "55/1528"
+    },
+    {
+     "name": "John R. Cowles",
+     "pid": "76/2875"
+    },
+    {
+     "name": "Jerry J. Cupal",
+     "pid": "16/3581"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/AzmiL89",
+   "title": "On a tapered floating point system.",
+   "pages": "2-9",
+   "doi": "10.1109/ARITH.1989.72803",
+   "url": "",
+   "authors": [
+    {
+     "name": "Aqil M. Azmi",
+     "pid": "49/11065"
+    },
+    {
+     "name": "Fabrizio Lombardi",
+     "pid": "l/FabrizioLombardi"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BrackertEW89",
+   "title": "Design of an on-line multiply-add module for recursive digital filters.",
+   "pages": "34-41",
+   "doi": "10.1109/ARITH.1989.72807",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ralph Hans Brackert Jr.",
+     "pid": "57/11066"
+    },
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    },
+    {
+     "name": "Alan N. Willson Jr.",
+     "pid": "w/AlanNWillsonJr"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Carter89",
+   "title": "Cascade: hardware for high/variable precision arithmetic.",
+   "pages": "184-191",
+   "doi": "10.1109/ARITH.1989.72825",
+   "url": "",
+   "authors": [
+    {
+     "name": "Tony M. Carter",
+     "pid": "c/TonyMCarter"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ChanS89",
+   "title": "Analysis and design of CMOS Manchester adders with variable carry-skip.",
+   "pages": "86-95",
+   "doi": "10.1109/ARITH.1989.72813",
+   "url": "",
+   "authors": [
+    {
+     "name": "Pak K. Chan",
+     "pid": "36/2354"
+    },
+    {
+     "name": "Martine D. F. Schlag",
+     "pid": "s/MartineDFSchlag"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Dadda89",
+   "title": "Polyphase convolvers.",
+   "pages": "78-85",
+   "doi": "10.1109/ARITH.1989.72812",
+   "url": "",
+   "authors": [
+    {
+     "name": "Luigi Dadda",
+     "pid": "15/6862"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DupratHM89",
+   "title": "Some results about on-line computation of functions.",
+   "pages": "112-118",
+   "doi": "10.1109/ARITH.1989.72816",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean Duprat",
+     "pid": "23/6399"
+    },
+    {
+     "name": "Yvan Herreros",
+     "pid": "32/2345"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ElleithyBL89",
+   "title": "θ(logN) architectures for RNS arithmetic decoding.",
+   "pages": "202-209",
+   "doi": "10.1109/ARITH.1989.72827",
+   "url": "",
+   "authors": [
+    {
+     "name": "Khaled M. Elleithy",
+     "pid": "04/3246"
+    },
+    {
+     "name": "Magdy A. Bayoumi",
+     "pid": "b/MagdyABayoumi"
+    },
+    {
+     "name": "K. P. Lee",
+     "pid": "60/2104"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ErcegovacL89",
+   "title": "Radix-4 square root without initial PLA.",
+   "pages": "162-168",
+   "doi": "10.1109/ARITH.1989.72822",
+   "url": "",
+   "authors": [
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    },
+    {
+     "name": "Tomás Lang",
+     "pid": "55/6764"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ErcegovacL89a",
+   "title": "On-the-fly rounding for division and square root.",
+   "pages": "169-173",
+   "doi": "10.1109/ARITH.1989.72823",
+   "url": "",
+   "authors": [
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    },
+    {
+     "name": "Tomás Lang",
+     "pid": "55/6764"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Fandrianto89",
+   "title": "Algorithm for high speed shared radix 8 division and radix 8 square root.",
+   "pages": "68-75",
+   "doi": "10.1109/ARITH.1989.72811",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jan Fandrianto",
+     "pid": "55/5229"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/FowlerS89",
+   "title": "An accurate, high speed implementation of division by reciprocal approximation.",
+   "pages": "60-67",
+   "doi": "10.1109/ARITH.1989.72810",
+   "url": "",
+   "authors": [
+    {
+     "name": "D. L. Fowler",
+     "pid": "25/1290"
+    },
+    {
+     "name": "James E. Smith 0001",
+     "pid": "17/1987-1"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Gamberger89",
+   "title": "Incompletely specified numbers in the residue number system-definition and applications.",
+   "pages": "210-215",
+   "doi": "10.1109/ARITH.1989.72828",
+   "url": "",
+   "authors": [
+    {
+     "name": "Dragan Gamberger",
+     "pid": "33/1219"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GuyotHM89",
+   "title": "JANUS, an on-line multiplier/divider for manipulating large numbers.",
+   "pages": "106-111",
+   "doi": "10.1109/ARITH.1989.72815",
+   "url": "",
+   "authors": [
+    {
+     "name": "Alain Guyot",
+     "pid": "96/4908"
+    },
+    {
+     "name": "Yvan Herreros",
+     "pid": "32/2345"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HwangP89",
+   "title": "Optical arithmetic using high-radix symbolic substitution rules.",
+   "pages": "226-232",
+   "doi": "10.1109/ARITH.1989.72830",
+   "url": "",
+   "authors": [
+    {
+     "name": "Kai Hwang 0001",
+     "pid": "85/276-1"
+    },
+    {
+     "name": "Dhabaleswar K. Panda 0001",
+     "pid": "p/DhabaleswarKPanda"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/JohnstoneP89",
+   "title": "Higher radix floating point representations.",
+   "pages": "128-135",
+   "doi": "10.1109/ARITH.1989.72818",
+   "url": "",
+   "authors": [
+    {
+     "name": "Paul Johnstone",
+     "pid": "81/3749"
+    },
+    {
+     "name": "Frederick E. Petry",
+     "pid": "23/3793"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KocC89",
+   "title": "Systolic arrays for integer Chinese remaindering.",
+   "pages": "216-223",
+   "doi": "10.1109/ARITH.1989.72829",
+   "url": "",
+   "authors": [
+    {
+     "name": "Çetin Kaya Koç",
+     "pid": "01/4208"
+    },
+    {
+     "name": "Peter R. Cappello",
+     "pid": "49/4644"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KornerupM89",
+   "title": "Exploiting redundancy in bit-pipelined rational arithmetic.",
+   "pages": "119-126",
+   "doi": "10.1109/ARITH.1989.72817",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter Kornerup",
+     "pid": "03/5202"
+    },
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LewisY89",
+   "title": "Algorithm design for a 30-bit integrated logarithmic processor.",
+   "pages": "192-199",
+   "doi": "10.1109/ARITH.1989.72826",
+   "url": "",
+   "authors": [
+    {
+     "name": "David M. Lewis",
+     "pid": "57/1113"
+    },
+    {
+     "name": "Lawrence K. Yu",
+     "pid": "56/11065"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LinS89",
+   "title": "On-line CORDIC algorithms.",
+   "pages": "26-33",
+   "doi": "10.1109/ARITH.1989.72806",
+   "url": "",
+   "authors": [
+    {
+     "name": "Hai-Xiang Lin",
+     "pid": "l/HaiXiangLin"
+    },
+    {
+     "name": "Henk J. Sips",
+     "pid": "s/HJSips"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LoTR89",
+   "title": "Concurrent error detection in arithmetic and logical operations using Berger codes.",
+   "pages": "233-240",
+   "doi": "10.1109/ARITH.1989.72831",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jien-Chung Lo",
+     "pid": "48/6934"
+    },
+    {
+     "name": "Suchai Thanawastien",
+     "pid": "86/5822"
+    },
+    {
+     "name": "T. R. N. Rao",
+     "pid": "r/TRNRao"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MontuschiC89",
+   "title": "On the efficient implementation of higher radix square root algorithms.",
+   "pages": "154-161",
+   "doi": "10.1109/ARITH.1989.72821",
+   "url": "",
+   "authors": [
+    {
+     "name": "Paolo Montuschi",
+     "pid": "68/2893"
+    },
+    {
+     "name": "Luigi Ciminiera",
+     "pid": "40/5391"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Petkovsek89",
+   "title": "Contiguous digit sets and local roundings.",
+   "pages": "136-143",
+   "doi": "10.1109/ARITH.1989.72819",
+   "url": "",
+   "authors": [
+    {
+     "name": "Marko Petkovsek",
+     "pid": "p/MPetkovsek"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Rishe89",
+   "title": "Lexicographic encoding of numeric data fields.",
+   "pages": "241-246",
+   "doi": "10.1109/ARITH.1989.72832",
+   "url": "",
+   "authors": [
+    {
+     "name": "Naphtali Rishe",
+     "pid": "r/NaphtaliRishe"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SantoroBH89",
+   "title": "Rounding algorithms for IEEE multipliers.",
+   "pages": "176-183",
+   "doi": "10.1109/ARITH.1989.72824",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mark R. Santoro",
+     "pid": "23/11065"
+    },
+    {
+     "name": "Gary Bewick",
+     "pid": "50/1095"
+    },
+    {
+     "name": "Mark A. Horowitz",
+     "pid": "h/MarkHorowitz"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Schwarz89",
+   "title": "Implementing infinite precision arithmetic.",
+   "pages": "10-17",
+   "doi": "10.1109/ARITH.1989.72804",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jerry Schwarz",
+     "pid": "63/11066"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/TuE89",
+   "title": "Design of on-line division unit.",
+   "pages": "42-49",
+   "doi": "10.1109/ARITH.1989.72808",
+   "url": "",
+   "authors": [
+    {
+     "name": "Paul K.-G. Tu",
+     "pid": "13/4731"
+    },
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Turner89",
+   "title": "A software implementation of SLI arithmetic.",
+   "pages": "18-24",
+   "doi": "10.1109/ARITH.1989.72805",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter R. Turner",
+     "pid": "45/5361"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Turrini89",
+   "title": "Optimal group distribution in carry-skip adders.",
+   "pages": "96-103",
+   "doi": "10.1109/ARITH.1989.72814",
+   "url": "",
+   "authors": [
+    {
+     "name": "Silvio Turrini",
+     "pid": "31/11065"
+    }
+   ]
+  }
+ ]
+}

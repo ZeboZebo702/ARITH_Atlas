@@ -1,0 +1,243 @@
+{
+ "n": 30,
+ "source": "programme",
+ "url": "https://arith2023.arithsymposium.org/program.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "note": "Talks of the printed programme that are not papers of the proceedings, and the chairs of its sessions.",
+ "papers": [
+  {
+   "title": "Verified computer arithmetic for cryptography and elsewhere",
+   "kind": "keynote",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2023.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "John Harrison",
+     "pid": "72/960-1",
+     "matched": "same full name"
+    }
+   ]
+  },
+  {
+   "title": "\"Formal for Arithmetic\" and \"Arithmetic for Formal\"",
+   "kind": "keynote",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2023.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Pallab Dasgupta",
+     "pid": "",
+     "matched": "new person (name only)"
+    }
+   ]
+  },
+  {
+   "title": "Industry panel: The Impact of Machine Learning on Computer Arithmetic",
+   "kind": "panel",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2023.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Theo Drane",
+     "pid": "23/10954",
+     "matched": "same full name",
+     "role": "moderator"
+    },
+    {
+     "name": "Brent Boswell",
+     "pid": "",
+     "matched": "new person (name only)"
+    },
+    {
+     "name": "Marius Cornea",
+     "pid": "61/6723",
+     "matched": "same full name"
+    },
+    {
+     "name": "Nicholas Knight",
+     "pid": "31/10956",
+     "matched": "same full name"
+    },
+    {
+     "name": "David Lutz",
+     "pid": "63/5918",
+     "matched": "same surname, compatible first name"
+    },
+    {
+     "name": "Alex Tenca",
+     "pid": "t/AlexandreFTenca",
+     "matched": "same surname, compatible first name"
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Hardware Operators 1",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2023.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Naofumi Takagi",
+     "pid": "47/3300",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Keynote Talk (John Harrison)",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2023.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Marius Cornea",
+     "pid": "61/6723",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Error Analysis and Formal Verification 1",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2023.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Paul Zimmermann",
+     "pid": "z/PZimmermann",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Arithmetic for Cryptography",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2023.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Julio Villalba",
+     "pid": "31/4679",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Error Analysis and Formal Verification 2",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2023.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Eric Schwarz",
+     "pid": "34/1836",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Keynote Talk (Pallab Dasgupta)",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2023.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Theo Drane",
+     "pid": "23/10954",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Arithmetic for AI",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2023.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Florent de Dinechin",
+     "pid": "74/1204",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Function Approximation",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2023.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Guillaume Revy",
+     "pid": "30/2489",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Software/Evaluation 1",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2023.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Mioara Joldes",
+     "pid": "33/7693",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Hardware Operators 2",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2023.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Milos Ercegovac",
+     "pid": "e/MDErcegovac",
+     "matched": "same surname, compatible first name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 9: Software/Evaluation 2",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2023.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Mioara Joldes",
+     "pid": "33/7693",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  }
+ ]
+}

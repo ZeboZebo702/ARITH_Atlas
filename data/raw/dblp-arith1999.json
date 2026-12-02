@@ -1,0 +1,581 @@
+{
+ "n": 14,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith1999.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/AnteloLB99",
+   "title": "Very-High Radix CORDIC Vectoring with Scalings and Selection by Rounding.",
+   "pages": "204-",
+   "doi": "10.1109/ARITH.1999.762846",
+   "url": "",
+   "authors": [
+    {
+     "name": "Elisardo Antelo",
+     "pid": "48/2572"
+    },
+    {
+     "name": "Tomás Lang",
+     "pid": "55/6764"
+    },
+    {
+     "name": "Javier D. Bruguera",
+     "pid": "89/806"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Beaumont-SmithBLL99",
+   "title": "Reduced Latency IEEE Floating-Point Standard Adder Architectures.",
+   "pages": "35-",
+   "doi": "10.1109/ARITH.1999.762826",
+   "url": "",
+   "authors": [
+    {
+     "name": "Andrew Beaumont-Smith",
+     "pid": "26/2327"
+    },
+    {
+     "name": "Neil Burgess",
+     "pid": "54/4203"
+    },
+    {
+     "name": "S. Lefrere",
+     "pid": "85/267"
+    },
+    {
+     "name": "Cheng-Chew Lim",
+     "pid": "41/5720"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BhardwajSC99",
+   "title": "A Reverse Converter for the 4-moduli Superset {2n-1, 2n, 2n+1, 2n+1+1}.",
+   "pages": "168-175",
+   "doi": "10.1109/ARITH.1999.762842",
+   "url": "",
+   "authors": [
+    {
+     "name": "Manish Bhardwaj",
+     "pid": "23/3671"
+    },
+    {
+     "name": "Thambipillai Srikanthan",
+     "pid": "23/1694"
+    },
+    {
+     "name": "Christopher T. Clarke",
+     "pid": "96/839"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BhardwajSC99a",
+   "title": "VLSI Costs of Arithmetic Parallelism: A Residue Reverse Conversion Perspectiv.",
+   "pages": "176-",
+   "doi": "10.1109/ARITH.1999.762843",
+   "url": "",
+   "authors": [
+    {
+     "name": "Manish Bhardwaj",
+     "pid": "23/3671"
+    },
+    {
+     "name": "Thambipillai Srikanthan",
+     "pid": "23/1694"
+    },
+    {
+     "name": "Christopher T. Clarke",
+     "pid": "96/839"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Blum99",
+   "title": "Montgomery Modular Exponentiation on Reconfigurable Hardware.",
+   "pages": "70-77",
+   "doi": "10.1109/ARITH.1999.762831",
+   "url": "",
+   "authors": [
+    {
+     "name": "Thomas Blum",
+     "pid": "99/4122"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Brent99",
+   "title": "Computer Arithmetic - A Programmer's Perspective.",
+   "pages": "2-",
+   "doi": "10.1109/ARITH.1999.10005",
+   "url": "",
+   "authors": [
+    {
+     "name": "Richard P. Brent",
+     "pid": "b/RichardPBrent"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ColemanC99",
+   "title": "A 32-Bit Logarithmic Arithmetic Unit and its Performance Compared to Floating-Point.",
+   "pages": "142-151",
+   "doi": "10.1109/ARITH.1999.762839",
+   "url": "",
+   "authors": [
+    {
+     "name": "John N. Coleman",
+     "pid": "70/193"
+    },
+    {
+     "name": "E. I. Chester",
+     "pid": "50/1641"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Cornea-HaseganGM99",
+   "title": "Correctness Proofs Outline for Newton-Raphson Based Floating-Point Divide and Square Root Algorithms.",
+   "pages": "96-105",
+   "doi": "10.1109/ARITH.1999.762834",
+   "url": "",
+   "authors": [
+    {
+     "name": "Marius A. Cornea-Hasegan",
+     "pid": "87/2755"
+    },
+    {
+     "name": "Roger A. Golliver",
+     "pid": "45/6662"
+    },
+    {
+     "name": "Peter W. Markstein",
+     "pid": "91/1465"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Daumas99",
+   "title": "Multiplications of Floating Point Expansions.",
+   "pages": "250-257",
+   "doi": "10.1109/ARITH.1999.762851",
+   "url": "",
+   "authors": [
+    {
+     "name": "Marc Daumas",
+     "pid": "62/4618"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/EvenS99",
+   "title": "A Comparison of Three Rounding Algorithms for IEEE Floating-Point Multiplication.",
+   "pages": "225-232",
+   "doi": "10.1109/ARITH.1999.762848",
+   "url": "",
+   "authors": [
+    {
+     "name": "Guy Even",
+     "pid": "45/1790"
+    },
+    {
+     "name": "Peter-Michael Seidel",
+     "pid": "s/PMSeidel"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GerwigK99",
+   "title": "Floating-Point Unit in Standard Cell Design with 116 Bit Wide Dataflow.",
+   "pages": "266-",
+   "doi": "10.1109/ARITH.1999.762853",
+   "url": "",
+   "authors": [
+    {
+     "name": "Guenter Gerwig",
+     "pid": "11/2293"
+    },
+    {
+     "name": "Michael Kroener",
+     "pid": "33/6914"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HormigoVZ99",
+   "title": "Interval Sine and Cosine Functions Computation Based on Variable-Precision CORDIC Algorithm.",
+   "pages": "186-193",
+   "doi": "10.1109/ARITH.1999.762844",
+   "url": "",
+   "authors": [
+    {
+     "name": "Javier Hormigo",
+     "pid": "58/7026"
+    },
+    {
+     "name": "Julio Villalba",
+     "pid": "31/4679"
+    },
+    {
+     "name": "Emilio L. Zapata",
+     "pid": "z/EmilioLZapata"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/IordacheM99",
+   "title": "On Infinitely Precise Rounding for Division, Square Root, Reciprocal and Square Root Reciprocal.",
+   "pages": "233-240",
+   "doi": "10.1109/ARITH.1999.762849",
+   "url": "",
+   "authors": [
+    {
+     "name": "Cristina Iordache",
+     "pid": "48/5126"
+    },
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Knowles99",
+   "title": "A Family of Adders.",
+   "pages": "30-34",
+   "doi": "10.1109/ARITH.1999.762825",
+   "url": "",
+   "authors": [
+    {
+     "name": "Simon Knowles",
+     "pid": "57/6859"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Kornerup99",
+   "title": "Necessary and Sufficient Conditions for Parallel, Constant Time Conversion and Addition.",
+   "pages": "152-",
+   "doi": "10.1109/ARITH.1999.762840",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter Kornerup",
+     "pid": "03/5202"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Lewis99",
+   "title": "Complex Logarithmic Number System Arithmetic Using High-Radix Redundant CORDIC Algorithms.",
+   "pages": "194-203",
+   "doi": "10.1109/ARITH.1999.762845",
+   "url": "",
+   "authors": [
+    {
+     "name": "David Lewis",
+     "pid": "80/6593"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LueP99",
+   "title": "Area x Delay (A T) Efficient Multiplier Based on an Intermediate Hybrid Signed-Digit (HSD-1) Representation.",
+   "pages": "216-224",
+   "doi": "10.1109/ARITH.1999.762847",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jeng-Jong J. Lue",
+     "pid": "01/6963"
+    },
+    {
+     "name": "Dhananjay S. Phatak",
+     "pid": "33/2901"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MontuschiL99",
+   "title": "Boosting Very-High Radix Division with Prescaling and Selection by Rounding.",
+   "pages": "52-59",
+   "doi": "10.1109/ARITH.1999.762828",
+   "url": "",
+   "authors": [
+    {
+     "name": "Paolo Montuschi",
+     "pid": "68/2893"
+    },
+    {
+     "name": "Tomás Lang",
+     "pid": "55/6764"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/NannarelliL99",
+   "title": "Low-Power Division: Comparison among Implementations of Radix 4, 8 and 16.",
+   "pages": "60-",
+   "doi": "10.1109/ARITH.1999.762829",
+   "url": "",
+   "authors": [
+    {
+     "name": "Alberto Nannarelli",
+     "pid": "34/1571"
+    },
+    {
+     "name": "Tomás Lang",
+     "pid": "55/6764"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Oberman99",
+   "title": "Floating Point Division and Square Root Algorithms and Implementation in the AMD-K7 Microprocessor.",
+   "pages": "106-115",
+   "doi": "10.1109/ARITH.1999.762835",
+   "url": "",
+   "authors": [
+    {
+     "name": "Stuart F. Oberman",
+     "pid": "23/4674"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Parks99",
+   "title": "Number-Theoretic Test Generation for Directed Rounding.",
+   "pages": "241-",
+   "doi": "10.1109/ARITH.1999.762850",
+   "url": "",
+   "authors": [
+    {
+     "name": "Michael Parks",
+     "pid": "41/3009"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/PhatakK99",
+   "title": "Intermediate Variable Encodings that Enable Multiplexor-Based Implementations of Two Operand Addition.",
+   "pages": "22-29",
+   "doi": "10.1109/ARITH.1999.762824",
+   "url": "",
+   "authors": [
+    {
+     "name": "Dhananjay S. Phatak",
+     "pid": "33/2901"
+    },
+    {
+     "name": "Israel Koren",
+     "pid": "26/6860"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SaedAJ99",
+   "title": "Arithmetic with Signed Analog Digits.",
+   "pages": "134-141",
+   "doi": "10.1109/ARITH.1999.762838",
+   "url": "",
+   "authors": [
+    {
+     "name": "Aryan Saed",
+     "pid": "99/3652"
+    },
+    {
+     "name": "Majid Ahmadi",
+     "pid": "98/6509"
+    },
+    {
+     "name": "Graham A. Jullien",
+     "pid": "33/6775"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SchmooklerAG99",
+   "title": "Series Approximation Methods for Divide and Square Root in the Power3(TM) Processor.",
+   "pages": "116-123",
+   "doi": "10.1109/ARITH.1999.762836",
+   "url": "",
+   "authors": [
+    {
+     "name": "Martin S. Schmookler",
+     "pid": "02/4072"
+    },
+    {
+     "name": "Ramesh C. Agarwal",
+     "pid": "04/1289"
+    },
+    {
+     "name": "Fred G. Gustavson",
+     "pid": "29/6667"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SchmooklerPMTNRSPL99",
+   "title": "A Low-Power, High-Speed Implementation of a PowerPC(tm) Microprocessor Vector Extension.",
+   "pages": "12-",
+   "doi": "10.1109/ARITH.1999.762823",
+   "url": "",
+   "authors": [
+    {
+     "name": "Martin S. Schmookler",
+     "pid": "02/4072"
+    },
+    {
+     "name": "Michael Putrino",
+     "pid": "23/4975"
+    },
+    {
+     "name": "Anh Mather",
+     "pid": "44/4549"
+    },
+    {
+     "name": "Jon Tyler",
+     "pid": "40/2902"
+    },
+    {
+     "name": "Huy Van Nguyen",
+     "pid": "57/3913"
+    },
+    {
+     "name": "Charles Roth",
+     "pid": "45/3135"
+    },
+    {
+     "name": "Mukesh Sharma",
+     "pid": "25/355"
+    },
+    {
+     "name": "Mydung N. Pham",
+     "pid": "41/98"
+    },
+    {
+     "name": "Jeff Lent",
+     "pid": "44/2692"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SchulteW99",
+   "title": "High-Speed Inverse Square Roots.",
+   "pages": "124-",
+   "doi": "10.1109/ARITH.1999.762837",
+   "url": "",
+   "authors": [
+    {
+     "name": "Michael J. Schulte",
+     "pid": "s/MichaelJSchulte"
+    },
+    {
+     "name": "Kent E. Wires",
+     "pid": "18/285"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SchwarzSK99",
+   "title": "The S/390 G5 Floating Point Unit Supporting Hex and Binary Architectures.",
+   "pages": "258-265",
+   "doi": "10.1109/ARITH.1999.762852",
+   "url": "",
+   "authors": [
+    {
+     "name": "Eric M. Schwarz",
+     "pid": "34/1836"
+    },
+    {
+     "name": "Ronald M. Smith",
+     "pid": "05/3482"
+    },
+    {
+     "name": "Christopher A. Krygowski",
+     "pid": "21/1160"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/StoryT99",
+   "title": "New Algorithms for Improved Transcendental Functions on IA-64.",
+   "pages": "4-11",
+   "doi": "10.1109/ARITH.1999.762822",
+   "url": "",
+   "authors": [
+    {
+     "name": "Shane Story",
+     "pid": "95/6900"
+    },
+    {
+     "name": "Ping Tak Peter Tang",
+     "pid": "02/917"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/TakagiK99",
+   "title": "Digit-Recurrence Algorithm for Computing Euclidean Norm of a 3-D Vector.",
+   "pages": "86-",
+   "doi": "10.1109/ARITH.1999.762833",
+   "url": "",
+   "authors": [
+    {
+     "name": "Naofumi Takagi",
+     "pid": "47/3300"
+    },
+    {
+     "name": "Seiji Kuwahara",
+     "pid": "69/1854"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/TencaE99",
+   "title": "On the Design of High-Radix On-Line Division for Long Precision.",
+   "pages": "44-51",
+   "doi": "10.1109/ARITH.1999.762827",
+   "url": "",
+   "authors": [
+    {
+     "name": "Alexandre F. Tenca",
+     "pid": "t/AlexandreFTenca"
+    },
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Walter99",
+   "title": "Moduli for Testing Implementations of the RSA Cryptosystem.",
+   "pages": "78-85",
+   "doi": "10.1109/ARITH.1999.762832",
+   "url": "",
+   "authors": [
+    {
+     "name": "Colin D. Walter",
+     "pid": "39/4541"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Zimmermann99",
+   "title": "Efficient VLSI Implementation of Modulo (2n=B11) Addition and Multiplication.",
+   "pages": "158-167",
+   "doi": "10.1109/ARITH.1999.762841",
+   "url": "",
+   "authors": [
+    {
+     "name": "Reto Zimmermann",
+     "pid": "34/1882"
+    }
+   ]
+  }
+ ]
+}

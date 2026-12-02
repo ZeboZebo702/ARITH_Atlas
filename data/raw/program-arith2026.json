@@ -1,0 +1,418 @@
+{
+ "n": 33,
+ "source": "programme",
+ "url": "https://www.arith2026.org/program.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "note": "Talks of the printed programme that are not papers of the proceedings, and the chairs of its sessions.",
+ "papers": [
+  {
+   "title": "Enhancing Digit-Recurrence Floating-Point HUB Division",
+   "kind": "journal",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Julio Villalba-Moreno",
+     "pid": "31/4679",
+     "matched": "same full name"
+    }
+   ]
+  },
+  {
+   "title": "Automating High-Efficiency Compressor Trees in Vivado",
+   "kind": "journal",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Thomas Preußer",
+     "pid": "86/4269",
+     "matched": "same surname, compatible first name"
+    },
+    {
+     "name": "Shikha Soni",
+     "pid": "",
+     "matched": "new person (name only)"
+    },
+    {
+     "name": "Fan Zhang",
+     "pid": "",
+     "matched": "new person (name only)"
+    },
+    {
+     "name": "Michaela Blott",
+     "pid": "",
+     "matched": "new person (name only)"
+    }
+   ]
+  },
+  {
+   "title": "Mixed-precision Computing: High Accuracy With Low Precision",
+   "kind": "keynote",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Erin Carson",
+     "pid": "",
+     "matched": "new person (name only)"
+    }
+   ]
+  },
+  {
+   "title": "The Table Maker's Dilemma and Correctly-Rounded Functions: A Quick Review of 25 Years of Work",
+   "kind": "keynote",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113",
+     "matched": "same full name"
+    }
+   ]
+  },
+  {
+   "title": "Golden Models for Numerical Datapath",
+   "kind": "demo",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Artem Yadrov",
+     "pid": "",
+     "matched": "new person (name only)"
+    },
+    {
+     "name": "Pavel Panchekha",
+     "pid": "132/1798",
+     "matched": "same full name"
+    }
+   ]
+  },
+  {
+   "title": "APyTypes - Like NumPy but with fully configurable data types",
+   "kind": "demo",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Oscar Gustafsson",
+     "pid": "70/3849",
+     "matched": "same full name"
+    },
+    {
+     "name": "Theodor Lindberg",
+     "pid": "380/7184",
+     "matched": "same full name"
+    }
+   ]
+  },
+  {
+   "title": "Sollya",
+   "kind": "demo",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Christoph Lauter",
+     "pid": "16/4680",
+     "matched": "same surname, compatible first name"
+    }
+   ]
+  },
+  {
+   "title": "Gappa",
+   "kind": "demo",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Guillaume Melquiond",
+     "pid": "20/5309",
+     "matched": "same full name"
+    }
+   ]
+  },
+  {
+   "title": "Can you really build hardware with MLIR and CIRCT?",
+   "kind": "demo",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Sam Coward",
+     "pid": "273/6026",
+     "matched": "same surname, compatible first name"
+    }
+   ]
+  },
+  {
+   "title": "Printing Mathematical Intent onto Silicon with Emeraude-MLIR, HAriCo, and OpenROAD",
+   "kind": "demo",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Louis Ledoux",
+     "pid": "",
+     "matched": "new person (name only)"
+    }
+   ]
+  },
+  {
+   "title": "Eggroll: Guiding E-graph exploration with Reinforcement Learning",
+   "kind": "demo",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Andy Wanna",
+     "pid": "",
+     "matched": "new person (name only)"
+    },
+    {
+     "name": "Stefan Abi-Karam",
+     "pid": "",
+     "matched": "new person (name only)"
+    },
+    {
+     "name": "Theo Drane",
+     "pid": "23/10954",
+     "matched": "same full name"
+    },
+    {
+     "name": "Cong Hao",
+     "pid": "",
+     "matched": "new person (name only)"
+    }
+   ]
+  },
+  {
+   "title": "Papercuts: Leveraging Formal Verification for Hardware Improvement",
+   "kind": "demo",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Ethan Miller",
+     "pid": "",
+     "matched": "new person (name only)"
+    },
+    {
+     "name": "Andy Wanna",
+     "pid": "",
+     "matched": "new person (name only)"
+    },
+    {
+     "name": "Theo Drane",
+     "pid": "23/10954",
+     "matched": "same full name"
+    },
+    {
+     "name": "Cong Hao",
+     "pid": "",
+     "matched": "new person (name only)"
+    }
+   ]
+  },
+  {
+   "title": "Advances in Data Path Verification in VC Formal",
+   "kind": "demo",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Sai Karthik Madabhushi",
+     "pid": "",
+     "matched": "new person (name only)"
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Software with Basic Arithmetic Operations",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Guillaume Melquiond",
+     "pid": "20/5309",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Formats and Arithmetic for Machine Learning",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Tue Ly",
+     "pid": "06/8652",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Verification",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Mioara Joldes",
+     "pid": "33/7693",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Hardware Arithmetic",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Bogdan Pasca",
+     "pid": "31/8122",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Elementary Functions",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Santosh Nagarakatte",
+     "pid": "57/1735",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Crypto / Finite Fields",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Vassil Dimitrov",
+     "pid": "02/6940",
+     "matched": "same surname, compatible first name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Hardware for Multiply-Accumulate, Dot Products and Matrix Multiplication",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Reto Zimmermann",
+     "pid": "34/1882",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Quantum Algorithms for Elementary Functions",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Keynote Talk (Erin Carson)",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Anastasia Volkova",
+     "pid": "167/2469",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Keynote Talk (Jean-Michel Muller)",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Peter Tang",
+     "pid": "02/917",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Demo Session",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://www.arith2026.org/program.html",
+   "authors": [
+    {
+     "name": "Anastasia Volkova",
+     "pid": "167/2469",
+     "matched": "same full name",
+     "role": "chair"
+    },
+    {
+     "name": "Theo Drane",
+     "pid": "23/10954",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  }
+ ]
+}

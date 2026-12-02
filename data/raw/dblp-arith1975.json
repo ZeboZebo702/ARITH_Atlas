@@ -1,0 +1,554 @@
+{
+ "n": 3,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith1975.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/Agrawal75",
+   "title": "Optimum array-like structures for high-speed arithmetic.",
+   "pages": "208-219",
+   "doi": "10.1109/ARITH.1975.6156968",
+   "url": "",
+   "authors": [
+    {
+     "name": "Dharma P. Agrawal",
+     "pid": "a/DharmaPAgrawal"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Atkins75",
+   "title": "Higher radix, non-restoring division: History and recent developments.",
+   "pages": "158-160",
+   "doi": "10.1109/ARITH.1975.6156969",
+   "url": "",
+   "authors": [
+    {
+     "name": "Daniel E. Atkins",
+     "pid": "29/5357"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Avizienis75",
+   "title": "Redundancy in number representations as an aspect of computational complexity of arithmetic functions.",
+   "pages": "87-89",
+   "doi": "10.1109/ARITH.1975.6156970",
+   "url": "",
+   "authors": [
+    {
+     "name": "Algirdas Avizienis",
+     "pid": "74/5913"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Banerji75",
+   "title": "On combinational logic for sign detection in residue number systems.",
+   "pages": "113-116",
+   "doi": "10.1109/ARITH.1975.6156971",
+   "url": "",
+   "authors": [
+    {
+     "name": "Dilip K. Banerji",
+     "pid": "99/4554"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Benedek75",
+   "title": "Developing large binary to BCD conversion structures.",
+   "pages": "188-196",
+   "doi": "10.1109/ARITH.1975.6156972",
+   "url": "",
+   "authors": [
+    {
+     "name": "Michael Benedek",
+     "pid": "34/3831"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BivinsM75",
+   "title": "Significance arithmetic: Application to a partial differential equation.",
+   "pages": "64-66",
+   "doi": "10.1109/ARITH.1975.6156973",
+   "url": "",
+   "authors": [
+    {
+     "name": "Robert L. Bivins",
+     "pid": "41/6392"
+    },
+    {
+     "name": "Nicholas C. Metropolis",
+     "pid": "64/1482"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Bohlender75",
+   "title": "Floating-point computation of functions with maximum accuracy.",
+   "pages": "14-23",
+   "doi": "10.1109/ARITH.1975.6156974",
+   "url": "",
+   "authors": [
+    {
+     "name": "Gerd Bohlender",
+     "pid": "05/6323"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Chinal75",
+   "title": "Mirror arithmetic.",
+   "pages": "98-107",
+   "doi": "10.1109/ARITH.1975.6156975",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean P. Chinal",
+     "pid": "54/4394"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Chinal75a",
+   "title": "The logic of modulo 2k + 1 adders.",
+   "pages": "126-136",
+   "doi": "10.1109/ARITH.1975.6156976",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean P. Chinal",
+     "pid": "54/4394"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Cobb75",
+   "title": "The impact of parallelism on software.",
+   "pages": "220-222",
+   "doi": "10.1109/ARITH.1975.6156977",
+   "url": "",
+   "authors": [
+    {
+     "name": "Gary W. Cobb",
+     "pid": "00/11062"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Ercegovac75",
+   "title": "A general method for evaluation of functions and computations in a digital computing.",
+   "pages": "147-157",
+   "doi": "10.1109/ARITH.1975.6156981",
+   "url": "",
+   "authors": [
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/FosterRSW75",
+   "title": "A novel multiply-by-three circuit.",
+   "pages": "185-187",
+   "doi": "10.1109/ARITH.1975.6156983",
+   "url": "",
+   "authors": [
+    {
+     "name": "Caxton C. Foster",
+     "pid": "51/6290"
+    },
+    {
+     "name": "Edward M. Riseman",
+     "pid": "r/EMRiseman"
+    },
+    {
+     "name": "Fred G. Stockton",
+     "pid": "06/1042"
+    },
+    {
+     "name": "Conrad Wogrin",
+     "pid": "07/11061"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Gabrielian75",
+   "title": "Formal systems of numerals.",
+   "pages": "76-81",
+   "doi": "10.1109/ARITH.1975.6156984",
+   "url": "",
+   "authors": [
+    {
+     "name": "Armen Gabrielian",
+     "pid": "44/5976"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GinsbergF75",
+   "title": "The design and use of a floating-point (software) simulator for testing the arithmetic behavior of mathematical software.",
+   "pages": "56-63",
+   "doi": "10.1109/ARITH.1975.6156985",
+   "url": "",
+   "authors": [
+    {
+     "name": "Myron Ginsberg",
+     "pid": "18/133"
+    },
+    {
+     "name": "Dennis J. Frailey",
+     "pid": "71/18"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Goyal75",
+   "title": "Design of an arithmetic element for serial processing in an iterative structure.",
+   "pages": "223-231",
+   "doi": "10.1109/ARITH.1975.6156986",
+   "url": "",
+   "authors": [
+    {
+     "name": "Lakshmi N. Goyal",
+     "pid": "18/5164"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GregoryM75",
+   "title": "Base conversion in residue number systems.",
+   "pages": "117-125",
+   "doi": "10.1109/ARITH.1975.6156987",
+   "url": "",
+   "authors": [
+    {
+     "name": "Robert T. Gregory",
+     "pid": "55/2896"
+    },
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KehlB75",
+   "title": "A minicomputer micxoprogrammable, arithmetic processor.",
+   "pages": "174-178",
+   "doi": "10.1109/ARITH.1975.6156988",
+   "url": "",
+   "authors": [
+    {
+     "name": "Theodore H. Kehl",
+     "pid": "81/6890"
+    },
+    {
+     "name": "Kenneth J. Burkhardt",
+     "pid": "80/11060"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Keir75",
+   "title": "Programmer-controlled roundoff and the selection of a stable roundoff rule.",
+   "pages": "73-75",
+   "doi": "10.1109/ARITH.1975.6156989",
+   "url": "",
+   "authors": [
+    {
+     "name": "Roy A. Keir",
+     "pid": "12/2550"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Keir75a",
+   "title": "Compatible number representations.",
+   "pages": "82-86",
+   "doi": "10.1109/ARITH.1975.6156990",
+   "url": "",
+   "authors": [
+    {
+     "name": "Roy A. Keir",
+     "pid": "12/2550"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Kent75",
+   "title": "Comparison sets: A useful partitioning of the space of floating point operand pairs.",
+   "pages": "36-39",
+   "doi": "10.1109/ARITH.1975.6156991",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jan G. Kent",
+     "pid": "11/2333"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KlatteU75",
+   "title": "Consequences of a properly implemented computer arithmetic for periodicities of iterative methods.",
+   "pages": "24-32",
+   "doi": "10.1109/ARITH.1975.6156992",
+   "url": "",
+   "authors": [
+    {
+     "name": "Rudi Klatte",
+     "pid": "94/1397"
+    },
+    {
+     "name": "Christian P. Ullrich",
+     "pid": "80/712"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Kornerup75",
+   "title": "A unified numeric data type in Pascal.",
+   "pages": "40-47",
+   "doi": "10.1109/ARITH.1975.6156993",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter Kornerup",
+     "pid": "03/5202"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Krishnamurthy75",
+   "title": "Matrix processors using p-ADIC arithmetic for exact linear computations.",
+   "pages": "92-97",
+   "doi": "10.1109/ARITH.1975.6156994",
+   "url": "",
+   "authors": [
+    {
+     "name": "E. V. Krishnamurthy",
+     "pid": "k/EVKrishnamurthy"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KuckPS75",
+   "title": "ROM-rounding: A new rounding scheme.",
+   "pages": "67-72",
+   "doi": "10.1109/ARITH.1975.6156995",
+   "url": "",
+   "authors": [
+    {
+     "name": "David J. Kuck",
+     "pid": "59/1867"
+    },
+    {
+     "name": "Douglas Stott Parker Jr.",
+     "pid": "p/DSParkerJr"
+    },
+    {
+     "name": "Ahmed H. Sameh",
+     "pid": "46/2473"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Kulisch75",
+   "title": "Mathematical foundation of computer arithmetic.",
+   "pages": "1-13",
+   "doi": "10.1109/ARITH.1975.6156996",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ulrich W. Kulisch",
+     "pid": "36/4484"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LangS75",
+   "title": "The design of a Polymorphic Arithmetic Unit.",
+   "pages": "48-55",
+   "doi": "10.1109/ARITH.1975.6156997",
+   "url": "",
+   "authors": [
+    {
+     "name": "Allan L. Lang",
+     "pid": "81/11061"
+    },
+    {
+     "name": "Bruce D. Shriver",
+     "pid": "30/1206"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Lipovski75",
+   "title": "On residue number A/D and D/A converters.",
+   "pages": "197-199",
+   "doi": "10.1109/ARITH.1975.6156998",
+   "url": "",
+   "authors": [
+    {
+     "name": "G. Jack Lipovski",
+     "pid": "41/6119"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Matula75",
+   "title": "Fixed-slash and floating-slash rational arithmetic.",
+   "pages": "90-91",
+   "doi": "10.1109/ARITH.1975.6156999",
+   "url": "",
+   "authors": [
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MoriES75",
+   "title": "Minimization methods for macrocellular arithmetic networks.",
+   "pages": "232-240",
+   "doi": "10.1109/ARITH.1975.6157000",
+   "url": "",
+   "authors": [
+    {
+     "name": "Renato de Mori",
+     "pid": "86/129"
+    },
+    {
+     "name": "Michele Elia",
+     "pid": "09/239"
+    },
+    {
+     "name": "Angelo Serra",
+     "pid": "24/6426"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ShriverK75",
+   "title": "The UNRAU a Unified Numeric Representation Arithmetic Unit.",
+   "pages": "179-184",
+   "doi": "10.1109/ARITH.1975.6157001",
+   "url": "",
+   "authors": [
+    {
+     "name": "Bruce D. Shriver",
+     "pid": "30/1206"
+    },
+    {
+     "name": "Peter Kornerup",
+     "pid": "03/5202"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ShriverR75",
+   "title": "A bibliography on computer arithmetic.",
+   "pages": "241-249",
+   "doi": "10.1109/ARITH.1975.6157002",
+   "url": "",
+   "authors": [
+    {
+     "name": "Bruce D. Shriver",
+     "pid": "30/1206"
+    },
+    {
+     "name": "Eric K. Reuter",
+     "pid": "05/10961"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Stephenson75",
+   "title": "Case study of the pipelined arithmetic unit for the TI Advanced Scientific Computer.",
+   "pages": "168-173",
+   "doi": "10.1109/ARITH.1975.6157003",
+   "url": "",
+   "authors": [
+    {
+     "name": "Charles Stephenson",
+     "pid": "20/11061"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Sterbenz75",
+   "title": "Understandable arithmetic.",
+   "pages": "33-35",
+   "doi": "10.1109/ARITH.1975.6157004",
+   "url": "",
+   "authors": [
+    {
+     "name": "Pat H. Sterbenz",
+     "pid": "58/11061"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Svoboda75",
+   "title": "Self-checking adder for large scale integration.",
+   "pages": "108-112",
+   "doi": "10.1109/ARITH.1975.6157005",
+   "url": "",
+   "authors": [
+    {
+     "name": "Antonín Svoboda",
+     "pid": "36/284"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Trivedi75",
+   "title": "On the use of continued emotions for digital computer arithmetic.",
+   "pages": "137-146",
+   "doi": "10.1109/ARITH.1975.6157006",
+   "url": "",
+   "authors": [
+    {
+     "name": "Kishor S. Trivedi",
+     "pid": "t/KishorSTrivedi"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/TrivediE75",
+   "title": "On-line algorithms for division and multiplication.",
+   "pages": "161-167",
+   "doi": "10.1109/ARITH.1975.6157007",
+   "url": "",
+   "authors": [
+    {
+     "name": "Kishor S. Trivedi",
+     "pid": "t/KishorSTrivedi"
+    },
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Weinberger75",
+   "title": "High-speed zero-sum detection.",
+   "pages": "200-207",
+   "doi": "10.1109/ARITH.1975.6157008",
+   "url": "",
+   "authors": [
+    {
+     "name": "Arnold Weinberger",
+     "pid": "47/634"
+    }
+   ]
+  }
+ ]
+}

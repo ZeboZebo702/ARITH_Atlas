@@ -1,0 +1,464 @@
+{
+ "n": 23,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith2016.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/AhmedKS16",
+   "title": "An Iterative Logarithmic Multiplier with Improved Precision.",
+   "pages": "104-111",
+   "doi": "10.1109/ARITH.2016.25",
+   "url": "",
+   "authors": [
+    {
+     "name": "Syed Ershad Ahmed",
+     "pid": "60/9980"
+    },
+    {
+     "name": "Sanket Kadam",
+     "pid": "185/5879"
+    },
+    {
+     "name": "M. B. Srinivas",
+     "pid": "38/5326"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BajardEM16",
+   "title": "Multi-fault Attack Detection for RNS Cryptographic Architecture.",
+   "pages": "16-23",
+   "doi": "10.1109/ARITH.2016.16",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean-Claude Bajard",
+     "pid": "71/570"
+    },
+    {
+     "name": "Julien Eynard",
+     "pid": "08/7277"
+    },
+    {
+     "name": "Nabil Merkiche",
+     "pid": "146/7950"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BigouT16",
+   "title": "Hybrid Position-Residues Number System.",
+   "pages": "126-133",
+   "doi": "10.1109/ARITH.2016.15",
+   "url": "",
+   "authors": [
+    {
+     "name": "Karim Bigou",
+     "pid": "132/6973"
+    },
+    {
+     "name": "Arnaud Tisserand",
+     "pid": "22/3864"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BrzicovaFPS16",
+   "title": "On-line Multiplication and Division in Real and Complex Bases.",
+   "pages": "134-141",
+   "doi": "10.1109/ARITH.2016.13",
+   "url": "",
+   "authors": [
+    {
+     "name": "Marta Brzicova",
+     "pid": "244/1796"
+    },
+    {
+     "name": "Christiane Frougny",
+     "pid": "27/7026"
+    },
+    {
+     "name": "Edita Pelantová",
+     "pid": "72/2018"
+    },
+    {
+     "name": "Milena Svobodová",
+     "pid": "41/9222"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CuiLWL16",
+   "title": "A Parallel Decimal Multiplier Using Hybrid Binary Coded Decimal (BCD) Codes.",
+   "pages": "150-155",
+   "doi": "10.1109/ARITH.2016.8",
+   "url": "",
+   "authors": [
+    {
+     "name": "Xiao-Ping Cui",
+     "pid": "150/5388"
+    },
+    {
+     "name": "Weiqiang Liu 0001",
+     "pid": "03/2089-1"
+    },
+    {
+     "name": "Dong Wenwen",
+     "pid": "185/5854"
+    },
+    {
+     "name": "Fabrizio Lombardi",
+     "pid": "l/FabrizioLombardi"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DenisCP16",
+   "title": "Verificarlo: Checking Floating Point Accuracy through Monte Carlo Arithmetic.",
+   "pages": "55-62",
+   "doi": "10.1109/ARITH.2016.31",
+   "url": "",
+   "authors": [
+    {
+     "name": "Christophe Denis",
+     "pid": "80/423"
+    },
+    {
+     "name": "Pablo de Oliveira Castro",
+     "pid": "37/8006"
+    },
+    {
+     "name": "Eric Petit 0002",
+     "pid": "85/197-2"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/EmmartLWW16",
+   "title": "Optimizing Modular Multiplication for NVIDIA's Maxwell GPUs.",
+   "pages": "47-54",
+   "doi": "10.1109/ARITH.2016.21",
+   "url": "",
+   "authors": [
+    {
+     "name": "Niall Emmart",
+     "pid": "97/6003"
+    },
+    {
+     "name": "Justin Luitjens",
+     "pid": "31/6452"
+    },
+    {
+     "name": "Charles C. Weems",
+     "pid": "w/CharlesCWeems"
+    },
+    {
+     "name": "Cliff Woolley",
+     "pid": "25/4878"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GeranR16",
+   "title": "A CRC-Based Concurrent Fault Detection Architecture for Galois/Counter Mode (GCM).",
+   "pages": "24-31",
+   "doi": "10.1109/ARITH.2016.19",
+   "url": "",
+   "authors": [
+    {
+     "name": "Amir Ali Kouzeh Geran",
+     "pid": "185/5875"
+    },
+    {
+     "name": "Arash Reyhani-Masoleh",
+     "pid": "22/2829"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GueronK16",
+   "title": "Accelerating Big Integer Arithmetic Using Intel IFMA Extensions.",
+   "pages": "32-38",
+   "doi": "10.1109/ARITH.2016.22",
+   "url": "",
+   "authors": [
+    {
+     "name": "Shay Gueron",
+     "pid": "38/1135"
+    },
+    {
+     "name": "Vlad Krasnov",
+     "pid": "97/11042"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GueronM16",
+   "title": "Hardware Implementation of AES Using Area-Optimal Polynomials for Composite-Field Representation GF(24)2 of GF(28).",
+   "pages": "112-117",
+   "doi": "10.1109/ARITH.2016.32",
+   "url": "",
+   "authors": [
+    {
+     "name": "Shay Gueron",
+     "pid": "38/1135"
+    },
+    {
+     "name": "Sanu Mathew",
+     "pid": "15/5597"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HoevenL16",
+   "title": "Evaluating Straight-Line Programs over Balls.",
+   "pages": "142-149",
+   "doi": "10.1109/ARITH.2016.12",
+   "url": "",
+   "authors": [
+    {
+     "name": "Joris van der Hoeven",
+     "pid": "59/6541"
+    },
+    {
+     "name": "Grégoire Lecerf",
+     "pid": "43/1794"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/JaberipurPA16",
+   "title": "A Formulation of Fast Carry Chains Suitable for Efficient Implementation with Majority Elements.",
+   "pages": "8-15",
+   "doi": "10.1109/ARITH.2016.14",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ghassem Jaberipur",
+     "pid": "09/2313"
+    },
+    {
+     "name": "Behrooz Parhami",
+     "pid": "p/BehroozParhami"
+    },
+    {
+     "name": "Dariush Abedi",
+     "pid": "185/5864"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LanghammerP16",
+   "title": "Single Precision Natural Logarithm Architecture for Hard Floating-Point and DSP-Enabled FPGAs.",
+   "pages": "164-171",
+   "doi": "10.1109/ARITH.2016.20",
+   "url": "",
+   "authors": [
+    {
+     "name": "Martin Langhammer",
+     "pid": "86/4036"
+    },
+    {
+     "name": "Bogdan Pasca 0001",
+     "pid": "31/8122"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LangloisND16",
+   "title": "Recovering Numerical Reproducibility in Hydrodynamic Simulations.",
+   "pages": "63-70",
+   "doi": "10.1109/ARITH.2016.27",
+   "url": "",
+   "authors": [
+    {
+     "name": "Philippe Langlois",
+     "pid": "46/4703"
+    },
+    {
+     "name": "Rafife Nheili",
+     "pid": "168/6518"
+    },
+    {
+     "name": "Christophe Denis",
+     "pid": "80/423"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Lefevre16",
+   "title": "Correctly Rounded Arbitrary-Precision Floating-Point Summation.",
+   "pages": "71-78",
+   "doi": "10.1109/ARITH.2016.9",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vincent Lefèvre",
+     "pid": "47/3864"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LichtenauCM16",
+   "title": "Quad Precision Floating Point on the IBM z13.",
+   "pages": "87-94",
+   "doi": "10.1109/ARITH.2016.26",
+   "url": "",
+   "authors": [
+    {
+     "name": "Cédric Lichtenau",
+     "pid": "19/1024"
+    },
+    {
+     "name": "Steven R. Carlough",
+     "pid": "26/446"
+    },
+    {
+     "name": "Silvia Melitta Müller",
+     "pid": "41/6682"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MaireBDM16",
+   "title": "Computing floating-point logarithms with fixed-point operations.",
+   "pages": "156-163",
+   "doi": "10.1109/ARITH.2016.24",
+   "url": "",
+   "authors": [
+    {
+     "name": "Julien Le Maire",
+     "pid": "185/5873"
+    },
+    {
+     "name": "Nicolas Brunie",
+     "pid": "117/0563"
+    },
+    {
+     "name": "Florent de Dinechin",
+     "pid": "74/1204"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MeloniH16",
+   "title": "Random Digit Representation of Integers.",
+   "pages": "118-125",
+   "doi": "10.1109/ARITH.2016.11",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nicolas Méloni",
+     "pid": "310/0201"
+    },
+    {
+     "name": "M. Anwar Hasan",
+     "pid": "h/MAnwarHasan"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MullerPT16",
+   "title": "A New Multiplication Algorithm for Extended Precision Using Floating-Point Expansions.",
+   "pages": "39-46",
+   "doi": "10.1109/ARITH.2016.18",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    },
+    {
+     "name": "Valentina Popescu",
+     "pid": "30/1729"
+    },
+    {
+     "name": "Ping Tak Peter Tang",
+     "pid": "02/917"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Revy16",
+   "title": "Automated Design of Floating-Point Logarithm Functions on Integer Processors.",
+   "pages": "172-180",
+   "doi": "10.1109/ARITH.2016.28",
+   "url": "",
+   "authors": [
+    {
+     "name": "Guillaume Revy",
+     "pid": "30/2489"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SchaffnerGGB16",
+   "title": "Accuracy and Performance Trade-Offs of Logarithmic Number Units in Multi-Core Clusters.",
+   "pages": "95-103",
+   "doi": "10.1109/ARITH.2016.10",
+   "url": "",
+   "authors": [
+    {
+     "name": "Michael Schaffner",
+     "pid": "19/9485"
+    },
+    {
+     "name": "Michael Gautschi",
+     "pid": "145/7560"
+    },
+    {
+     "name": "Frank K. Gürkaynak",
+     "pid": "28/6272"
+    },
+    {
+     "name": "Luca Benini",
+     "pid": "b/LucaBenini"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/UgurdagBLG16",
+   "title": "Efficient Combinational Circuits for Division by Small Integer Constants.",
+   "pages": "1-7",
+   "doi": "10.1109/ARITH.2016.23",
+   "url": "",
+   "authors": [
+    {
+     "name": "H. Fatih Ugurdag",
+     "pid": "22/2851"
+    },
+    {
+     "name": "Anil Bayram",
+     "pid": "185/5862"
+    },
+    {
+     "name": "Vecdi Emre Levent",
+     "pid": "171/7251"
+    },
+    {
+     "name": "Sezer Gören 0001",
+     "pid": "30/3531"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Villalba-Moreno16",
+   "title": "Digit Recurrence Floating-Point Division under HUB Format.",
+   "pages": "79-86",
+   "doi": "10.1109/ARITH.2016.17",
+   "url": "",
+   "authors": [
+    {
+     "name": "Julio Villalba-Moreno",
+     "pid": "31/4679"
+    }
+   ]
+  }
+ ]
+}

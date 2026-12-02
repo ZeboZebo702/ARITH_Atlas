@@ -1,0 +1,274 @@
+{
+ "n": 25,
+ "source": "programme",
+ "url": "http://www.ecs.umass.edu/arith-2018/program.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "note": "Talks of the printed programme that are not papers of the proceedings, and the chairs of its sessions.",
+ "papers": [
+  {
+   "title": "Accelerated Computing on POWER Platform",
+   "kind": "keynote",
+   "pages": "",
+   "doi": "",
+   "url": "http://www.ecs.umass.edu/arith-2018/program.html",
+   "authors": [
+    {
+     "name": "Balaram Sinharoy",
+     "pid": "",
+     "matched": "new person (name only)"
+    }
+   ]
+  },
+  {
+   "title": "FPGA Machine Learning Datapaths",
+   "kind": "invited",
+   "pages": "",
+   "doi": "",
+   "url": "http://www.ecs.umass.edu/arith-2018/program.html",
+   "authors": [
+    {
+     "name": "Martin Langhammer",
+     "pid": "86/4036",
+     "matched": "same full name"
+    }
+   ]
+  },
+  {
+   "title": "Efficient Arithmetic for Deep Learning",
+   "kind": "invited",
+   "pages": "",
+   "doi": "",
+   "url": "http://www.ecs.umass.edu/arith-2018/program.html",
+   "authors": [
+    {
+     "name": "Stuart Oberman",
+     "pid": "23/4674",
+     "matched": "same surname, compatible first name"
+    }
+   ]
+  },
+  {
+   "title": "What is coming in the IEEE Standard 754-2018",
+   "kind": "invited",
+   "pages": "",
+   "doi": "",
+   "url": "http://www.ecs.umass.edu/arith-2018/program.html",
+   "authors": [
+    {
+     "name": "David Hough",
+     "pid": "42/305",
+     "matched": "same full name"
+    }
+   ]
+  },
+  {
+   "title": "Plans for IEEE Standard 754-2028",
+   "kind": "invited",
+   "pages": "",
+   "doi": "",
+   "url": "http://www.ecs.umass.edu/arith-2018/program.html",
+   "authors": [
+    {
+     "name": "E. Jason Riedy",
+     "pid": "43/51",
+     "matched": "same full name"
+    }
+   ]
+  },
+  {
+   "title": "Panel: Arithmetic requirements for AI and Deep Learning",
+   "kind": "panel",
+   "pages": "",
+   "doi": "",
+   "url": "http://www.ecs.umass.edu/arith-2018/program.html",
+   "authors": [
+    {
+     "name": "Eric M. Schwarz",
+     "pid": "34/1836",
+     "matched": "same full name",
+     "role": "moderator"
+    }
+   ]
+  },
+  {
+   "title": "Panel: Future Directions in Computer Arithmetic",
+   "kind": "panel",
+   "pages": "",
+   "doi": "",
+   "url": "http://www.ecs.umass.edu/arith-2018/program.html",
+   "authors": [
+    {
+     "name": "Paolo Montuschi",
+     "pid": "68/2893",
+     "matched": "same full name"
+    },
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac",
+     "matched": "same full name"
+    },
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170",
+     "matched": "same full name"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113",
+     "matched": "same full name"
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Multiplication and Fused-Multiply-Add",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://www.ecs.umass.edu/arith-2018/program.html",
+   "authors": [
+    {
+     "name": "Vojin Oklobdzija",
+     "pid": "22/1080",
+     "matched": "same surname, compatible first name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Special Session: Arithmetic for Artificial Intelligence and Machine Learning",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://www.ecs.umass.edu/arith-2018/program.html",
+   "authors": [
+    {
+     "name": "Eric Schwarz",
+     "pid": "34/1836",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Accelerators for Artificial Intelligence and Machine Learning",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://www.ecs.umass.edu/arith-2018/program.html",
+   "authors": [
+    {
+     "name": "Milos Ercegovac",
+     "pid": "e/MDErcegovac",
+     "matched": "same surname, compatible first name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Special Session: IEEE Standard 754-2018 and Future Plans",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://www.ecs.umass.edu/arith-2018/program.html",
+   "authors": [
+    {
+     "name": "Marius Cornea",
+     "pid": "61/6723",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Accurate computation",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://www.ecs.umass.edu/arith-2018/program.html",
+   "authors": [
+    {
+     "name": "David Hough",
+     "pid": "42/305",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Floating-point",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://www.ecs.umass.edu/arith-2018/program.html",
+   "authors": [
+    {
+     "name": "Stuart Oberman",
+     "pid": "23/4674",
+     "matched": "same surname, compatible first name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Division",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://www.ecs.umass.edu/arith-2018/program.html",
+   "authors": [
+    {
+     "name": "Alberto Nannarelli",
+     "pid": "34/1571",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Function evaluator and numerical solver",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://www.ecs.umass.edu/arith-2018/program.html",
+   "authors": [
+    {
+     "name": "Sylvie Boldo",
+     "pid": "91/6208",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Industry track - SIMD operations",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://www.ecs.umass.edu/arith-2018/program.html",
+   "authors": [
+    {
+     "name": "Elisardo Antelo",
+     "pid": "48/2572",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Modular operations and Cryptography",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "http://www.ecs.umass.edu/arith-2018/program.html",
+   "authors": [
+    {
+     "name": "Martin Langhammer",
+     "pid": "86/4036",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  }
+ ]
+}

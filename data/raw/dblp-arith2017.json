@@ -1,0 +1,629 @@
+{
+ "n": 24,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith2017.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/0001JLS17",
+   "title": "Multiprecision Multiplication on ARMv8.",
+   "pages": "10-17",
+   "doi": "10.1109/ARITH.2017.27",
+   "url": "",
+   "authors": [
+    {
+     "name": "Zhe Liu 0001",
+     "pid": "70/1220-1"
+    },
+    {
+     "name": "Kimmo Järvinen 0001",
+     "pid": "93/54"
+    },
+    {
+     "name": "Weiqiang Liu 0001",
+     "pid": "03/2089-1"
+    },
+    {
+     "name": "Hwajeong Seo",
+     "pid": "121/4554"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BoldoFC17",
+   "title": "Round-off Error Analysis of Explicit One-Step Numerical Integration Methods.",
+   "pages": "82-89",
+   "doi": "10.1109/ARITH.2017.22",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sylvie Boldo",
+     "pid": "91/6208"
+    },
+    {
+     "name": "Florian Faissole",
+     "pid": "192/2240"
+    },
+    {
+     "name": "Alexandre Chapoutot",
+     "pid": "79/7144"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BosF17",
+   "title": "Fast Arithmetic Modulo 2x py ± 1.",
+   "pages": "148-155",
+   "doi": "10.1109/ARITH.2017.15",
+   "url": "",
+   "authors": [
+    {
+     "name": "Joppe W. Bos",
+     "pid": "02/7441"
+    },
+    {
+     "name": "Simon Friedberger",
+     "pid": "63/10547"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Brunie17",
+   "title": "Modified Fused Multiply and Add for Exact Low Precision Product Accumulation.",
+   "pages": "106-113",
+   "doi": "10.1109/ARITH.2017.29",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nicolas Brunie",
+     "pid": "117/0563"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Constantinides17",
+   "title": "Algorithms and Arithmetic: Choose Wisely.",
+   "pages": "142-143",
+   "doi": "10.1109/ARITH.2017.17",
+   "url": "",
+   "authors": [
+    {
+     "name": "George Anthony Constantinides",
+     "pid": "38/1966"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Cornea17",
+   "title": "ULPs and Relative Error.",
+   "pages": "90-97",
+   "doi": "10.1109/ARITH.2017.30",
+   "url": "",
+   "authors": [
+    {
+     "name": "Marius Cornea",
+     "pid": "61/6723"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DimitrovACRMC17",
+   "title": "A Parallel Method for the Computation of Matrix Exponential Based on Truncated Neumann Series.",
+   "pages": "35-42",
+   "doi": "10.1109/ARITH.2017.23",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vassil S. Dimitrov",
+     "pid": "02/6940"
+    },
+    {
+     "name": "Viduneth Ariyarathna",
+     "pid": "163/2002"
+    },
+    {
+     "name": "Diego F. G. Coelho",
+     "pid": "191/1078"
+    },
+    {
+     "name": "Logan Rakai",
+     "pid": "176/5744"
+    },
+    {
+     "name": "Arjuna Madanayake",
+     "pid": "68/4217"
+    },
+    {
+     "name": "Renato J. Cintra",
+     "pid": "51/7601"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Gonzalez-Navarro17",
+   "title": "Normalizing or Not Normalizing? An Open Question for Floating-Point Arithmetic in Embedded Systems.",
+   "pages": "188-195",
+   "doi": "10.1109/ARITH.2017.16",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sonia González-Navarro",
+     "pid": "49/107"
+    },
+    {
+     "name": "Javier Hormigo",
+     "pid": "58/7026"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GuneyGCKHMS17",
+   "title": "Optimizing Matrix Multiplication on Intel® Xeon Phi TH x200 Architecture.",
+   "pages": "144-145",
+   "doi": "10.1109/ARITH.2017.19",
+   "url": "",
+   "authors": [
+    {
+     "name": "Murat Efe Guney",
+     "pid": "198/4322"
+    },
+    {
+     "name": "Kazushige Goto",
+     "pid": "87/789"
+    },
+    {
+     "name": "Timothy B. Costa",
+     "pid": "205/4272"
+    },
+    {
+     "name": "Sarah Knepper",
+     "pid": "59/9983"
+    },
+    {
+     "name": "Louise Huot",
+     "pid": "74/11274"
+    },
+    {
+     "name": "Arthur Mitrano",
+     "pid": "205/4094"
+    },
+    {
+     "name": "Shane Story",
+     "pid": "95/6900"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Gustafsson17",
+   "title": "On Lifting-Based Fixed-Point Complex Multiplications and Rotations.",
+   "pages": "43-49",
+   "doi": "10.1109/ARITH.2017.10",
+   "url": "",
+   "authors": [
+    {
+     "name": "Oscar Gustafsson",
+     "pid": "70/3849"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GustafssonBKI17",
+   "title": "Approximate Neumann Series or Exact Matrix Inversion for Massive MIMO?",
+   "pages": "62-63",
+   "doi": "10.1109/ARITH.2017.11",
+   "url": "",
+   "authors": [
+    {
+     "name": "Oscar Gustafsson",
+     "pid": "70/3849"
+    },
+    {
+     "name": "Erik Bertilsson",
+     "pid": "196/2928"
+    },
+    {
+     "name": "Johannes Klasson",
+     "pid": "205/4141"
+    },
+    {
+     "name": "Carl Ingemarsson",
+     "pid": "28/10351"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Higham17",
+   "title": "The Rise of Multiprecision Arithmetic.",
+   "pages": "1",
+   "doi": "10.1109/ARITH.2017.24",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nicholas John Higham",
+     "pid": "99/756"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Hoeven17",
+   "title": "Multiple Precision Floating-Point Arithmetic on SIMD Processors.",
+   "pages": "2-9",
+   "doi": "10.1109/ARITH.2017.12",
+   "url": "",
+   "authors": [
+    {
+     "name": "Joris van der Hoeven",
+     "pid": "59/6541"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/IstoanP17",
+   "title": "Flexible Fixed-Point Function Generation for FPGAs.",
+   "pages": "123-130",
+   "doi": "10.1109/ARITH.2017.31",
+   "url": "",
+   "authors": [
+    {
+     "name": "Matei Istoan",
+     "pid": "136/3879"
+    },
+    {
+     "name": "Bogdan Pasca 0001",
+     "pid": "31/8122"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/JeannerodMP17",
+   "title": "The Classical Relative Error Bounds for Computing Sqrt(a2 + b2) and c / sqrt(a2 + b2) in Binary Floating-Point Arithmetic are Asymptotically Optimal.",
+   "pages": "66-73",
+   "doi": "10.1109/ARITH.2017.40",
+   "url": "",
+   "authors": [
+    {
+     "name": "Claude-Pierre Jeannerod",
+     "pid": "39/4442"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    },
+    {
+     "name": "Antoine Plet",
+     "pid": "26/10914"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/JoldesMP17",
+   "title": "Implementation and Performance Evaluation of an Extended Precision Floating-Point Arithmetic Library for High-Accuracy Semidefinite Programming.",
+   "pages": "27-34",
+   "doi": "10.1109/ARITH.2017.18",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mioara Joldes",
+     "pid": "33/7693"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    },
+    {
+     "name": "Valentina Popescu",
+     "pid": "30/1729"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KoenigBBA17",
+   "title": "A Hardware Accelerator for Computing an Exact Dot Product.",
+   "pages": "114-121",
+   "doi": "10.1109/ARITH.2017.38",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jack Koenig",
+     "pid": "205/4149"
+    },
+    {
+     "name": "David Biancolin",
+     "pid": "158/8197"
+    },
+    {
+     "name": "Jonathan Bachrach",
+     "pid": "92/2089"
+    },
+    {
+     "name": "Krste Asanovic",
+     "pid": "a/KrsteAsanovic"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KummKIZ17",
+   "title": "Resource Optimal Design of Large Multipliers for FPGAs.",
+   "pages": "131-138",
+   "doi": "10.1109/ARITH.2017.35",
+   "url": "",
+   "authors": [
+    {
+     "name": "Martin Kumm",
+     "pid": "47/1055"
+    },
+    {
+     "name": "Johannes Kappauf",
+     "pid": "205/4177"
+    },
+    {
+     "name": "Matei Istoan",
+     "pid": "136/3879"
+    },
+    {
+     "name": "Peter Zipf",
+     "pid": "z/PeterZipf"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Langhammer17",
+   "title": "QRD for Parallel Arithmetic Structures.",
+   "pages": "146-147",
+   "doi": "10.1109/ARITH.2017.26",
+   "url": "",
+   "authors": [
+    {
+     "name": "Martin Langhammer",
+     "pid": "86/4036"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LanghammerP17",
+   "title": "Floating Point Tangent Implementation for FPGAs.",
+   "pages": "64-65",
+   "doi": "10.1109/ARITH.2017.25",
+   "url": "",
+   "authors": [
+    {
+     "name": "Martin Langhammer",
+     "pid": "86/4036"
+    },
+    {
+     "name": "Bogdan Pasca 0001",
+     "pid": "31/8122"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LefevreZ17",
+   "title": "Optimized Binary64 and Binary128 Arithmetic with GNU MPFR.",
+   "pages": "18-26",
+   "doi": "10.1109/ARITH.2017.28",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vincent Lefèvre",
+     "pid": "47/3864"
+    },
+    {
+     "name": "Paul Zimmermann 0001",
+     "pid": "z/PZimmermann"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LesavoureyNP17",
+   "title": "Efficient Leak Resistant Modular Exponentiation in RNS.",
+   "pages": "156-163",
+   "doi": "10.1109/ARITH.2017.39",
+   "url": "",
+   "authors": [
+    {
+     "name": "Andrea Lesavourey",
+     "pid": "185/5481"
+    },
+    {
+     "name": "Christophe Nègre",
+     "pid": "76/3598"
+    },
+    {
+     "name": "Thomas Plantard",
+     "pid": "15/5348"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LutzH17",
+   "title": "High-Precision Anchored Accumulators for Reproducible Floating-Point Summation.",
+   "pages": "98-105",
+   "doi": "10.1109/ARITH.2017.20",
+   "url": "",
+   "authors": [
+    {
+     "name": "David Raymond Lutz",
+     "pid": "63/5918"
+    },
+    {
+     "name": "Christopher Neal Hinds",
+     "pid": "205/4231"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MalayaCGOS17",
+   "title": "Accelerating Matrix Processing with GPUs.",
+   "pages": "139-141",
+   "doi": "10.1109/ARITH.2017.14",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nicholas Malaya",
+     "pid": "134/5140"
+    },
+    {
+     "name": "Shuai Che",
+     "pid": "04/1990"
+    },
+    {
+     "name": "Joseph L. Greathouse",
+     "pid": "15/2001"
+    },
+    {
+     "name": "René van Oostrum",
+     "pid": "o/RenevanOostrum"
+    },
+    {
+     "name": "Michael J. Schulte",
+     "pid": "s/MichaelJSchulte"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MonfaredER17",
+   "title": "A New Multiplicative Inverse Architecture in Normal Basis Using Novel Concurrent Serial Squaring and Multiplication.",
+   "pages": "164-171",
+   "doi": "10.1109/ARITH.2017.37",
+   "url": "",
+   "authors": [
+    {
+     "name": "Amin Monfared",
+     "pid": "205/4195"
+    },
+    {
+     "name": "Hayssam El-Razouk",
+     "pid": "68/2680"
+    },
+    {
+     "name": "Arash Reyhani-Masoleh",
+     "pid": "22/2829"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Rioual17",
+   "title": "Large Scale Numerical Simulations of the Climate.",
+   "pages": "122",
+   "doi": "10.1109/ARITH.2017.21",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean-Christophe Rioual",
+     "pid": "205/4125"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/RoccaMD17",
+   "title": "Certified Roundoff Error Bounds Using Bernstein Expansions and Sparse Krivine-Stengle Representations.",
+   "pages": "74-81",
+   "doi": "10.1109/ARITH.2017.36",
+   "url": "",
+   "authors": [
+    {
+     "name": "Alexandre Rocca",
+     "pid": "160/7817"
+    },
+    {
+     "name": "Victor Magron",
+     "pid": "132/0959"
+    },
+    {
+     "name": "Thao Dang 0001",
+     "pid": "04/21-1"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/RoversE17",
+   "title": "On Improving the Performance Per Area of ASTC with a Multi-output Decoder.",
+   "pages": "58-59",
+   "doi": "10.1109/ARITH.2017.32",
+   "url": "",
+   "authors": [
+    {
+     "name": "Kenneth C. Rovers",
+     "pid": "69/1876"
+    },
+    {
+     "name": "Sam Elliott",
+     "pid": "151/3186"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SerreP17",
+   "title": "Optimal Streamed Linear Permutations.",
+   "pages": "60-61",
+   "doi": "10.1109/ARITH.2017.13",
+   "url": "",
+   "authors": [
+    {
+     "name": "François Serre",
+     "pid": "175/6203"
+    },
+    {
+     "name": "Markus Püschel",
+     "pid": "37/6355"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/VazquezA17",
+   "title": "A Number System Approach for Adder Topologies.",
+   "pages": "50-57",
+   "doi": "10.1109/ARITH.2017.33",
+   "url": "",
+   "authors": [
+    {
+     "name": "Álvaro Vázquez",
+     "pid": "95/827"
+    },
+    {
+     "name": "Elisardo Antelo",
+     "pid": "48/2572"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/VazquezA17a",
+   "title": "A Sum Error Detection Scheme for Decimal Arithmetic.",
+   "pages": "172-179",
+   "doi": "10.1109/ARITH.2017.34",
+   "url": "",
+   "authors": [
+    {
+     "name": "Álvaro Vázquez",
+     "pid": "95/827"
+    },
+    {
+     "name": "Elisardo Antelo",
+     "pid": "48/2572"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/VolkovaLH17",
+   "title": "Reliable Verification of Digital Implemented Filters Against Frequency Specifications.",
+   "pages": "180-187",
+   "doi": "10.1109/ARITH.2017.9",
+   "url": "",
+   "authors": [
+    {
+     "name": "Anastasia Volkova 0001",
+     "pid": "167/2469"
+    },
+    {
+     "name": "Christoph Quirin Lauter",
+     "pid": "16/4680"
+    },
+    {
+     "name": "Thibault Hilaire",
+     "pid": "80/8759"
+    }
+   ]
+  }
+ ]
+}

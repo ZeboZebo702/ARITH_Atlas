@@ -1,0 +1,494 @@
+{
+ "n": 31,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith2024.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/0001BB24",
+   "title": "Square Root Unit with Minimum Iterations for Posit Arithmetic.",
+   "pages": "132-138",
+   "doi": "10.1109/ARITH61463.2024.00030",
+   "url": "",
+   "authors": [
+    {
+     "name": "Raul Murillo 0001",
+     "pid": "244/9558"
+    },
+    {
+     "name": "Alberto A. Del Barrio",
+     "pid": "99/695"
+    },
+    {
+     "name": "Guillermo Botella",
+     "pid": "61/7495"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/AhmadpourJL24",
+   "title": "Montgomery Modular Multiplication via Single-Base Residue Number Systems.",
+   "pages": "17-23",
+   "doi": "10.1109/ARITH61463.2024.00013",
+   "url": "",
+   "authors": [
+    {
+     "name": "Zabihollah Ahmadpour",
+     "pid": "320/5887"
+    },
+    {
+     "name": "Ghassem Jaberipur",
+     "pid": "09/2313"
+    },
+    {
+     "name": "Jeong-A Lee",
+     "pid": "47/1839"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ArzelierBJM24",
+   "title": "Rounding Error Analysis of an Orbital Collision Probability Evaluation Algorithm.",
+   "pages": "96-103",
+   "doi": "10.1109/ARITH61463.2024.00025",
+   "url": "",
+   "authors": [
+    {
+     "name": "Denis Arzelier",
+     "pid": "55/1737"
+    },
+    {
+     "name": "Florent Bréhard",
+     "pid": "223/0242"
+    },
+    {
+     "name": "Mioara Joldes",
+     "pid": "33/7693"
+    },
+    {
+     "name": "Marc Mezzarobba",
+     "pid": "60/948"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BottcherK24",
+   "title": "Small Logic-based Multipliers with Incomplete Sub-Multipliers for FPGAs.",
+   "pages": "124-131",
+   "doi": "10.1109/ARITH61463.2024.00029",
+   "url": "",
+   "authors": [
+    {
+     "name": "Andreas Böttcher",
+     "pid": "191/5512"
+    },
+    {
+     "name": "Martin Kumm",
+     "pid": "47/1055"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ChenQL24",
+   "title": "HGH-CORDIC: A High-Radix Generalized Hyperbolic COordinate Rotation Digital Computer.",
+   "pages": "88-95",
+   "doi": "10.1109/ARITH61463.2024.00024",
+   "url": "",
+   "authors": [
+    {
+     "name": "Hui Chen 0015",
+     "pid": "12/417-15"
+    },
+    {
+     "name": "Lianghua Quan",
+     "pid": "328/6203"
+    },
+    {
+     "name": "Weiqiang Liu 0001",
+     "pid": "03/2089-1"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CowardDMC24",
+   "title": "Combining Power and Arithmetic Optimization via Datapath Rewriting.",
+   "pages": "24-31",
+   "doi": "10.1109/ARITH61463.2024.00014",
+   "url": "",
+   "authors": [
+    {
+     "name": "Samuel Coward",
+     "pid": "273/6026"
+    },
+    {
+     "name": "Theo Drane",
+     "pid": "23/10954"
+    },
+    {
+     "name": "Emiliano Morini",
+     "pid": "121/5407"
+    },
+    {
+     "name": "George A. Constantinides",
+     "pid": "38/1966"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Cui0W0G024",
+   "title": "A Time Efficient Comprehensive Model of Approximate Multipliers for Design Space Exploration.",
+   "pages": "116-123",
+   "doi": "10.1109/ARITH61463.2024.00028",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ziying Cui",
+     "pid": "321/5788"
+    },
+    {
+     "name": "Ke Chen 0018",
+     "pid": "47/6529-18"
+    },
+    {
+     "name": "Bi Wu 0002",
+     "pid": "99/10047-2"
+    },
+    {
+     "name": "Chenggang Yan 0002",
+     "pid": "315/0827-2"
+    },
+    {
+     "name": "Yu Gong 0002",
+     "pid": "76/3005-2"
+    },
+    {
+     "name": "Weiqiang Liu 0001",
+     "pid": "03/2089-1"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DimitrovFIMUW24",
+   "title": "Multiple-base Logarithmic Quantization and Application in Reduced Precision AI Computations.",
+   "pages": "48-51",
+   "doi": "10.1109/ARITH61463.2024.00017",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vassil S. Dimitrov",
+     "pid": "02/6940"
+    },
+    {
+     "name": "Richard Ford",
+     "pid": "23/3237"
+    },
+    {
+     "name": "Laurent Imbert",
+     "pid": "57/4865"
+    },
+    {
+     "name": "Arjuna Madanayake",
+     "pid": "68/4217"
+    },
+    {
+     "name": "Nilan Udayanga",
+     "pid": "149/4786"
+    },
+    {
+     "name": "Will Wray",
+     "pid": "380/7219"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DraneCTL24",
+   "title": "On the Systematic Creation of Faithfully Rounded Commutative Truncated Booth Multipliers.",
+   "pages": "108-115",
+   "doi": "10.1109/ARITH61463.2024.00027",
+   "url": "",
+   "authors": [
+    {
+     "name": "Theo Drane",
+     "pid": "23/10954"
+    },
+    {
+     "name": "Samuel Coward",
+     "pid": "273/6026"
+    },
+    {
+     "name": "Mertcan Temel",
+     "pid": "269/9779"
+    },
+    {
+     "name": "Joe Leslie-Hurd",
+     "pid": "134/9046"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/FilhoBAACCL24",
+   "title": "PQC-AMX: Accelerating Saber and FrodoKEM on the Apple M1 and M3 SoCs.",
+   "pages": "9-16",
+   "doi": "10.1109/ARITH61463.2024.00012",
+   "url": "",
+   "authors": [
+    {
+     "name": "Décio Luiz Gazzoni Filho",
+     "pid": "81/4456"
+    },
+    {
+     "name": "Guilherme Brandão",
+     "pid": "365/6854"
+    },
+    {
+     "name": "Gora Adj",
+     "pid": "123/8678"
+    },
+    {
+     "name": "Arwa Alblooshi",
+     "pid": "368/7258"
+    },
+    {
+     "name": "Isaac Andrés Canales Martinez",
+     "pid": "342/1700"
+    },
+    {
+     "name": "Jorge Chávez-Saab",
+     "pid": "281/6419"
+    },
+    {
+     "name": "Julio López 0002",
+     "pid": "l/JulioLopezHernandez"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HenrikssonLG24",
+   "title": "APyTypes: Algorithmic Data Types in Python for Efficient Simulation of Finite Word-Length Effects.",
+   "pages": "72-75",
+   "doi": "10.1109/ARITH61463.2024.00021",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mikael Henriksson",
+     "pid": "184/7346"
+    },
+    {
+     "name": "Theodor Lindberg",
+     "pid": "380/7184"
+    },
+    {
+     "name": "Oscar Gustafsson",
+     "pid": "70/3849"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Hoeven024",
+   "title": "Fast multiple precision exp(x) with precomputations.",
+   "pages": "80-87",
+   "doi": "10.1109/ARITH61463.2024.00023",
+   "url": "",
+   "authors": [
+    {
+     "name": "Joris van der Hoeven",
+     "pid": "59/6541"
+    },
+    {
+     "name": "Fredrik Johansson 0001",
+     "pid": "58/1342-1"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HubrechtJM24",
+   "title": "Useful applications of correctly-rounded operators of the form ab + cd + e.",
+   "pages": "32-39",
+   "doi": "10.1109/ARITH61463.2024.00015",
+   "url": "",
+   "authors": [
+    {
+     "name": "Tom Hubrecht",
+     "pid": "372/4687"
+    },
+    {
+     "name": "Claude-Pierre Jeannerod",
+     "pid": "39/4442"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KayaG24",
+   "title": "Novel Access Patterns Based on Overlapping Loading and Processing Times to Reduce Latency and Increase Throughput in Memory-based FFTs.",
+   "pages": "52-59",
+   "doi": "10.1109/ARITH61463.2024.00018",
+   "url": "",
+   "authors": [
+    {
+     "name": "Zeynep Kaya",
+     "pid": "158/1693"
+    },
+    {
+     "name": "Mario Garrido",
+     "pid": "79/10311"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Langhammer0K24",
+   "title": "Multiplier Architecture with a Carry-Based Partial Product Encoding.",
+   "pages": "104-107",
+   "doi": "10.1109/ARITH61463.2024.00026",
+   "url": "",
+   "authors": [
+    {
+     "name": "Martin Langhammer",
+     "pid": "86/4036"
+    },
+    {
+     "name": "Bogdan Pasca 0001",
+     "pid": "31/8122"
+    },
+    {
+     "name": "Igor Kucherenko",
+     "pid": "380/7137"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Lefevre24",
+   "title": "An Emacs-Cairo Scrolling Bug due to Floating-Point Inaccuracy.",
+   "pages": "76-79",
+   "doi": "10.1109/ARITH61463.2024.00022",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vincent Lefèvre",
+     "pid": "47/3864"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LutzSKEV24",
+   "title": "Fused FP8 4-Way Dot Product With Scaling and FP32 Accumulation.",
+   "pages": "40-47",
+   "doi": "10.1109/ARITH61463.2024.00016",
+   "url": "",
+   "authors": [
+    {
+     "name": "David Raymond Lutz",
+     "pid": "63/5918"
+    },
+    {
+     "name": "Anisha Saini",
+     "pid": "380/7186"
+    },
+    {
+     "name": "Mairin Kroes",
+     "pid": "261/9596"
+    },
+    {
+     "name": "Thomas Elmer",
+     "pid": "380/7136"
+    },
+    {
+     "name": "Harsha Valsaraju",
+     "pid": "336/1542"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Mikaitis24",
+   "title": "MATLAB Simulator of Level-Index Arithmetic.",
+   "pages": "68-71",
+   "doi": "10.1109/ARITH61463.2024.00020",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mantas Mikaitis",
+     "pid": "202/6177"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/PontBTBV24",
+   "title": "Hardware Acceleration of the Prime-Factor and Rader NTT for BGV Fully Homomorphic Encryption.",
+   "pages": "1-8",
+   "doi": "10.1109/ARITH61463.2024.00011",
+   "url": "",
+   "authors": [
+    {
+     "name": "David Du Pont",
+     "pid": "370/6872"
+    },
+    {
+     "name": "Jonas Bertels",
+     "pid": "348/5401"
+    },
+    {
+     "name": "Furkan Turan",
+     "pid": "186/8758"
+    },
+    {
+     "name": "Michiel Van Beirendonck",
+     "pid": "223/4117"
+    },
+    {
+     "name": "Ingrid Verbauwhede",
+     "pid": "92/16"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SousaLSNV24",
+   "title": "PT-Float: A Floating-Point Unit with Dynamically Varying Exponent and Fraction Sizes.",
+   "pages": "139-146",
+   "doi": "10.1109/ARITH61463.2024.00031",
+   "url": "",
+   "authors": [
+    {
+     "name": "José T. de Sousa",
+     "pid": "85/5900"
+    },
+    {
+     "name": "João D. Lopes",
+     "pid": "202/8918"
+    },
+    {
+     "name": "Micaela Serôdio",
+     "pid": "380/7214"
+    },
+    {
+     "name": "Horácio C. Neto",
+     "pid": "18/6135"
+    },
+    {
+     "name": "Mário P. Véstias",
+     "pid": "29/5651"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/TakT24",
+   "title": "An Open-Source RISC-V Vector Math Library.",
+   "pages": "60-67",
+   "doi": "10.1109/ARITH61463.2024.00019",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ping Tak",
+     "pid": "380/7176"
+    },
+    {
+     "name": "Peter Tang",
+     "pid": "93/3198"
+    }
+   ]
+  }
+ ]
+}

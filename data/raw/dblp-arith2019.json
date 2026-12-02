@@ -1,0 +1,773 @@
+{
+ "n": 26,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith2019.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/0001DG19",
+   "title": "Scalar Arithmetic Multiple Data: Customizable Precision for Deep Neural Networks.",
+   "pages": "61-68",
+   "doi": "10.1109/ARITH.2019.00018",
+   "url": "",
+   "authors": [
+    {
+     "name": "Andrew Anderson 0001",
+     "pid": "31/1469-1"
+    },
+    {
+     "name": "Michael Doyle",
+     "pid": "16/6475"
+    },
+    {
+     "name": "David Gregg",
+     "pid": "g/DavidGregg"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/0002MBS19",
+   "title": "HyPoRes: An Hybrid Representation System for ECC.",
+   "pages": "207-214",
+   "doi": "10.1109/ARITH.2019.00049",
+   "url": "",
+   "authors": [
+    {
+     "name": "Paulo Martins 0002",
+     "pid": "01/3650-2"
+    },
+    {
+     "name": "Jérémy Marrez",
+     "pid": "251/0455"
+    },
+    {
+     "name": "Jean-Claude Bajard",
+     "pid": "71/570"
+    },
+    {
+     "name": "Leonel Sousa",
+     "pid": "s/LeonelSousa"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/AgrawalFMSWCG19",
+   "title": "DLFloat: A 16-b Floating Point Format Designed for Deep Learning Training and Inference.",
+   "pages": "92-95",
+   "doi": "10.1109/ARITH.2019.00023",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ankur Agrawal",
+     "pid": "41/8473"
+    },
+    {
+     "name": "Bruce M. Fleischer",
+     "pid": "68/4688"
+    },
+    {
+     "name": "Silvia M. Mueller",
+     "pid": "41/6682"
+    },
+    {
+     "name": "Xiao Sun 0013",
+     "pid": "30/202-13"
+    },
+    {
+     "name": "Naigang Wang",
+     "pid": "78/11176"
+    },
+    {
+     "name": "Jungwook Choi",
+     "pid": "97/4140"
+    },
+    {
+     "name": "Kailash Gopalakrishnan",
+     "pid": "57/4301"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/AndrlonSSS19",
+   "title": "Optimal Bounds for Floating-Point Addition in Constant Time.",
+   "pages": "159-166",
+   "doi": "10.1109/ARITH.2019.00038",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mak Andrlon",
+     "pid": "241/6400"
+    },
+    {
+     "name": "Peter Schachte",
+     "pid": "71/214"
+    },
+    {
+     "name": "Harald Søndergaard",
+     "pid": "s/HaraldSondergaard"
+    },
+    {
+     "name": "Peter J. Stuckey",
+     "pid": "s/PeterJStuckey"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ArnoldKPC19",
+   "title": "Under- and Overflow Detection in the Residue Logarithmic Number System.",
+   "pages": "112-115",
+   "doi": "10.1109/ARITH.2019.00030",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mark G. Arnold",
+     "pid": "56/1934"
+    },
+    {
+     "name": "Ioannis Kouretas",
+     "pid": "19/3565"
+    },
+    {
+     "name": "Vassilis Paliouras",
+     "pid": "76/5675"
+    },
+    {
+     "name": "John R. Cowles",
+     "pid": "76/2875"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ArzelierBJ19",
+   "title": "Exchange Algorithm for Evaluation and Approximation Error-Optimized Polynomials.",
+   "pages": "30-37",
+   "doi": "10.1109/ARITH.2019.00014",
+   "url": "",
+   "authors": [
+    {
+     "name": "Denis Arzelier",
+     "pid": "55/1737"
+    },
+    {
+     "name": "Florent Bréhard",
+     "pid": "223/0242"
+    },
+    {
+     "name": "Mioara Joldes",
+     "pid": "33/7693"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BoccoDD19",
+   "title": "Dynamic Precision Numerics Using a Variable-Precision UNUM Type I HW Coprocessor.",
+   "pages": "104-107",
+   "doi": "10.1109/ARITH.2019.00028",
+   "url": "",
+   "authors": [
+    {
+     "name": "Andrea Bocco",
+     "pid": "251/2618"
+    },
+    {
+     "name": "Yves Durand",
+     "pid": "27/5990"
+    },
+    {
+     "name": "Florent de Dinechin",
+     "pid": "74/1204"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BurgessMSMM19",
+   "title": "Bfloat16 Processing for Neural Networks.",
+   "pages": "88-91",
+   "doi": "10.1109/ARITH.2019.00022",
+   "url": "",
+   "authors": [
+    {
+     "name": "Neil Burgess",
+     "pid": "54/4203"
+    },
+    {
+     "name": "Jelena Milanovic",
+     "pid": "140/9254"
+    },
+    {
+     "name": "Nigel Stephens",
+     "pid": "200/5421"
+    },
+    {
+     "name": "Konstantinos Monachopoulos",
+     "pid": "251/2906"
+    },
+    {
+     "name": "David Mansell",
+     "pid": "251/2651"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Cornea19",
+   "title": "New Technologies for Improved Computing.",
+   "pages": "96",
+   "doi": "10.1109/ARITH.2019.00024",
+   "url": "",
+   "authors": [
+    {
+     "name": "Marius Cornea",
+     "pid": "61/6723"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DidierDMMV19",
+   "title": "Randomization of Arithmetic Over Polynomial Modular Number System.",
+   "pages": "199-206",
+   "doi": "10.1109/ARITH.2019.00048",
+   "url": "",
+   "authors": [
+    {
+     "name": "Laurent-Stéphane Didier",
+     "pid": "76/6321"
+    },
+    {
+     "name": "Fangan-Yssouf Dosso",
+     "pid": "206/2294"
+    },
+    {
+     "name": "Nadia El Mrabet",
+     "pid": "21/7077"
+    },
+    {
+     "name": "Jérémy Marrez",
+     "pid": "251/0455"
+    },
+    {
+     "name": "Pascal Véron",
+     "pid": "51/4353"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Dinechin19",
+   "title": "Reflections on 10 Years of FloPoCo.",
+   "pages": "187-189",
+   "doi": "10.1109/ARITH.2019.00042",
+   "url": "",
+   "authors": [
+    {
+     "name": "Florent de Dinechin",
+     "pid": "74/1204"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DinechinFKF19",
+   "title": "Table-Based versus Shift-And-Add Constant Multipliers for FPGAs.",
+   "pages": "151-158",
+   "doi": "10.1109/ARITH.2019.00037",
+   "url": "",
+   "authors": [
+    {
+     "name": "Florent de Dinechin",
+     "pid": "74/1204"
+    },
+    {
+     "name": "Silviu-Ioan Filip",
+     "pid": "187/7260"
+    },
+    {
+     "name": "Martin Kumm",
+     "pid": "47/1055"
+    },
+    {
+     "name": "Luc Forget",
+     "pid": "244/7792"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DjathBT19",
+   "title": "Hierarchical Approach in RNS Base Extension for Asymmetric Cryptography.",
+   "pages": "46-53",
+   "doi": "10.1109/ARITH.2019.00016",
+   "url": "",
+   "authors": [
+    {
+     "name": "Libey Djath",
+     "pid": "251/2833"
+    },
+    {
+     "name": "Karim Bigou",
+     "pid": "132/6973"
+    },
+    {
+     "name": "Arnaud Tisserand",
+     "pid": "22/3864"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Ensor19",
+   "title": "Big Numbers for a Big Universe.",
+   "pages": "99",
+   "doi": "10.1109/ARITH.2019.00026",
+   "url": "",
+   "authors": [
+    {
+     "name": "Andrew Ensor",
+     "pid": "64/10670"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GorodeckyV19",
+   "title": "Efficient Implementation of Modular Division by Input Bit Splitting.",
+   "pages": "54-60",
+   "doi": "10.1109/ARITH.2019.00017",
+   "url": "",
+   "authors": [
+    {
+     "name": "Danila A. Gorodecky",
+     "pid": "131/6664"
+    },
+    {
+     "name": "Tiziano Villa",
+     "pid": "52/5413"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HenryTH19",
+   "title": "Leveraging the bfloat16 Artificial Intelligence Datatype For Higher-Precision Computations.",
+   "pages": "69-76",
+   "doi": "10.1109/ARITH.2019.00019",
+   "url": "",
+   "authors": [
+    {
+     "name": "Greg Henry",
+     "pid": "29/5673"
+    },
+    {
+     "name": "Ping Tak Peter Tang",
+     "pid": "02/917"
+    },
+    {
+     "name": "Alexander Heinecke",
+     "pid": "84/6756"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HickmannB19",
+   "title": "Experimental Analysis of Matrix Multiplication Functional Units.",
+   "pages": "116-119",
+   "doi": "10.1109/ARITH.2019.00031",
+   "url": "",
+   "authors": [
+    {
+     "name": "Brian J. Hickmann",
+     "pid": "47/2899"
+    },
+    {
+     "name": "Dennis Bradford",
+     "pid": "94/2913"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HilaireOL19",
+   "title": "Optimal Word-Length Allocation for the Fixed-Point Implementation of Linear Filters and Controllers.",
+   "pages": "175-182",
+   "doi": "10.1109/ARITH.2019.00040",
+   "url": "",
+   "authors": [
+    {
+     "name": "Thibault Hilaire",
+     "pid": "80/8759"
+    },
+    {
+     "name": "Hacène Ouzia",
+     "pid": "54/3699"
+    },
+    {
+     "name": "Benoit Lopez",
+     "pid": "123/8101"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/JaberipurC19",
+   "title": "Modulo-(2n+3) Parallel Prefix Addition via Diminished-3 Representation of Residues.",
+   "pages": "135-142",
+   "doi": "10.1109/ARITH.2019.00035",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ghassem Jaberipur",
+     "pid": "09/2313"
+    },
+    {
+     "name": "Sahar Moradi Cherati",
+     "pid": "251/2917"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Johansson19",
+   "title": "Faster Arbitrary-Precision Dot Product and Matrix Multiplication.",
+   "pages": "15-22",
+   "doi": "10.1109/ARITH.2019.00012",
+   "url": "",
+   "authors": [
+    {
+     "name": "Fredrik Johansson",
+     "pid": "58/1342"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KaulAMKK19",
+   "title": "Optimized Fused Floating-Point Many-Term Dot-Product Hardware for Machine Learning Accelerators.",
+   "pages": "84-87",
+   "doi": "10.1109/ARITH.2019.00021",
+   "url": "",
+   "authors": [
+    {
+     "name": "Himanshu Kaul",
+     "pid": "00/4416"
+    },
+    {
+     "name": "Mark A. Anders 0001",
+     "pid": "03/845-1"
+    },
+    {
+     "name": "Sanu Mathew",
+     "pid": "15/5597"
+    },
+    {
+     "name": "Seongjong Kim",
+     "pid": "127/7950"
+    },
+    {
+     "name": "Ram Krishnamurthy 0001",
+     "pid": "19/6426-1"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Kim0BB19",
+   "title": "A Cost-Efficient Iterative Truncated Logarithmic Multiplication for Convolutional Neural Networks.",
+   "pages": "108-111",
+   "doi": "10.1109/ARITH.2019.00029",
+   "url": "",
+   "authors": [
+    {
+     "name": "Hyun Jin Kim 0001",
+     "pid": "97/8639-1"
+    },
+    {
+     "name": "Min Soo Kim 0003",
+     "pid": "61/4563-3"
+    },
+    {
+     "name": "Alberto A. Del Barrio",
+     "pid": "99/695"
+    },
+    {
+     "name": "Nader Bagherzadeh",
+     "pid": "27/6919"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KosticG19",
+   "title": "Using the New VPMADD Instructions for the New Post Quantum Key Encapsulation Mechanism SIKE.",
+   "pages": "215-218",
+   "doi": "10.1109/ARITH.2019.00050",
+   "url": "",
+   "authors": [
+    {
+     "name": "Dusan Kostic",
+     "pid": "141/0252"
+    },
+    {
+     "name": "Shay Gueron",
+     "pid": "38/1135"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Kouya19",
+   "title": "Performance Evaluation of an Efficient Double-Double BLAS1 Function With Error-Free Transformation and its Application to Explicit Extrapolation Methods.",
+   "pages": "120-123",
+   "doi": "10.1109/ARITH.2019.00032",
+   "url": "",
+   "authors": [
+    {
+     "name": "Tomonori Kouya",
+     "pid": "153/2103"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LefevreM19",
+   "title": "Accurate Complex Multiplication in Floating-Point Arithmetic.",
+   "pages": "23-29",
+   "doi": "10.1109/ARITH.2019.00013",
+   "url": "",
+   "authors": [
+    {
+     "name": "Vincent Lefèvre",
+     "pid": "47/3864"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Lutz19",
+   "title": "ARM Floating Point 2019: Latency, Area, Power.",
+   "pages": "97-98",
+   "doi": "10.1109/ARITH.2019.00025",
+   "url": "",
+   "authors": [
+    {
+     "name": "David Raymond Lutz",
+     "pid": "63/5918"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MatulaC19",
+   "title": "Precise and Concise Graphical Representation of the Natural Numbers.",
+   "pages": "100-103",
+   "doi": "10.1109/ARITH.2019.00027",
+   "url": "",
+   "authors": [
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    },
+    {
+     "name": "Zizhen Chen",
+     "pid": "213/5716"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MelquiondR19",
+   "title": "Formal Verification of a State-of-the-Art Integer Square Root.",
+   "pages": "183-186",
+   "doi": "10.1109/ARITH.2019.00041",
+   "url": "",
+   "authors": [
+    {
+     "name": "Guillaume Melquiond",
+     "pid": "20/5309"
+    },
+    {
+     "name": "Raphaël Rieu-Helft",
+     "pid": "210/8513"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Moriai19",
+   "title": "Privacy-Preserving Deep Learning via Additively Homomorphic Encryption.",
+   "pages": "198",
+   "doi": "10.1109/ARITH.2019.00047",
+   "url": "",
+   "authors": [
+    {
+     "name": "Shiho Moriai",
+     "pid": "70/627"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/PandeyKGS19",
+   "title": "An Ultra-Fast Parallel Prefix Adder.",
+   "pages": "125-134",
+   "doi": "10.1109/ARITH.2019.00034",
+   "url": "",
+   "authors": [
+    {
+     "name": "Kumar Sambhav Pandey",
+     "pid": "77/9570"
+    },
+    {
+     "name": "B. Dinesh Kumar 0001",
+     "pid": "227/4976"
+    },
+    {
+     "name": "Neeraj Goel",
+     "pid": "10/380"
+    },
+    {
+     "name": "Hitesh Shrimali",
+     "pid": "48/9853"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Parry19",
+   "title": "A Perspective into Squarer Optimization.",
+   "pages": "124",
+   "doi": "10.1109/ARITH.2019.00033",
+   "url": "",
+   "authors": [
+    {
+     "name": "Katherine Parry",
+     "pid": "251/2775"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Pasca19",
+   "title": "Hybrid Dot-Product Design for FP-Enabled FPGAs.",
+   "pages": "194-196",
+   "doi": "10.1109/ARITH.2019.00045",
+   "url": "",
+   "authors": [
+    {
+     "name": "Bogdan Pasca 0001",
+     "pid": "31/8122"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Rohloff19",
+   "title": "Computer Arithmetic Research to Accelerate Privacy-Protecting Encrypted Computing Such as Homomorphic Encryption.",
+   "pages": "197",
+   "doi": "10.1109/ARITH.2019.00046",
+   "url": "",
+   "authors": [
+    {
+     "name": "Kurt Rohloff",
+     "pid": "54/1874"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Rump19",
+   "title": "Error Bounds for Computer Arithmetics.",
+   "pages": "1-14",
+   "doi": "10.1109/ARITH.2019.00011",
+   "url": "",
+   "authors": [
+    {
+     "name": "Siegfried M. Rump",
+     "pid": "r/SiegfriedMRump"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SeoK19",
+   "title": "High-Throughput Multiplier Architectures Enabled by Intra-Unit Fast Forwarding.",
+   "pages": "143-150",
+   "doi": "10.1109/ARITH.2019.00036",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jihee Seo",
+     "pid": "227/7583"
+    },
+    {
+     "name": "Dae Hyun Kim 0004",
+     "pid": "85/5149-4"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SerreP19",
+   "title": "DSL-Based Modular IP Core Generators: Example FFT and Related Structures.",
+   "pages": "190-191",
+   "doi": "10.1109/ARITH.2019.00043",
+   "url": "",
+   "authors": [
+    {
+     "name": "François Serre",
+     "pid": "175/6203"
+    },
+    {
+     "name": "Markus Püschel",
+     "pid": "37/6355"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Thomas19",
+   "title": "Compile-Time Generation of Custom-Precision Floating-Point IP using HLS Tools.",
+   "pages": "192-193",
+   "doi": "10.1109/ARITH.2019.00044",
+   "url": "",
+   "authors": [
+    {
+     "name": "David B. Thomas",
+     "pid": "93/438"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/VazquezA19",
+   "title": "New 3D Projection Transformation for Point Clouds.",
+   "pages": "77-83",
+   "doi": "10.1109/ARITH.2019.00020",
+   "url": "",
+   "authors": [
+    {
+     "name": "Álvaro Vázquez",
+     "pid": "95/827"
+    },
+    {
+     "name": "Elisardo Antelo",
+     "pid": "48/2572"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Villalba-Moreno19",
+   "title": "Reproducible Summation Under HUB Format.",
+   "pages": "38-45",
+   "doi": "10.1109/ARITH.2019.00015",
+   "url": "",
+   "authors": [
+    {
+     "name": "Julio Villalba-Moreno",
+     "pid": "31/4679"
+    },
+    {
+     "name": "Javier Hormigo",
+     "pid": "58/7026"
+    },
+    {
+     "name": "Francisco J. Jaime",
+     "pid": "42/1550"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/VolkovaM19",
+   "title": "Semi-Automatic Implementation of the Complementary Error Function.",
+   "pages": "167-174",
+   "doi": "10.1109/ARITH.2019.00039",
+   "url": "",
+   "authors": [
+    {
+     "name": "Anastasia Volkova 0001",
+     "pid": "167/2469"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+# n | year | kind | title | people | source
+33|2026|journal|Enhancing Digit-Recurrence Floating-Point HUB Division|Julio Villalba-Moreno|https://www.arith2026.org/program.html
+33|2026|journal|Automating High-Efficiency Compressor Trees in Vivado|Thomas Preußer;Shikha Soni;Fan Zhang;Michaela Blott|https://www.arith2026.org/program.html
+33|2026|keynote|Mixed-precision Computing: High Accuracy With Low Precision|Erin Carson|https://www.arith2026.org/program.html
+33|2026|keynote|The Table Maker's Dilemma and Correctly-Rounded Functions: A Quick Review of 25 Years of Work|Jean-Michel Muller|https://www.arith2026.org/program.html
+33|2026|demo|Golden Models for Numerical Datapath|Artem Yadrov;Pavel Panchekha|https://www.arith2026.org/program.html
+33|2026|demo|APyTypes - Like NumPy but with fully configurable data types|Oscar Gustafsson;Theodor Lindberg|https://www.arith2026.org/program.html
+33|2026|demo|Sollya|Christoph Lauter|https://www.arith2026.org/program.html
+33|2026|demo|Gappa|Guillaume Melquiond|https://www.arith2026.org/program.html
+33|2026|demo|Can you really build hardware with MLIR and CIRCT?|Sam Coward|https://www.arith2026.org/program.html
+33|2026|demo|Printing Mathematical Intent onto Silicon with Emeraude-MLIR, HAriCo, and OpenROAD|Louis Ledoux|https://www.arith2026.org/program.html
+33|2026|demo|Eggroll: Guiding E-graph exploration with Reinforcement Learning|Andy Wanna;Stefan Abi-Karam;Theo Drane;Cong Hao|https://www.arith2026.org/program.html
+33|2026|demo|Papercuts: Leveraging Formal Verification for Hardware Improvement|Ethan Miller;Andy Wanna;Theo Drane;Cong Hao|https://www.arith2026.org/program.html
+33|2026|demo|Advances in Data Path Verification in VC Formal|Sai Karthik Madabhushi|https://www.arith2026.org/program.html
+32|2025|keynote|Arithmetic questions in Fully Homomorphic Encryption|Anamaria Costache|https://arith2025.org/program.html
+32|2025|keynote|Application-Specific Arithmetic|Florent de Dinechin;Martin Kumm|https://arith2025.org/program.html
+31|2024|keynote|Report from IEEE WG P3109: Arithmetic Formats for Machine Learning|Andrew Fitzgibbon|https://www.ac.uma.es/arith2024/program.html
+31|2024|keynote|Immense-scale Machine Learning: The Big, the Small, and the Not Right At All|Norman P. Jouppi|https://www.ac.uma.es/arith2024/program.html
+30|2023|keynote|Verified computer arithmetic for cryptography and elsewhere|John Harrison|https://arith2023.arithsymposium.org/program.html
+30|2023|keynote|"Formal for Arithmetic" and "Arithmetic for Formal"|Pallab Dasgupta|https://arith2023.arithsymposium.org/program.html
+30|2023|panel|Industry panel: The Impact of Machine Learning on Computer Arithmetic|Theo Drane [moderator];Brent Boswell;Marius Cornea;Nicholas Knight;David Lutz;Alex Tenca|https://arith2023.arithsymposium.org/program.html
+29|2022|invited|PrefixRL: Optimization of Parallel Prefix Circuits using Deep Reinforcement Learning|Rajarshi Roy;Jonathan Raiman;Neel Kant;Ilyas Elkin;Robert Kirby;Michael Siu;Stuart Oberman;Saad Godil;Bryan Catanzaro|https://arith2022.arithsymposium.org/program.html
+29|2022|keynote|Number Representations for Deep Learning|Bill Dally|https://arith2022.arithsymposium.org/program.html
+29|2022|keynote|Fully Homomorphic Encryption over the Discretized Torus|Marc Joye|https://arith2022.arithsymposium.org/program.html
+29|2022|keynote|Integer multiplication in time O(n log n)|Joris van der Hoeven|https://arith2022.arithsymposium.org/program.html
+28|2021|keynote|Realizing the Promise of Quantum Computing|James P. Held|http://arith2021.arithsymposium.org/program.html
+28|2021|keynote|Opportunities for Mixed Precision Arithmetic in Numerical Linear Algebra|Théo Mary|http://arith2021.arithsymposium.org/program.html
+28|2021|panel|Industry panel: Processors for the Computing of the 2020s|Reza Azarderakhsh [organizer];Javier D. Bruguera;Marius Cornea;Paulius Micikevicius;Krishnakumar Nair;Eric M. Schwarz|http://arith2021.arithsymposium.org/program.html
+25|2018|keynote|Accelerated Computing on POWER Platform|Balaram Sinharoy|http://www.ecs.umass.edu/arith-2018/program.html
+25|2018|invited|FPGA Machine Learning Datapaths|Martin Langhammer|http://www.ecs.umass.edu/arith-2018/program.html
+25|2018|invited|Efficient Arithmetic for Deep Learning|Stuart Oberman|http://www.ecs.umass.edu/arith-2018/program.html
+25|2018|invited|What is coming in the IEEE Standard 754-2018|David Hough|http://www.ecs.umass.edu/arith-2018/program.html
+25|2018|invited|Plans for IEEE Standard 754-2028|E. Jason Riedy|http://www.ecs.umass.edu/arith-2018/program.html
+25|2018|panel|Panel: Arithmetic requirements for AI and Deep Learning|Eric M. Schwarz [moderator]|http://www.ecs.umass.edu/arith-2018/program.html
+25|2018|panel|Panel: Future Directions in Computer Arithmetic|Paolo Montuschi;Milos D. Ercegovac;David W. Matula;Jean-Michel Muller|http://www.ecs.umass.edu/arith-2018/program.html
+24|2017|invited|Arb: Efficient Arbitrary-Precision Midpoint-Radius Interval Arithmetic|Fredrik Johansson|http://arith24.arithsymposium.org/program.html
+24|2017|invited|High performance and energy efficient circuit technologies for machine learning accelerators in sub-10nm process generations|Ram Krishnamurthy|http://arith24.arithsymposium.org/program.html

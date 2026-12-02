@@ -1,0 +1,603 @@
+{
+ "n": 11,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith1993.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/BajardKM93",
+   "title": "BKM: A new hardware algorithm for complex elementary functions.",
+   "pages": "146-153",
+   "doi": "10.1109/ARITH.1993.378098",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jean-Claude Bajard",
+     "pid": "71/570"
+    },
+    {
+     "name": "Sylvanus Kla",
+     "pid": "90/4743"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BenouamerJMM93",
+   "title": "A lazy exact arithmetic.",
+   "pages": "242-249",
+   "doi": "10.1109/ARITH.1993.378086",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mohand Ourabah Benouamer",
+     "pid": "55/3915"
+    },
+    {
+     "name": "P. Jaillon",
+     "pid": "40/4200"
+    },
+    {
+     "name": "Dominique Michelucci",
+     "pid": "46/1013"
+    },
+    {
+     "name": "Jean-Michel Moreau",
+     "pid": "m/JeanMichelMoreau"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BizzanJWM93",
+   "title": "Integer mapping architectures for the polynomial ring engine.",
+   "pages": "44-51",
+   "doi": "10.1109/ARITH.1993.378110",
+   "url": "",
+   "authors": [
+    {
+     "name": "Sami S. Bizzan",
+     "pid": "98/1136"
+    },
+    {
+     "name": "Graham A. Jullien",
+     "pid": "33/6775"
+    },
+    {
+     "name": "Neil M. Wigley",
+     "pid": "05/4461"
+    },
+    {
+     "name": "William C. Miller",
+     "pid": "56/3601"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BriggsM93",
+   "title": "A 17 × 69 bit multiply and add unit with redundant binary feedback and single cycle latency.",
+   "pages": "163-170",
+   "doi": "10.1109/ARITH.1993.378096",
+   "url": "",
+   "authors": [
+    {
+     "name": "W. S. Briggs",
+     "pid": "79/5066"
+    },
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CallawayS93",
+   "title": "Estimating the power consumption of CMOS adders.",
+   "pages": "210-216",
+   "doi": "10.1109/ARITH.1993.378090",
+   "url": "",
+   "authors": [
+    {
+     "name": "Thomas K. Callaway",
+     "pid": "08/1250"
+    },
+    {
+     "name": "Earl E. Swartzlander Jr.",
+     "pid": "35/4911"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CortadellaL93",
+   "title": "Division with speculation of quotient digits.",
+   "pages": "87-94",
+   "doi": "10.1109/ARITH.1993.378105",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jordi Cortadella",
+     "pid": "98/290"
+    },
+    {
+     "name": "Tomás Lang",
+     "pid": "55/6764"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DaddaPS93",
+   "title": "Multi-parallel convolvers.",
+   "pages": "70-77",
+   "doi": "10.1109/ARITH.1993.378107",
+   "url": "",
+   "authors": [
+    {
+     "name": "Luigi Dadda",
+     "pid": "15/6862"
+    },
+    {
+     "name": "Vincenzo Piuri",
+     "pid": "62/577"
+    },
+    {
+     "name": "Renato Stefanelli",
+     "pid": "12/3058"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DaumasM93",
+   "title": "Design of a fast validated dot product operation.",
+   "pages": "62-69",
+   "doi": "10.1109/ARITH.1993.378108",
+   "url": "",
+   "authors": [
+    {
+     "name": "Marc Daumas",
+     "pid": "62/4618"
+    },
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DemmelL93",
+   "title": "Faster numerical algorithms via exception handling.",
+   "pages": "234-241",
+   "doi": "10.1109/ARITH.1993.378087",
+   "url": "",
+   "authors": [
+    {
+     "name": "James Demmel",
+     "pid": "d/JDemmel"
+    },
+    {
+     "name": "Xiaoye S. Li",
+     "pid": "25/1074"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/EisigRK93",
+   "title": "The design of a 64-bit integer multiplier/divider unit.",
+   "pages": "171-178",
+   "doi": "10.1109/ARITH.1993.378095",
+   "url": "",
+   "authors": [
+    {
+     "name": "David Eisig",
+     "pid": "48/1795"
+    },
+    {
+     "name": "Josh Rotstain",
+     "pid": "97/3684"
+    },
+    {
+     "name": "Israel Koren",
+     "pid": "26/6860"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ErcegovacLM93",
+   "title": "Very high radix division with selection by rounding and prescaling.",
+   "pages": "112-119",
+   "doi": "10.1109/ARITH.1993.378102",
+   "url": "",
+   "authors": [
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    },
+    {
+     "name": "Tomás Lang",
+     "pid": "55/6764"
+    },
+    {
+     "name": "Paolo Montuschi",
+     "pid": "68/2893"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/EtiembleN93",
+   "title": "Algorithms and multi-valued circuits for the multioperand addition in the binary stored-carry number system.",
+   "pages": "194-201",
+   "doi": "10.1109/ARITH.1993.378092",
+   "url": "",
+   "authors": [
+    {
+     "name": "Daniel Etiemble",
+     "pid": "76/5706"
+    },
+    {
+     "name": "Keivan Navi",
+     "pid": "38/3309"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HekstraD93",
+   "title": "Floating point Cordic.",
+   "pages": "130-137",
+   "doi": "10.1109/ARITH.1993.378100",
+   "url": "",
+   "authors": [
+    {
+     "name": "Gerben J. Hekstra",
+     "pid": "85/2616"
+    },
+    {
+     "name": "Ed F. Deprettere",
+     "pid": "89/6154"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/HemkumarC93",
+   "title": "Efficient complex matrix transformations with CORDIC.",
+   "pages": "122-129",
+   "doi": "10.1109/ARITH.1993.378101",
+   "url": "",
+   "authors": [
+    {
+     "name": "Nariankadu D. Hemkumar",
+     "pid": "58/4603"
+    },
+    {
+     "name": "Joseph R. Cavallaro",
+     "pid": "41/5458"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Jebelean93",
+   "title": "Comparing several GCD algorithms.",
+   "pages": "180-185",
+   "doi": "10.1109/ARITH.1993.378094",
+   "url": "",
+   "authors": [
+    {
+     "name": "Tudor Jebelean",
+     "pid": "31/4122"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/JenkinsSM93",
+   "title": "Combined system-level redundancy and modular arithmetic for fault tolerant digital signal processing.",
+   "pages": "28-35",
+   "doi": "10.1109/ARITH.1993.378112",
+   "url": "",
+   "authors": [
+    {
+     "name": "W. Kenneth Jenkins",
+     "pid": "28/5739"
+    },
+    {
+     "name": "Bernard A. Schnaufer",
+     "pid": "58/2090"
+    },
+    {
+     "name": "Andrew J. Mansen",
+     "pid": "25/5170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KirschT93",
+   "title": "Adaptive beamforming using RNS arithmetic.",
+   "pages": "36-43",
+   "doi": "10.1109/ARITH.1993.378111",
+   "url": "",
+   "authors": [
+    {
+     "name": "B. J. Kirsch",
+     "pid": "80/5171"
+    },
+    {
+     "name": "Peter R. Turner",
+     "pid": "45/5361"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Kornerup93",
+   "title": "High-radix modular multiplication for cryptosystems.",
+   "pages": "277-283",
+   "doi": "10.1109/ARITH.1993.378082",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter Kornerup",
+     "pid": "03/5202"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KrandickJ93",
+   "title": "Efficient multiprecision floating point multiplication with optimal directional rounding.",
+   "pages": "228-233",
+   "doi": "10.1109/ARITH.1993.378088",
+   "url": "",
+   "authors": [
+    {
+     "name": "Werner Krandick",
+     "pid": "k/WernerKrandick"
+    },
+    {
+     "name": "Jeremy R. Johnson",
+     "pid": "57/4185"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Lewis93",
+   "title": "An accurate LNS arithmetic unit using interleaved memory function interpolator.",
+   "pages": "2-9",
+   "doi": "10.1109/ARITH.1993.378115",
+   "url": "",
+   "authors": [
+    {
+     "name": "David M. Lewis",
+     "pid": "57/1113"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/LouieE93",
+   "title": "On digit-recurrence division implementations for field programmable gate arrays.",
+   "pages": "202-209",
+   "doi": "10.1109/ARITH.1993.378091",
+   "url": "",
+   "authors": [
+    {
+     "name": "Marianne E. Louie",
+     "pid": "38/765"
+    },
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Lozier93",
+   "title": "An underflow-induced graphics failure solved by SLI arithmetic.",
+   "pages": "10-17",
+   "doi": "10.1109/ARITH.1993.378114",
+   "url": "",
+   "authors": [
+    {
+     "name": "Daniel W. Lozier",
+     "pid": "05/4291"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/McQuillanMH93",
+   "title": "New algorithms and VLSI architectures for SRT division and square root.",
+   "pages": "80-86",
+   "doi": "10.1109/ARITH.1993.378106",
+   "url": "",
+   "authors": [
+    {
+     "name": "Stephen E. McQuillan",
+     "pid": "95/3026"
+    },
+    {
+     "name": "John V. McCanny",
+     "pid": "23/581"
+    },
+    {
+     "name": "Robert Hamill",
+     "pid": "16/10795"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MellottST93",
+   "title": "The Gauss machine: A Galois-enhanced quadratic residue number system systolic array.",
+   "pages": "156-162",
+   "doi": "10.1109/ARITH.1993.378097",
+   "url": "",
+   "authors": [
+    {
+     "name": "Jonathon David Mellott",
+     "pid": "65/3153"
+    },
+    {
+     "name": "Jermy C. Smith",
+     "pid": "45/3042"
+    },
+    {
+     "name": "Fred J. Taylor",
+     "pid": "59/2569"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MerrheimMY93",
+   "title": "Fast evaluation of polynomials and inverses of polynomials.",
+   "pages": "186-192",
+   "doi": "10.1109/ARITH.1993.378093",
+   "url": "",
+   "authors": [
+    {
+     "name": "Xavier Merrheim",
+     "pid": "18/4039"
+    },
+    {
+     "name": "Jean-Michel Muller",
+     "pid": "26/5113"
+    },
+    {
+     "name": "Hong-Jin Yeh",
+     "pid": "52/3721"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MontuschiC93",
+   "title": "n × n carry-save multipliers without final addition.",
+   "pages": "54-61",
+   "doi": "10.1109/ARITH.1993.378109",
+   "url": "",
+   "authors": [
+    {
+     "name": "Paolo Montuschi",
+     "pid": "68/2893"
+    },
+    {
+     "name": "Luigi Ciminiera",
+     "pid": "40/5391"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Richardson93",
+   "title": "Exploiting trivial and redundant computation.",
+   "pages": "220-227",
+   "doi": "10.1109/ARITH.1993.378089",
+   "url": "",
+   "authors": [
+    {
+     "name": "S. E. Richardson",
+     "pid": "74/3229"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SarmaM93",
+   "title": "Measuring the accuracy of ROM reciprocal tables.",
+   "pages": "95-102",
+   "doi": "10.1109/ARITH.1993.378104",
+   "url": "",
+   "authors": [
+    {
+     "name": "Debjit Das Sarma",
+     "pid": "94/955"
+    },
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SchulteS93",
+   "title": "Exact rounding of certain elementary functions.",
+   "pages": "138-145",
+   "doi": "10.1109/ARITH.1993.378099",
+   "url": "",
+   "authors": [
+    {
+     "name": "Michael J. Schulte",
+     "pid": "s/MichaelJSchulte"
+    },
+    {
+     "name": "Earl E. Swartzlander Jr.",
+     "pid": "35/4911"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SchwarzF93",
+   "title": "Hardware starting approximation for the square root operation.",
+   "pages": "103-111",
+   "doi": "10.1109/ARITH.1993.378103",
+   "url": "",
+   "authors": [
+    {
+     "name": "Eric M. Schwarz",
+     "pid": "34/1836"
+    },
+    {
+     "name": "Michael J. Flynn",
+     "pid": "f/MichaelJFlynn"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/ShandV93",
+   "title": "Fast implementations of RSA cryptography.",
+   "pages": "252-259",
+   "doi": "10.1109/ARITH.1993.378085",
+   "url": "",
+   "authors": [
+    {
+     "name": "Mark Shand",
+     "pid": "12/1941"
+    },
+    {
+     "name": "Jean Vuillemin",
+     "pid": "67/335"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Takagi93",
+   "title": "A modular multiplication algorithm with triangle additions.",
+   "pages": "272-276",
+   "doi": "10.1109/ARITH.1993.378083",
+   "url": "",
+   "authors": [
+    {
+     "name": "Naofumi Takagi",
+     "pid": "47/3300"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Turner93",
+   "title": "Complex SLI arithmetic: Representation, algorithms and analysis.",
+   "pages": "18-25",
+   "doi": "10.1109/ARITH.1993.378113",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter R. Turner",
+     "pid": "45/5361"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Zuras93",
+   "title": "On squaring and multiplying large integers.",
+   "pages": "260-271",
+   "doi": "10.1109/ARITH.1993.378084",
+   "url": "",
+   "authors": [
+    {
+     "name": "Dan Zuras",
+     "pid": "20/169"
+    }
+   ]
+  }
+ ]
+}

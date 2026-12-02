@@ -1,0 +1,226 @@
+{
+ "n": 29,
+ "source": "programme",
+ "url": "https://arith2022.arithsymposium.org/program.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "note": "Talks of the printed programme that are not papers of the proceedings, and the chairs of its sessions.",
+ "papers": [
+  {
+   "title": "PrefixRL: Optimization of Parallel Prefix Circuits using Deep Reinforcement Learning",
+   "kind": "invited",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2022.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Rajarshi Roy",
+     "pid": "",
+     "matched": "new person (name only)"
+    },
+    {
+     "name": "Jonathan Raiman",
+     "pid": "",
+     "matched": "new person (name only)"
+    },
+    {
+     "name": "Neel Kant",
+     "pid": "",
+     "matched": "new person (name only)"
+    },
+    {
+     "name": "Ilyas Elkin",
+     "pid": "",
+     "matched": "new person (name only)"
+    },
+    {
+     "name": "Robert Kirby",
+     "pid": "",
+     "matched": "new person (name only)"
+    },
+    {
+     "name": "Michael Siu",
+     "pid": "40/5136",
+     "matched": "same surname, compatible first name"
+    },
+    {
+     "name": "Stuart Oberman",
+     "pid": "23/4674",
+     "matched": "same surname, compatible first name"
+    },
+    {
+     "name": "Saad Godil",
+     "pid": "",
+     "matched": "new person (name only)"
+    },
+    {
+     "name": "Bryan Catanzaro",
+     "pid": "",
+     "matched": "new person (name only)"
+    }
+   ]
+  },
+  {
+   "title": "Number Representations for Deep Learning",
+   "kind": "keynote",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2022.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Bill Dally",
+     "pid": "",
+     "matched": "new person (name only)"
+    }
+   ]
+  },
+  {
+   "title": "Fully Homomorphic Encryption over the Discretized Torus",
+   "kind": "keynote",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2022.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Marc Joye",
+     "pid": "",
+     "matched": "new person (name only)"
+    }
+   ]
+  },
+  {
+   "title": "Integer multiplication in time O(n log n)",
+   "kind": "keynote",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2022.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Joris van der Hoeven",
+     "pid": "59/6541",
+     "matched": "same full name"
+    }
+   ]
+  },
+  {
+   "title": "Session 1: Applications I",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2022.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Pavel Panchekha",
+     "pid": "132/1798",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 2: Arithmetic Operators I",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2022.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Marius Cornea",
+     "pid": "61/6723",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 3: Datapath Automation",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2022.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Alex Tenca",
+     "pid": "t/AlexandreFTenca",
+     "matched": "same surname, compatible first name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 4: Applications II",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2022.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Anastasia Volkova",
+     "pid": "167/2469",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 5: Arithmetic Operators II",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2022.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Martin Kumm",
+     "pid": "47/1055",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Crypto I",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2022.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Jiafeng Xie",
+     "pid": "",
+     "matched": "new person (name only)",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 7: Crypto II",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2022.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Laurent-Stéphane Didier",
+     "pid": "76/6321",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  },
+  {
+   "title": "Session 8: Error Analysis and Formal Verification",
+   "kind": "session",
+   "pages": "",
+   "doi": "",
+   "url": "https://arith2022.arithsymposium.org/program.html",
+   "authors": [
+    {
+     "name": "Guillaume Melquiond",
+     "pid": "20/5309",
+     "matched": "same full name",
+     "role": "chair"
+    }
+   ]
+  }
+ ]
+}

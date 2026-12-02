@@ -1,0 +1,563 @@
+{
+ "n": 6,
+ "source": "dblp",
+ "url": "https://dblp.org/db/conf/arith/arith1983.html",
+ "fetched": "2026-11-26",
+ "complete": true,
+ "papers": [
+  {
+   "key": "conf/arith/AgrawalPSA83",
+   "title": "On design and performance of VLSI based parallel multiplier.",
+   "pages": "17-21",
+   "doi": "10.1109/ARITH.1983.6158064",
+   "url": "",
+   "authors": [
+    {
+     "name": "Dharma P. Agrawal",
+     "pid": "a/DharmaPAgrawal"
+    },
+    {
+     "name": "Girish C. Pathak",
+     "pid": "84/1747"
+    },
+    {
+     "name": "Nikunja K. Swain",
+     "pid": "81/3358"
+    },
+    {
+     "name": "Bhuwan K. Agrawal",
+     "pid": "51/3759"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/AnnaratoneS83",
+   "title": "A multiplier with multiple error correction capability.",
+   "pages": "44-51",
+   "doi": "10.1109/ARITH.1983.6158065",
+   "url": "",
+   "authors": [
+    {
+     "name": "Marco Annaratone",
+     "pid": "51/2135"
+    },
+    {
+     "name": "Renato Stefanelli",
+     "pid": "12/3058"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/AvizienisR83",
+   "title": "Applications for arithmetic error codes in large, high-performance computers.",
+   "pages": "169-173",
+   "doi": "10.1109/ARITH.1983.6158066",
+   "url": "",
+   "authors": [
+    {
+     "name": "Algirdas Avizienis",
+     "pid": "74/5913"
+    },
+    {
+     "name": "Cauligi S. Raghavendra",
+     "pid": "r/CSRaghavendra"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BanerjiK83",
+   "title": "Representation and processing of fractions in a residue system.",
+   "pages": "29-36",
+   "doi": "10.1109/ARITH.1983.6158067",
+   "url": "",
+   "authors": [
+    {
+     "name": "Dilip K. Banerji",
+     "pid": "99/4554"
+    },
+    {
+     "name": "Saroj Kaushik",
+     "pid": "55/2919"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BayoumiJM83",
+   "title": "Models for VLSI implementation of residue number system arithmetic modules.",
+   "pages": "174-182",
+   "doi": "10.1109/ARITH.1983.6158068",
+   "url": "",
+   "authors": [
+    {
+     "name": "Magdy A. Bayoumi",
+     "pid": "b/MagdyABayoumi"
+    },
+    {
+     "name": "Graham A. Jullien",
+     "pid": "33/6775"
+    },
+    {
+     "name": "William C. Miller",
+     "pid": "56/3601"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/BrownW83",
+   "title": "A numeric error algebra.",
+   "pages": "86-91",
+   "doi": "10.1109/ARITH.1983.6158069",
+   "url": "",
+   "authors": [
+    {
+     "name": "W. S. Brown",
+     "pid": "29/2641"
+    },
+    {
+     "name": "Charles S. Wetherell",
+     "pid": "19/416"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/CiminieraS83",
+   "title": "Fast iterative multiplying array.",
+   "pages": "60-66",
+   "doi": "10.1109/ARITH.1983.6158070",
+   "url": "",
+   "authors": [
+    {
+     "name": "Luigi Ciminiera",
+     "pid": "40/5391"
+    },
+    {
+     "name": "Angelo Serra",
+     "pid": "24/6426"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Dadda83",
+   "title": "Some schemes for fast serial input multipliers.",
+   "pages": "52-59",
+   "doi": "10.1109/ARITH.1983.6158074",
+   "url": "",
+   "authors": [
+    {
+     "name": "Luigi Dadda",
+     "pid": "15/6862"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/DonthiSS83",
+   "title": "On bit sequential multipliers.",
+   "pages": "104-108",
+   "doi": "10.1109/ARITH.1983.6158075",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ravindra V. Donthi",
+     "pid": "96/11060"
+    },
+    {
+     "name": "Mohammed Saleem",
+     "pid": "39/11061"
+    },
+    {
+     "name": "Harpreet Singh 0001",
+     "pid": "89/945-1"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Ercegovac83",
+   "title": "A higher-radix division with simple selection of quotient digits.",
+   "pages": "94-98",
+   "doi": "10.1109/ARITH.1983.6158076",
+   "url": "",
+   "authors": [
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/FergusonS83",
+   "title": "The design of two easily-testable VLSI array multipliers.",
+   "pages": "2-9",
+   "doi": "10.1109/ARITH.1983.6158077",
+   "url": "",
+   "authors": [
+    {
+     "name": "F. Joel Ferguson",
+     "pid": "03/375"
+    },
+    {
+     "name": "John Paul Shen",
+     "pid": "99/1477"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Fraenkel83",
+   "title": "Systems of numeration.",
+   "pages": "37-42",
+   "doi": "10.1109/ARITH.1983.6158079",
+   "url": "",
+   "authors": [
+    {
+     "name": "Aviezri S. Fraenkel",
+     "pid": "f/ASFraenkel"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Gosling83",
+   "title": "Some tricks of the (floating point) trade.",
+   "pages": "103",
+   "doi": "10.1109/ARITH.1983.6158080",
+   "url": "",
+   "authors": [
+    {
+     "name": "J. B. Gosling",
+     "pid": "98/3872"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GrnarovE83",
+   "title": "On-line multiplicative normalization.",
+   "pages": "151-155",
+   "doi": "10.1109/ARITH.1983.6158081",
+   "url": "",
+   "authors": [
+    {
+     "name": "Aksenti L. Grnarov",
+     "pid": "55/6275"
+    },
+    {
+     "name": "Milos D. Ercegovac",
+     "pid": "e/MDErcegovac"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/GuibasV83",
+   "title": "On fast binary addition in MDS Technologies.",
+   "pages": "22",
+   "doi": "10.1109/ARITH.1983.6158082",
+   "url": "",
+   "authors": [
+    {
+     "name": "Leonidas J. Guibas",
+     "pid": "g/LeonidasJGuibas"
+    },
+    {
+     "name": "Jean Vuillemin",
+     "pid": "67/335"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Johnsen83",
+   "title": "An IEEE floating point arithmetic implementation.",
+   "pages": "130-135",
+   "doi": "10.1109/ARITH.1983.6158083",
+   "url": "",
+   "authors": [
+    {
+     "name": "Kari Johnsen",
+     "pid": "11/2789"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Kaushik83",
+   "title": "Sign detection in Non-Redundant Residue Number System with reduced information.",
+   "pages": "24-28",
+   "doi": "10.1109/ARITH.1983.6158084",
+   "url": "",
+   "authors": [
+    {
+     "name": "Saroj Kaushik",
+     "pid": "55/2919"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/KobayashiB83",
+   "title": "Arithmetic for a high-speed adaptive learning network element.",
+   "pages": "164-168",
+   "doi": "10.1109/ARITH.1983.6158085",
+   "url": "",
+   "authors": [
+    {
+     "name": "Hideaki Kobayashi",
+     "pid": "08/5493"
+    },
+    {
+     "name": "Ronald D. Bonnell",
+     "pid": "24/1227"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Majerski83",
+   "title": "Square-root algorithms for high-speed digital circuits.",
+   "pages": "99-102",
+   "doi": "10.1109/ARITH.1983.6158086",
+   "url": "",
+   "authors": [
+    {
+     "name": "Stanislaw Majerski",
+     "pid": "31/2819"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Markov83",
+   "title": "On the numerical algorithms formulated in computer arithmetic.",
+   "pages": "82-85",
+   "doi": "10.1109/ARITH.1983.6158087",
+   "url": "",
+   "authors": [
+    {
+     "name": "Svetoslav Markov",
+     "pid": "37/5311"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MatulaK83",
+   "title": "An order preserving finite binary encoding of the rationals.",
+   "pages": "201-209",
+   "doi": "10.1109/ARITH.1983.6158088",
+   "url": "",
+   "authors": [
+    {
+     "name": "David W. Matula",
+     "pid": "66/2170"
+    },
+    {
+     "name": "Peter Kornerup",
+     "pid": "03/5202"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Miola83",
+   "title": "A unified view of approximate rational arithmetic and rational interpolation.",
+   "pages": "210-220",
+   "doi": "10.1109/ARITH.1983.6158089",
+   "url": "",
+   "authors": [
+    {
+     "name": "Alfonso Miola",
+     "pid": "21/2283"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/MorrisonCBWS83",
+   "title": "Experience with a high level language that supports interval arithmetic.",
+   "pages": "74-78",
+   "doi": "10.1109/ARITH.1983.6158090",
+   "url": "",
+   "authors": [
+    {
+     "name": "Ronald Morrison",
+     "pid": "82/2183"
+    },
+    {
+     "name": "A. J. Cole",
+     "pid": "29/224"
+    },
+    {
+     "name": "Peter J. Bailey",
+     "pid": "27/4894"
+    },
+    {
+     "name": "Michael A. Wolfe",
+     "pid": "60/5024"
+    },
+    {
+     "name": "J. M. Shearer",
+     "pid": "98/2853"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/NiH83",
+   "title": "Vector reduction methods for arithmetic pipelines.",
+   "pages": "144-150",
+   "doi": "10.1109/ARITH.1983.6158091",
+   "url": "",
+   "authors": [
+    {
+     "name": "Lionel M. Ni",
+     "pid": "n/LionelMNi"
+    },
+    {
+     "name": "Kai Hwang 0001",
+     "pid": "85/276-1"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/OhlssonS83",
+   "title": "Matrix multiplication on LUCAS.",
+   "pages": "116-122",
+   "doi": "10.1109/ARITH.1983.6158092",
+   "url": "",
+   "authors": [
+    {
+     "name": "Lennart Ohlsson",
+     "pid": "06/3723"
+    },
+    {
+     "name": "Bertil Svensson",
+     "pid": "13/771"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/OngA83",
+   "title": "A comparison of ALU structures for VLSI technology.",
+   "pages": "10-16",
+   "doi": "10.1109/ARITH.1983.6158093",
+   "url": "",
+   "authors": [
+    {
+     "name": "Shauchi Ong",
+     "pid": "96/1862"
+    },
+    {
+     "name": "Daniel E. Atkins",
+     "pid": "29/5357"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/OwensI83",
+   "title": "Numerical limitations on the design of digit online networks.",
+   "pages": "156-161",
+   "doi": "10.1109/ARITH.1983.6158094",
+   "url": "",
+   "authors": [
+    {
+     "name": "Robert Michael Owens",
+     "pid": "56/3346"
+    },
+    {
+     "name": "Mary Jane Irwin",
+     "pid": "i/MaryJaneIrwin"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Robertson83",
+   "title": "Conditions for the distributivity of multiplication with respect to set addition and their effect on the design of array multipliers.",
+   "pages": "67-71",
+   "doi": "10.1109/ARITH.1983.6158097",
+   "url": "",
+   "authors": [
+    {
+     "name": "James E. Robertson",
+     "pid": "62/5304"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/SchersonR83",
+   "title": "Multi-operand associative arithmetic.",
+   "pages": "123-129",
+   "doi": "10.1109/ARITH.1983.6158098",
+   "url": "",
+   "authors": [
+    {
+     "name": "Isaac D. Scherson",
+     "pid": "s/IsaacDScherson"
+    },
+    {
+     "name": "Smil Ruhman",
+     "pid": "47/799"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Seidensticker83",
+   "title": "Continued fractions for high-speed and high-accuracy computer arithmetic.",
+   "pages": "184-193",
+   "doi": "10.1109/ARITH.1983.6158099",
+   "url": "",
+   "authors": [
+    {
+     "name": "Robert B. Seidensticker",
+     "pid": "06/11061"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/TakefujiKA83",
+   "title": "Fast matrix solver in GF(2).",
+   "pages": "138-143",
+   "doi": "10.1109/ARITH.1983.6158100",
+   "url": "",
+   "authors": [
+    {
+     "name": "Yoshiyasu Takefuji",
+     "pid": "26/4448"
+    },
+    {
+     "name": "Takakazu Kurokawa",
+     "pid": "32/435"
+    },
+    {
+     "name": "Hideo Aiso",
+     "pid": "23/314"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Taylor83",
+   "title": "Arithmetic on the ELXSI System 6400.",
+   "pages": "110-115",
+   "doi": "10.1109/ARITH.1983.6158101",
+   "url": "",
+   "authors": [
+    {
+     "name": "George S. Taylor",
+     "pid": "28/1545"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Wallis83",
+   "title": "ADA floating-point arithmetic as a basis for portable numerical software.",
+   "pages": "79-81",
+   "doi": "10.1109/ARITH.1983.6158102",
+   "url": "",
+   "authors": [
+    {
+     "name": "Peter J. L. Wallis",
+     "pid": "09/4611"
+    }
+   ]
+  },
+  {
+   "key": "conf/arith/Yoshida83",
+   "title": "Floating-point recurring rational arithmetic system.",
+   "pages": "194-200",
+   "doi": "10.1109/ARITH.1983.6158063",
+   "url": "",
+   "authors": [
+    {
+     "name": "Kaoru Yoshida",
+     "pid": "28/249"
+    }
+   ]
+  }
+ ]
+}
