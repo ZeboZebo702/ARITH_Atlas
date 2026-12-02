@@ -151,3 +151,9 @@ python3 tools/build_arith.py --layout # also new positions (needs networkx, scip
 ```
 
 Open `docs/index.html` in a browser to see the picture.
+
+## Visit counter
+
+The page counts visits with [GoatCounter](https://www.goatcounter.com/). It sets no cookies and
+stores no personal data: only the page, the site a visitor came from, the country, the browser
+and the screen size.
