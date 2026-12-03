@@ -7,7 +7,7 @@ Output: docs/atlas.js        data for the viewer (window.ATLAS = {...}), the sha
         data/authors.csv     one line per person: name, papers, co-authors...
         data/papers.csv      one line per paper: symposium, year, title, authors
         data/stats.json      totals (authors, papers, groups...)
-        data/name-review.md  look-alike names that a human should check
+        data/name-review.md  look-alike names that a human should check (a working list: kept out of git)
 
 Papers and talks: most items are papers of the proceedings. Since about 2017
 the programmes also have keynotes, invited talks, talks about journal papers,
