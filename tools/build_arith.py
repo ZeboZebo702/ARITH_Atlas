@@ -386,8 +386,9 @@ def main():
         return (prog or [x["url"] for x in src if x.get("url")] or [""])[-1]
 
     atlas = {
-        "meta": {k: cfg[k] for k in ("id", "short", "name", "edition_word", "repo", "site", "intro", "gaps",
-                                     "talks_note")},
+        "meta": {**{k: cfg[k] for k in ("id", "short", "name", "edition_word", "repo", "site", "intro", "gaps",
+                                        "talks_note")},
+                 **{k: cfg[k] for k in ("contact_code",) if cfg.get(k)}},   # e-mail for suggestions and corrections
         "workshops": [{"n": s["n"], "year": s["year"], "place": s["place"], "dates": s["dates"], "web": web(s["n"]),
                        "has": bool(sources.get(s["n"])),
                        "papers": sum(1 for p in papers if p["n"] == s["n"] and p["kind"] not in TALK_KINDS + ROLE_KINDS),
