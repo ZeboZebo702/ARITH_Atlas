@@ -10,6 +10,9 @@ intro: >-
   gave a talk there or chaired a session, from the first symposium in 1969 to today. A line joins two
   people who wrote a paper together; a thicker line means more joint papers. A group is a set of people
   linked by chains of co-authors. Click a circle to see the person's ARITH papers and co-authors.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
   The papers come from the dblp tables of contents of all 33 symposia, checked against Crossref.
   People are told apart by their dblp person id; look-alike names were checked by hand.
