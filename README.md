@@ -55,8 +55,8 @@ How we decide:
 1. We start from the dblp person id. dblp already splits many namesakes
    (it writes "Wei Wang 0001", "Wei Wang 0002").
 2. The build looks for names that still look alike and lists them in
-   `data/name-review.md` (same surname, matching first names or initials,
-   shared co-authors).
+   `data/name-review.md`, a working list kept out of this repository (same surname,
+   matching first names or initials, shared co-authors).
 3. A person checks each case with the affiliation in the papers, ORCID,
    home pages and co-authors, and writes the decision in
    `data/people.yaml` with the evidence and a **confidence**:
@@ -132,7 +132,6 @@ The viewer can colour every circle by this confidence.
 | `data/raw/*.json` | Tables of contents as read from the sources |
 | `data/program-talks.txt`, `data/session-chairs.txt`, `data/raw/program-*.json` | Talks of the programmes that are not in the proceedings: the list typed from the programme pages, and the files built from it |
 | `data/people.yaml` | Our decisions: same person, different people, split, ORCID |
-| `data/name-review.md` | Built list of names a human should check |
 | `data/authors.csv` | Built table: one line per person (papers, years, co-authors) |
 | `data/papers.csv` | Built table: one line per paper |
 | `data/stats.json` | Built totals |
