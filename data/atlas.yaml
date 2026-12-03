@@ -12,7 +12,7 @@ intro: >-
   linked by chains of co-authors. Click a circle to see the person's ARITH papers and co-authors.
 gaps: >-
   The papers come from the dblp tables of contents of all 33 symposia, checked against Crossref.
-  People are told apart by their dblp person id; look-alike names were checked by hand (see data/people.yaml).
+  People are told apart by their dblp person id; look-alike names were checked by hand.
   Talks outside the proceedings (keynotes, invited and journal talks, panels, demos) and session chairs are
   known only from the programmes of 2017, 2018 and 2021-2026.
 talks_note: >-
